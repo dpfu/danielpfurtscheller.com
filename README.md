@@ -38,7 +38,7 @@ Publications and talks are curated directly as Markdown files in `content/`. Sec
 
 ## No-JavaScript interface
 
-The public site intentionally ships no client-side JavaScript. Interactive
+The academic site built by Hugo intentionally ships no client-side JavaScript. Interactive
 controls use native HTML state and CSS: the color-scheme control combines a
 checkbox with `:checked`, `:has()`, `color-scheme`, and `light-dark()`; citation
 styles use radio buttons and labels; and the mobile navigation uses `details`.
@@ -48,6 +48,18 @@ The color scheme follows the operating-system preference by default. Its manual
 override is page-local because a static HTML/CSS page cannot persist state in
 browser storage. `make test` rejects generated script elements, inline event
 handlers, `javascript:` URLs, and JavaScript assets.
+
+### Christmas 2026
+
+The independent interactive card at `/xmas2026/` uses JavaScript for the TV and
+the letter. Both build targets copy this release alongside the Hugo site.
+Preview both together with `make build` and `python3 -m http.server --bind 127.0.0.1 --directory public`.
+
+The release in `microsites/xmas2026/` comes from
+[dpfu/xmas2026](https://github.com/dpfu/xmas2026/tree/7b5b7571d9f38586d15e61016e93f2d45b716d9d).
+For updates, export only `index.html`, `videos.json` and `media/` from the
+published branch. Preserve the local asset paths and the canonical and preview
+URLs on www.danielpfurtscheller.com. Run `make test` before publishing.
 
 ### Zotero publication checks
 

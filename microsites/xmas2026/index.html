@@ -1,0 +1,3307 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Stille Nacht / Weihnachtsbrief</title>
+  <meta name="description" content="Ein Lied. Tausende Versionen. Schalte den alten Fernseher im Tiroler Bergwald ein und hör, wie Stille Nacht rund um die Welt klingt.">
+  <link rel="canonical" href="https://www.danielpfurtscheller.com/xmas2026/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_AT">
+  <meta property="og:url" content="https://www.danielpfurtscheller.com/xmas2026/">
+  <meta property="og:title" content="Stille Nacht">
+  <meta property="og:description" content="Ein Lied. Tausende Versionen. Schalte den alten Fernseher im Tiroler Bergwald ein und hör, wie Stille Nacht rund um die Welt klingt.">
+  <meta property="og:image" content="https://www.danielpfurtscheller.com/xmas2026/media/vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Ein eingeschneiter Röhrenfernseher vor der Nordkette. Ein Rotkehlchen sitzt auf dem Fernseher, Rehe, Fuchs und Hase schauen zu.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stille Nacht">
+  <meta name="twitter:description" content="Ein Lied. Tausende Versionen. Schalte den alten Fernseher im Tiroler Bergwald ein und hör, wie Stille Nacht rund um die Welt klingt.">
+  <meta name="twitter:image" content="https://www.danielpfurtscheller.com/xmas2026/media/vorschau.jpg">
+  <meta name="twitter:image:alt" content="Ein eingeschneiter Röhrenfernseher vor der Nordkette. Ein Rotkehlchen sitzt auf dem Fernseher, Rehe, Fuchs und Hase schauen zu.">
+  <link rel="preload" as="image" href="/xmas2026/media/winter-start.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/xmas2026/media/graphit-start.webp" fetchpriority="high">
+  <script>
+    // Start the programme guide alongside the two cold-start textures.
+    const catalogueRequest = fetch('/xmas2026/videos.json', {cache:'no-store',priority:'high'})
+      .then(response => response.ok ? response.json() : null).catch(()=>null);
+  </script>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 100%/1.35 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      color: #fffaf0;
+      background: #070f1c;
+    }
+    * { box-sizing: border-box }
+    main, main * { -webkit-user-select:none; user-select:none }
+    main img, main a { -webkit-user-drag:none }
+    button, button * { -webkit-touch-callout:none }
+    #tuner button, #volume button { touch-action:none }
+    [hidden] { display: none !important }
+    body { margin:0; -webkit-text-size-adjust:100%; text-size-adjust:100% }
+    main {
+      width: 100%;
+      height: 100svh;
+      height: 100dvh;
+      min-height: 478px;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+    }
+    @media (orientation:landscape) and (min-width:540px) {
+      main { min-height:300px }
+    }
+    #world, main::after {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    main::after {
+      content: '';
+      background: linear-gradient(transparent 81%,#0813251f 92%,#02060e82 100%);
+    }
+    #receiver { position: absolute; z-index: 1 }
+    main:not(.painted) #receiver { visibility:hidden }
+    #screen, #glass { position:absolute }
+    #screen { background:#06090b; box-shadow:0 0 1px 1px #0f141b82,0 0 9px 2px #f9d79c33 }
+    #player-slot,#screen iframe,#switch,#phosphor {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    #switch { image-rendering: pixelated; background: #101612 }
+    #player-slot {position:relative;z-index:1}
+    #phosphor {
+      position:absolute;inset:0;pointer-events:none;
+      background: repeating-linear-gradient(#0000 0 2px,#1119 2px 3px),radial-gradient(ellipse,#d1dfd5,#596663);
+      animation: warm .57s ease-out both;
+    }
+    @keyframes warm {
+      0% { opacity:0; transform:scale(.015,.006) }
+      16% { opacity:1; transform:scale(.63,.008); filter:brightness(2.5) }
+      34% { transform:scale(.96,.025); filter:brightness(2) }
+      61% { transform:scale(1); filter:brightness(1.25) }
+      100% { opacity:.24; filter:brightness(.45) }
+    }
+    button {
+      appearance:none;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      border:0;
+      padding:0;
+      background:none;
+      color:inherit;
+      font:inherit;
+      cursor:pointer;
+      touch-action:manipulation;
+      -webkit-tap-highlight-color:transparent;
+    }
+    button:disabled { cursor:default; opacity:.5 }
+    :focus-visible { outline: 2px solid #fff4bf; outline-offset: 4px }
+    svg { display:block; width:1.24em; height:1.24em; fill:none; stroke:currentColor; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round }
+    #heading {
+      position:absolute;
+      margin:0;
+      left:8.1%;
+      font:900 italic 1.53cqw/1 Arial, sans-serif;
+      letter-spacing:.075em;
+      text-transform:uppercase;
+      color:#b5c2d0;
+      transform:translateY(-50%) scaleX(1.13);
+      transform-origin:left;
+      text-shadow:0 1px 1px #000;
+    }
+    #heading a { color:inherit; text-decoration:none; padding-block:.42em }
+    #receiver {container-type:inline-size}
+    #keys {
+      position:absolute;
+      display:grid;
+      grid-template-columns:100%;
+      grid-template-rows: 22.5% 11.5% 37.5% 15.5% 12.5%;
+      align-content:space-between;
+      justify-items:center;
+      align-items:center;
+      container-type:inline-size;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+    #power {
+      --filament:#ff7f2a;
+      --core:#fff7c5;
+      --glow:255 95 8;
+      --shine:.94;
+      position:relative;
+      z-index:2;
+      height:100%;
+      max-width:90%;
+      aspect-ratio:1;
+      border-radius:50%;
+      background:linear-gradient(165deg,#262830,#07080b 40%,#0a0a0d 68%,#5a5d60);
+      box-shadow:0 1px 1px #fff3, 0 -1px 1px #010102, 0 3px 4px #010308ad;
+      isolation:isolate;
+      transition:filter .14s;
+    }
+    #power::before,#power::after {
+      content:""; position:absolute;
+      border-radius:inherit;
+      pointer-events:none;
+    }
+    #power::before {
+      inset:6%;
+      background:var(--filament);
+      box-shadow:0 0 .3em .02em var(--filament),0 0 .89em .16em rgb(var(--glow) / .64),
+        0 0 1.86em .5em rgb(var(--glow) / .34),inset 0 0 .18em .13em #fff6ae;
+      opacity:var(--shine);
+      animation:standby 3.2s ease-in-out infinite;
+    }
+    #power::after {
+      inset:10.2%;
+      background:
+        linear-gradient(174deg,#fff3,transparent 36%,#0001 68%,#fff1),
+        radial-gradient(ellipse at 42% 60%,#170e08,#281408 77%,#170f08);
+      box-shadow:inset 0 1px 1px #ffefc175,inset 0 -3px 4px #000b,
+        inset 0 0 .7em .12em rgb(var(--glow) / .56),0 1px 1px #210c01;
+    }
+    #power svg {
+      width:51%; height:51%; z-index:1; stroke-width:2.5;
+      color:var(--core);
+      filter:drop-shadow(0 0 1px white) drop-shadow(0 0 3px var(--filament)) drop-shadow(0 0 6px var(--filament));
+    }
+    @keyframes standby {0%,100% {opacity:.76} 50% {opacity:1;filter:brightness(1.18)}}
+    .live #power {--glow:66 227 144;--filament:#5ffaac; --core:#acffd3;--shine:.48}
+    .live #power::after {background:linear-gradient(#364445,#0e181a 74%,#0b1115)}
+    .live #power::before,#power:disabled::before {animation:none}
+    #power:disabled {opacity:.4}
+    #power:hover:enabled,#power:focus-visible {filter:brightness(1.27)}
+    #power:active:enabled::after {inset:12%; box-shadow:inset 0 4px 5px #000b}
+    #power:active:enabled svg {transform:translateY(1px) scale(.93)}
+    @media (prefers-reduced-motion:no-preference) {
+      /* The cap travels inside a stationary metal rim, then springs back. */
+      #power.click::after, #power.click svg {animation:latch .39s ease-out both}
+      #power.click::before {animation:contact .39s ease-out both}
+      @keyframes latch {
+        0% {transform:translateY(1px) scale(.94)}
+        24% {transform:translateY(2.6px) scale(.82);filter:brightness(.58)}
+        64% {transform:translateY(-.7px) scale(1.035)}
+        85% {transform:translateY(.45px) scale(.985)}
+        100% {transform:translateY(0) scale(1)}
+      }
+      @keyframes contact {
+        0%,19% {opacity:.08}
+        45% {opacity:1;filter:brightness(1.52)}
+        100% {opacity:var(--shine)}
+      }
+      #glass.afterglow::after {
+        content:"";position:absolute;inset:3%;pointer-events:none;
+        background:radial-gradient(ellipse,#fff,#d5fced 36%,#9fbac500 74%);
+        animation:fadeTube .42s ease-out both;
+      }
+      @keyframes fadeTube {
+        0% {transform:scale(1,.6);opacity:.2}
+        27% {transform:scale(1,.022);opacity:.88}
+        63% {transform:scale(.042,.035);opacity:1}
+        100% {transform:scale(.005,.007);opacity:0}
+      }
+      #sound.prompt {animation:listen 1.15s ease-in-out 4}
+      @keyframes listen {50% {box-shadow:inset 0 0 .45em #ffae5d,0 0 .7em #ff96407a}}
+    }
+    #youtube {
+      width:92%;
+      height:93%;
+      text-decoration:none;
+      border-radius:4px;
+    }
+    #youtube[href]:is(:hover,:focus-visible) {filter:brightness(1.33)}
+    #display {
+      width:100%;
+      height:100%;
+      padding-inline:5%;
+      display:grid;
+      grid-template-columns:auto minmax(0,1fr);
+      grid-template-rows:minmax(0,1fr);
+      gap:5%;
+      align-items:center;
+      overflow:hidden;
+      background:linear-gradient(172deg,#142029d9,#14191e 45%,#080e13 47%,#080e10 94%);
+      border-radius:5% / 12%;
+      box-shadow:inset 0 1px 3px #010201,0 1px 1px #e3f0ff52,0 -1px 1px #040404;
+      color:#90fbc0;
+      letter-spacing:.015em;
+      font:bold clamp(7px,10.5cqw,14px)/1 Arial,sans-serif;
+    }
+    #legend {opacity:0}
+    .live #legend {opacity:1;text-shadow:0 0 6px #79ffab9c}
+    #digits {
+      display:flex;
+      justify-content:center;
+      height:69%;
+      gap:max(1.6px,2.5cqw);
+      opacity:.14;
+      color:#497263;
+    }
+    .live #digits {opacity:1;color:#92ffbd;filter:drop-shadow(0 0 2px #5fffada8)}
+    #digits svg {width:auto;min-width:0;height:100%;aspect-ratio:10/17;stroke:none;fill:currentColor;transform:skewX(-5deg)}
+    #digits svg path {opacity:.07}
+    #digits svg path.lit {opacity:1}
+    .bank {
+      width:91%;
+      height:92%;
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      padding:1.75cqw;
+      gap:1.5cqw;
+      background:#080a0c;
+      border-radius:7cqw / 20%;
+      box-shadow:0 1px 1px #86919b8a,0 -1px 1px #000,0 2px 3px #0009;
+    }
+    .bank .key {
+      position:relative;
+      height:100%;
+      width:100%;
+      min-width:0;
+      color:#edf1f3;
+      background:linear-gradient(173deg,#4c5259,#323841 47%,#232830 92%);
+      text-shadow:0 -1px 1px #000;
+      box-shadow:inset 0 1px 1px #9ca6b7b0, inset 0 -2px 1px #0e1016,
+        inset 1px 0 1px #cdd7de42,inset -1px 0 1px #070d1777,0 1px 2px #030306;
+      border-radius:1.5cqw;
+      transition:filter .13s;
+    }
+    .bank .key:first-child {border-top-left-radius:5.5cqw;border-bottom-left-radius:5.5cqw}
+    .bank .key:last-child {border-top-right-radius:5.5cqw;border-bottom-right-radius:5.5cqw}
+    .bank .key::before {content:"";position:absolute;inset:-1.9cqw -1.5cqw}
+    .bank .key:disabled {opacity:1;color:#abb4bd;filter:brightness(.76)}
+    .bank .key:hover:enabled,.bank .key:focus-visible {filter:brightness(1.38);z-index:2}
+    .bank .key:active:enabled,.bank .key.held {
+      background:linear-gradient(#121820,#2b3036);
+      box-shadow:inset 0 2px 3px #000;
+      transform:translateY(1px);
+      color:#a0f4bd;
+    }
+    .bank svg {width:clamp(13px,21cqw,26px);height:auto;filter:drop-shadow(0 -1px .5px #0008)}
+    #tuner {
+      display:grid;
+      width:91%;height:100%;
+      grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);
+      grid-template-rows:100%;gap:2%;
+    }
+    #tuner .bank {
+      width:100%;height:100%;min-height:0;
+      grid-template-columns:100%;gap:0;border-radius:8cqw;
+    }
+    #tuner .key {min-height:0}
+    #tuner .key::before {inset:-1.6cqw}
+    #stations {position:relative;grid-template-rows:repeat(2,minmax(0,1fr))}
+    #stations::after {
+      content:"CH";position:absolute;z-index:3;top:50%;left:50%;
+      transform:translate(-50%,-50%);pointer-events:none;
+      font:700 clamp(8px,12.4cqw,19px)/1 Arial,sans-serif;letter-spacing:.08em;
+      color:#d5dde5;text-shadow:0 -1px 2px #070d19;
+    }
+    #stations svg {width:24cqw;stroke:none;fill:currentColor}
+    #stations #channel {padding-bottom:7cqw;border-radius:6cqw 6cqw 0 0}
+    #stations #previous {padding-top:7cqw;border-radius:0 0 6cqw 6cqw}
+    #stations #channel::before {bottom:0}
+    #stations #previous::before {top:0}
+    #stations #channel:not(:active):not(.held) {
+      background:linear-gradient(#636c77,#393f49 28%,#252a33 82%,#222730);
+      box-shadow:inset 0 1px 1px #b1b8c5,inset 1px 0 1px #dce5f133,inset -1px 0 1px #060711b0;
+    }
+    #stations #previous:not(:active):not(.held) {
+      background:linear-gradient(#222730,#292f38 32%,#51575e 85%,#363c45 92%,#11151c);
+      box-shadow:inset 1px 0 1px #dce5f133,inset -1px 0 1px #060711b0,inset 0 -2px 1px #07090d;
+    }
+    #shuffle {grid-template-rows:100%}
+    #shuffle #next {border-radius:6cqw}
+    #next svg {width:clamp(15px,27cqw,46px);stroke-width:2.4;filter:none}
+    #shuffle #next:enabled:not(:active):not(.held) {
+      color:#292017;
+      background:linear-gradient(173deg,#f9e9c2,#dbc497 58%,#ab916f);
+      text-shadow:0 1px 0 #fff4;
+      box-shadow:inset 0 1px 1px #fff6dd,inset 0 -2px 1px #615344,
+        inset 1px 0 1px #ffebc799,inset -1px 0 1px #070d1777;
+    }
+    #shuffle #next:hover:enabled {filter:brightness(1.15)}
+    #volume {position:relative;align-self:end;height:75%}
+    #volume::before {
+      content:"VOL";position:absolute;left:50%;bottom:101%;transform:translateX(-50%);
+      font:700 clamp(7px,10cqw,12px)/1 Arial,sans-serif;
+      color:#cad2da;letter-spacing:.13em;text-shadow:0 0 2px #000;
+    }
+    #volume .key::before {top:-8cqw}
+    #volume svg {width:clamp(13px,19.5cqw,24px);stroke-width:2.65}
+    #transport .key {color:#b6c1cb}
+    #transport svg {width:clamp(12px,18.5cqw,22px)}
+    #sound.off {color:#ffb36b}
+    .key .pause,.on .start,.key .silent,.off .loud { display:none }
+    .on .pause,.off .silent { display:block }
+    @container (max-width:60px) {
+      .bank {width:100%;padding:1px; gap:1px}
+      #youtube {width:100%}
+      #volume::before {bottom:102%}
+      .bank .key::before {inset:-2px -1px}
+      .bank .key:first-child::before {left:-4px}
+      .bank .key:last-child::before {right:-4px}
+      #tuner {width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+      #stations .key::before {left:-4px}
+      #shuffle .key::before {right:-4px}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      #power::before {animation:none}
+      #power,.bank .key {transition:none}
+    }
+    #notice {
+      position:absolute;
+      z-index:2;
+      top:5%;
+      left:50%;
+      transform:translateX(-50%);
+      width:max-content;
+      max-width:94%;
+      color:#fffbf2;
+      text-align:center;
+      text-shadow:0 1px 4px #010612;
+      font-size:clamp(.82rem,1.05vw,1.1rem);
+    }
+    #notice p {margin:0}
+    #message:empty + a, #problem:empty, #message:empty {display:none}
+    #direct {color:#ffe1a2;text-underline-offset:.2em}
+    @media (prefers-reduced-motion: reduce) {
+      #phosphor { animation:none }
+    }
+    main .wildlife {
+      position:absolute;
+      pointer-events:none;
+      z-index:2;
+      border-radius:50%;
+    }
+    main .wildlife[hidden] {display:none}
+    /* Branch, thread and tag travel as a single piece. */
+    #hanger {
+      position:absolute;z-index:3;top:var(--twig);left:var(--pin);
+      width:0;height:0;pointer-events:none;
+      --pull-time:.46s ease-in;
+      transform:translateY(calc(-1 * var(--lift,360px)));
+      visibility:hidden;
+      transition:transform .43s cubic-bezier(.51,.04,.68,.43),visibility 0s .43s;
+      --wine:#762820;--dark:#172b35;
+      --twine:repeating-linear-gradient(35deg,#701e15 0 1.3px,#b8533e 1.8px 2.8px,#dac19e 3.2px 4.3px,#8d4636 4.8px 5px);
+    }
+    .live #hanger {
+      visibility:visible;transform:translateY(0);
+      transition:transform .69s cubic-bezier(.18,.84,.27,1.065),visibility 0s;
+    }
+    #hanger.reading {--pull-time:.44s ease-out}
+    .spruce {
+      position:absolute;width:var(--spread);height:auto;transform:translate(-59%,-53%);
+      filter:brightness(.72) saturate(.87) drop-shadow(0 3px 4px #07132433);
+      -webkit-user-drag:none;
+    }
+    /* The tag counter-rotates around its eyelet as the string turns.
+       The entire thread hangs between the same two points, even mid-flip. */
+    .pendant {
+      position:absolute;top:0;left:0;width:0;height:var(--line);
+      transform-origin:50% 0;transform:rotate(0deg);
+      transition:transform var(--pull-time),height var(--pull-time);
+    }
+    .reading .pendant {height:var(--distance);transform:rotate(calc(-1 * var(--angle)))}
+    main:has(#message:not(:empty)) .pendant {display:none}
+    .cord,.cord::before {
+      position:absolute;content:"";width:2.8px;background:var(--twine);
+      box-shadow:inset -1px 0 #200e1740,1px 1px 1px #0f101d61;
+    }
+    .cord {
+      top:-1px;left:-1.4px;height:calc(100% + 2.5px);border-radius:1px 1px 3px 3px;
+      z-index:1;pointer-events:none;
+    }
+    .cord::before {
+      left:-1.5px;top:-2px;width:6px;height:6px;border-radius:60% 40% 55% 40%;
+      box-shadow:inset 1px 1px 1px #553327,1px 0 1px #070914aa;transform:rotate(26deg);
+    }
+    #tag {
+      display:block;position:absolute;top:calc(100% - 13px);left:0;width:var(--fw);height:var(--fh);
+      transform:translateX(-50%) rotate(0deg);transform-origin:50% 13px;
+      pointer-events:none;
+      transition:transform var(--pull-time);
+    }
+    #tag:disabled {opacity:1}
+    .live #tag {pointer-events:auto}
+    #tag[aria-expanded=true] {
+      width:var(--bw);height:var(--bh);transform:translateX(-50%) rotate(var(--angle));
+    }
+    #tag:focus-visible {outline:2px solid #fff3bb;outline-offset:5px;border-radius:6px}
+    #tag .tilt,#tag .turn {position:absolute;inset:0;transform-origin:50% 13px}
+    .live #tag[aria-expanded=false] .tilt {animation:settle 1.15s .22s ease-out,pendulum 8.7s 1.37s ease-in-out infinite}
+    @keyframes settle {
+      0% {transform:rotate(8deg)}
+      31% {transform:rotate(-3.2deg)}
+      65% {transform:rotate(1.3deg)}
+      100% {transform:rotate(0)}
+    }
+    @keyframes pendulum {
+      0%,100% {transform:rotate(0)}
+      22% {transform:rotate(-1.6deg)}
+      53% {transform:rotate(1.35deg)}
+      83% {transform:rotate(-.47deg)}
+    }
+    #tag .turn {transform:rotate(-6deg);transition:transform .56s ease}
+    #tag[aria-expanded=true] .turn {transform:rotate(.85deg)}
+    @media (hover:hover) {
+      #tag[aria-expanded=false]:hover .turn {transform:rotate(-1deg)}
+    }
+    /* Stop at the edge instead of exposing mirrored type in WebKit. */
+    .paper {
+      position:absolute;left:50%;top:0;display:block;pointer-events:none;
+      transform-origin:50% 13px;opacity:0;
+      filter:drop-shadow(.3px 1px .2px #765337) drop-shadow(2px 6px 6px #000b1d5e);
+      transition:transform .22s ease-in,opacity 0s linear .22s;
+    }
+    .paper.recto {width:var(--fw);height:var(--fh);transform:translateX(-50%) scale(1) perspective(1150px) rotateY(-90deg)}
+    .paper.verso {width:var(--bw);height:var(--bh);transform:translateX(-50%) scale(.49) perspective(1150px) rotateY(90deg)}
+    #tag[aria-expanded=false] .recto,#tag[aria-expanded=true] .verso {
+      transform:translateX(-50%) scale(1) perspective(1150px) rotateY(0deg);opacity:1;
+      transition:transform .46s cubic-bezier(.19,.72,.26,1.025) .22s,opacity 0s linear .22s;
+    }
+    .paper-print {
+      --cut:19%;position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+      clip-path:polygon(0 var(--cut),var(--cut) 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%);
+      border-radius:3px 3px 4px 3px;
+      background:
+        radial-gradient(ellipse at 50% 1%,#3e2d3340,transparent 29%),
+        radial-gradient(ellipse at 90% 110%,#ffd29247,transparent 50%),
+        linear-gradient(168deg,#72799a8a,transparent 57%),
+        linear-gradient(106deg,#b79d83,#e1cfae 15%,#f0e2c6 55%,#e0caab 80%,#c9b297);
+      box-shadow:inset 1px 0 1px #f7edcb88,inset -2px -2px 5px #66372033,inset 0 1px #ffffff69;
+    }
+    .paper-print::after {
+      content:'';position:absolute;inset:0;pointer-events:none;opacity:.34;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='138' height='151'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.64 .86' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h138v151H0z'/%3E%3C/svg%3E");
+      mix-blend-mode:multiply;
+    }
+    .eyelet {
+      position:absolute;top:6.5px;left:calc(50% - 6.5px);width:13px;height:13px;pointer-events:none;
+      border-radius:50%;
+      background:conic-gradient(#624327,#e8ca85,#6f4721,#c09750,#fff1ad,#775334,#634727);
+      box-shadow:0 1px 2px #37210a99,0 0 0 2px #6a452e2e;
+    }
+    .eyelet::before {
+      content:'';position:absolute;inset:2.5px;border-radius:50%;
+      background:#172131;box-shadow:inset 0 2px 2px #000,0 1px 1px #ffecad;
+    }
+    .recto .paper-print {
+      justify-content:flex-end;padding:20px 8% 8%;gap:5%;
+      background-color:#d6be97;
+    }
+    .verso .paper-print::before {
+      content:"";position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(112deg,#30253915,transparent 35%,#fff5d71f 55%,transparent 72%,#53333112);
+      box-shadow:inset -1px 0 1px #59362529,inset 0 -1px #ffedc36e;
+    }
+    .recto .paper-print::before {
+      content:"";position:absolute;inset:0;z-index:1;
+      background:linear-gradient(152deg,#18294d69,#20385c30 48%,#957a6440 69%,#ecb77326);
+      box-shadow:inset 0 1px 1px #f4eddd8c,inset 2px 0 5px #1e121431;
+    }
+    #tag .print {width:100%;height:auto;max-height:76%;stroke:none;mix-blend-mode:multiply}
+    .number {
+      color:var(--wine);display:flex;width:100%;gap:4%;align-items:center;
+      justify-content:space-between;font:700 calc(var(--fw) * .193)/1 Georgia,serif;
+      letter-spacing:.06em;font-variant-numeric:lining-nums tabular-nums;
+    }
+    #tag .flip-icon {width:1.09em;height:1.09em;stroke-width:2.35}
+    .verso .paper-print {
+      --cut:23px;color:var(--dark);padding:27px 17px 13px;
+      text-align:center;font-size:var(--fs);
+    }
+    #tagStation {
+      font:700 .72em/1.1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;
+      letter-spacing:.12em;white-space:nowrap;color:var(--wine);display:flex;
+      gap:.8em;align-items:center;font-variant-numeric:tabular-nums;
+    }
+    #tagStation::before,#tagStation::after {
+      content:"";width:2em;height:1px;background:linear-gradient(90deg,transparent,#963922ae);
+    }
+    #tagStation::after {transform:rotate(180deg)}
+    .tag-body {
+      display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;
+      min-height:0;width:100%;gap:.32em;
+    }
+    #tagTitle,#tagAuthor,#tagNote {
+      display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+      overflow:hidden;overflow-wrap:anywhere;max-width:100%;
+    }
+    #tagTitle {font:700 1.4em/1.1 Georgia,serif;letter-spacing:-.03em;text-wrap:balance}
+    #tagAuthor {font:italic 1em/1.17 Georgia,serif;color:#573420}
+    #tagNote {font:.92em/1.24 Georgia,serif;text-wrap:balance;margin-top:.24em}
+    #tagTitle.extended {font-size:1.04em;-webkit-line-clamp:3}
+    #tagNote:empty {display:none}
+    #tagFoot {
+      font:500 max(11px,.76em)/1.13 -apple-system,BlinkMacSystemFont,Arial,sans-serif;
+      font-variant-numeric:tabular-nums;border-top:1px solid #88452955;
+      padding-top:.61em;width:94%;color:#653b29;white-space:pre-wrap;
+    }
+    #tagFoot span {display:inline-block;white-space:nowrap;line-height:1.26}
+    .compact .verso .paper-print {padding:22px 10px 8px}
+    .compact .tag-body {gap:.16em}
+    .compact #tagTitle {font-size:1.27em}
+    .compact #tagTitle.extended {font-size:1em}
+    .compact #tagNote {margin-top:0}
+    .compact #tagFoot {padding-top:.33em;width:100%}
+    .narrow .verso .paper-print {padding:26px 8px 10px;font-size:14px;--cut:16px}
+    .narrow #tagFoot span {display:block}
+    .narrow #tagStation {gap:.5em}
+    .narrow #tagStation::before,.narrow #tagStation::after {width:1em}
+    .narrow #tagTitle:not(.extended) {font-size:1.16em}
+    .narrow #tagNote {-webkit-line-clamp:3}
+    .narrow #tagAuthor {font-size:.94em}
+    .narrow #tagTitle.extended {-webkit-line-clamp:4}
+    .narrow #tagFoot {font-size:11px;width:100%;white-space:normal;line-height:0}
+    /* The illustrated side is for manual turns only. Set the first face
+       while parked above the viewport, including after a quick restart. */
+    #hanger:not(.manual) :is(.pendant,#tag,.turn,.paper) {transition:none}
+    @media (prefers-reduced-motion:reduce) {
+      #hanger,.live #hanger,.pendant,#tag,.live #tag[aria-expanded] .tilt,#tag .turn,#tag[aria-expanded] .turn .paper {animation:none;transition:none}
+    }
+    /* The paper stays in a separate focal plane. */
+    main:not(.painted) #envelope {visibility:hidden}
+    #envelope {position:absolute;z-index:4;perspective:540px;isolation:isolate;touch-action:manipulation;transform:rotate(-9deg)}
+    #envelope::after {content:"";position:absolute;inset:50% 0 auto;height:44px;transform:translateY(-50%)}
+    .parcel,.mail,.topFold,.bottomFold {position:absolute;inset:0;display:block}
+    .parcel {transform:rotateX(41deg);transform-style:preserve-3d;transition:transform .35s ease}
+    .parcel::before {content:"";position:absolute;inset:12% -3% -9%;background:#000d2b88;filter:blur(7px);border-radius:38%}
+    .mail {border-radius:2px;box-shadow:0 2px 0 #80756b,1px 5px 5px #05102880,inset 0 0 10px #59452833;
+      background:linear-gradient(100deg,#d6c6a9,#ecddc2 48%,#cab599);filter:brightness(.91) saturate(.66);transition:filter .7s}
+    .live .mail {filter:brightness(1.09) saturate(.92)}
+    .topFold {filter:drop-shadow(0 1px 1.4px #42321aa3)}
+    .topFold::after {content:"";position:absolute;inset:0;clip-path:polygon(0 0,100% 0,54% 60%,50% 62%,46% 60%);
+      background:linear-gradient(166deg,#fcf2d9,#ebd6b7 60%,#ad8864)}
+    .bottomFold {filter:drop-shadow(0 -1px 1px #71523882)}
+    .bottomFold::after {content:"";position:absolute;inset:0;clip-path:polygon(0 100%,50% 39%,100% 100%);background:linear-gradient(23deg,#dfc39f,#f4e3c9)}
+    .wax {position:absolute;left:40%;top:43%;width:20%;aspect-ratio:1;border-radius:49% 46% 54% 47%;color:#e19479;
+      background:radial-gradient(ellipse at 42% 34%,#b43929,#78100c 54%,#b53f2a 61%,#621208 74%);
+      box-shadow:inset 1px 1px 1px #f4a16a91,0 2px 2px #4e291c83,0 3px 4px #20090570;display:grid;place-items:center}
+    .wax svg {width:86%;height:86%;filter:drop-shadow(1px 1px .4px #500a06)}
+    .mail::after,.paperFace::before {content:"";position:absolute;inset:0;pointer-events:none;z-index:1;opacity:.245;mix-blend-mode:multiply;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='137' height='151'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.64 .86' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h137v151H0z'/%3E%3C/svg%3E")}
+    .mail::before {content:"";position:absolute;z-index:2;inset:-1px;opacity:.77;pointer-events:none;
+      background:radial-gradient(ellipse at 92% 1%,#ebf3ff 0 2%,transparent 4%),radial-gradient(ellipse at 88% 0,#e0efff 0 3%,transparent 5%),radial-gradient(ellipse at 14% 99%,#acbddc 0 7%,transparent 12%),radial-gradient(ellipse at 2% 94%,#d1e0f6 0 7%,transparent 12%)}
+    @media(hover:hover){#envelope:hover .parcel {transform:translateY(-5%) rotateX(29deg)}}
+    #letter {position:absolute;z-index:5;isolation:isolate;perspective:1500px;color-scheme:light;visibility:hidden;transform-origin:50% 60%;
+      filter:drop-shadow(1px 8px 9px #070d18a1) drop-shadow(8px 24px 28px #03091861)}
+    .paperFace {position:absolute;inset:0;color:#282522;overflow:hidden;border-radius:2px;
+      background:var(--folds,linear-gradient(178deg,transparent 31%,#7742150a 33.25%,#fffdf496 33.45%,transparent 34.6%,transparent 65%,#693d190d 66.5%,#fffdf475 66.7%,transparent 68%)),
+      linear-gradient(117deg,#f8eed8,#fffaed 36%,#f6edd9 84%,#ead9b9);
+      box-shadow:inset 0 0 24px #754a1e11,inset 0 0 2px #855e3496}
+    .paperFace::before {opacity:.145;z-index:0}
+    #readingPane {position:absolute;inset:6px 3px 0 0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom;
+      scrollbar-width:thin;scrollbar-color:#916b4942 transparent;scroll-padding:48px 0;outline-offset:-4px;cursor:auto;
+      mask-image:linear-gradient(transparent,black 16px,black calc(100% - 39px),transparent calc(100% - 4px));
+      -webkit-mask-image:linear-gradient(transparent,black 16px,black calc(100% - 39px),transparent calc(100% - 4px))}
+    #readingPane::-webkit-scrollbar {width:4px}
+    #readingPane::-webkit-scrollbar-thumb {background:#916b4942;border-radius:5px}
+    #letter article,#letter article * {-webkit-user-select:text;user-select:text}
+    #letter article {font:normal var(--point,18px)/1.53 Georgia,"Times New Roman",serif;padding:clamp(16px,3.8vh,44px) 8% 52px;overflow-wrap:break-word}
+    #letter header {font-style:italic;font-size:.95em;color:#68533c;text-align:right;margin-bottom:1.32em;display:flex;flex-direction:column;align-items:flex-end;gap:.46em}
+    #letter .letterhead {width:7.7em;height:auto;align-self:center;stroke-width:.7;color:#874032}
+    #letter p {margin:0 0 1.05em;hyphens:auto;-webkit-hyphens:auto}
+    #letter a {color:#8e3024;text-decoration:underline;text-underline-offset:.14em;text-decoration-thickness:1px;text-decoration-color:#9c4e41b0;
+      -webkit-tap-highlight-color:#bc783941;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+    #letter a:hover,#letter a:focus-visible {color:#691200;background:#b0492021}
+    #letter :focus-visible {outline-color:#913629}
+    #letter a[aria-current] {color:#792015;text-decoration-color:#ae4526;text-decoration-thickness:.09em}
+    #letter .source {color:#405763;text-decoration-color:#40576395}
+    #letter .marked {white-space:nowrap;hyphens:none;-webkit-hyphens:none}
+    #letter .marked svg {display:inline-block;pointer-events:none}
+    #letter .tvMark {width:1.04em;height:.97em;margin-right:.19em;vertical-align:-.115em;color:#ac2b22}
+    #letter.playing a[aria-current] .tvMark {
+      color:#a51d10;
+      background:radial-gradient(ellipse 40% 32% at 41% 55%,#fff 14%,#fff9aa 44%,#ffb109 74%,transparent 99%);
+      filter:drop-shadow(0 0 .11em #ffae00) drop-shadow(0 0 .26em #ffa313b3)
+    }
+    #letter .outMark {width:.82em;height:.82em;margin-left:.14em;vertical-align:-.07em;stroke-width:1.6}
+    #letter .source:is(:hover,:focus-visible) {color:#223f50;background:#5279931a}
+    #signature {height:auto;transform:rotate(-6deg);stroke:none;overflow:visible}
+    .ink {fill:#1b3658}
+    #signature.waiting .ink,#signature.writing .ink {mask:url(#pen)}
+    #signature #pen path {stroke-dasharray:1;stroke-dashoffset:1}
+    #signature.writing #pen path {animation:write var(--time) ease-in-out var(--delay) both}
+    @keyframes write {to {stroke-dashoffset:0}}
+    #foldAway {position:absolute;right:0;top:0;width:46px;height:46px;color:#614635;background:linear-gradient(45deg,transparent 47%,#6b452736 50%,#e0ccab 52%,#fff7e0 86%);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+    #foldAway svg {width:19px;height:19px;transform:translate(8px,-8px)}
+    #foldAway:hover {color:#8d2015}
+    #moreLetter {position:absolute;bottom:0;left:50%;width:92px;height:34px;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 90%,#fbf2de 15%,transparent 79%);color:#773f2e}
+    #moreLetter svg {width:18px;height:14px}
+    #letter button:focus-visible {outline-offset:-3px}
+    .letter-view #notice {z-index:7;left:var(--notice-x);top:var(--notice-y);max-width:var(--notice-w);background:#101b2acc;border-radius:6px;pointer-events:none}
+    .letter-view #notice a {pointer-events:auto}
+    .letter-view #hanger {transform-origin:0 0}
+    @media(prefers-reduced-motion:reduce){.parcel,.mail {transition:none} #signature .ink {mask:none!important}}
+    #screen {overflow:hidden;isolation:isolate}
+    #letter .languages {position:absolute;z-index:2;top:3px;left:8px;display:flex;align-items:center;font:600 12px/1 Georgia,serif;color:#79664e}
+    .languages button {letter-spacing:.07em;padding:0 6px;min-width:37px;height:40px}
+    .languages button[aria-pressed=true] {color:#852a20;text-decoration:underline;text-underline-offset:4px}
+    .languages button:hover {color:#401d0f}
+    #readingPane {top:32px}
+    #letter article {padding-top:10px;line-height:1.55}
+    #letter header {margin-bottom:1.1em}
+    #letter .letterhead {margin-bottom:.2em}
+    #letter p {hyphenate-limit-chars:8 3 3;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:3}
+    #letter [lang="en"] {hyphens:none}
+    #letter .quote {hyphens:none;-webkit-hyphens:none}
+    #signature #pen path {stroke-linecap:butt}
+    @media(max-height:700px),(max-width:620px){
+      #letter .letterhead {width:5.8em;margin:0}
+      #letter header {gap:.26em;margin-bottom:.86em}
+      #readingPane {top:34px}
+      #letter article {padding:8px 6.7% 42px}
+    }
+    @media(max-height:450px){
+      #letter .letterhead {display:none}
+      #letter article {font-size:16px}
+    }
+    /* Composite the embedded player on the glass plane in Chromium. */
+    #screen {clip-path:inset(0);opacity:.999}
+    #player {clip-path:inset(0);contain:paint}
+    #letter section[lang=en] p {hyphens:manual;-webkit-hyphens:manual}
+    @media (max-width:370px){#letter article {font-size:16px}}
+    /* The greeting is one folded leaf. The longer letter uses the full height. */
+    #letter {display:flex;align-items:center;container-type:size}
+    #letter .paperFace {position:relative;inset:auto;width:100%;max-height:100%;display:flex;flex-direction:column;padding-top:32px}
+    #letter.expanded .paperFace {height:100%}
+    #readingPane {position:relative;inset:auto;min-height:0;margin-right:3px}
+    #readingPane:focus:not(:focus-visible) {outline:0}
+    #letter:not(.expanded) article {padding-bottom:26px}
+    #letter .greeting p {margin:0 0 .84em;text-wrap:pretty}
+    #letter .greeting .postscript {text-wrap:balance;font-size:.9em;font-style:italic;line-height:1.45;color:#544437;margin:1.2em 0 .9em}
+    #unfold {width:100%;min-height:46px;color:#8e3024;gap:.45em;font-style:italic;font-weight:bold;user-select:none}
+    #unfold::before,#unfold::after {content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#a464477a);margin-right:.45em}
+    #unfold::after {transform:rotate(180deg);margin:0 0 0 .45em}
+    #unfold svg {width:.85em;height:.7em;stroke-width:2}
+    #unfold[aria-expanded=true] {font-size:.92em;font-weight:normal;color:#794737;margin-bottom:.6em}
+    #unfold[aria-expanded=true] svg {transform:rotate(180deg)}
+    #unfold:is(:hover,:focus-visible) span {text-decoration:underline;text-underline-offset:.2em}
+    #letter #unfold,#letter #unfold * {-webkit-user-select:none;user-select:none}
+    #story {display:flow-root;transform-origin:50% 0}
+    @container (max-width:510px) or (max-height:540px) {
+      #letter .greeting {line-height:1.43}
+      #letter .greeting p {margin-bottom:.65em}
+      #letter .greeting .postscript {margin:.8em 0 .32em}
+      #letter header {margin-bottom:.7em}
+    }
+    @container (max-height:490px) {
+      #letter header span {display:none}
+      #letter .letterhead {width:5.7em;margin:0}
+      #letter header {margin-bottom:.95em}
+      #letter article {padding-top:2px}
+      #letter:not(.expanded) article {padding-bottom:18px}
+    }
+    @container (max-height:390px) {
+      #letter header {display:none}
+      #letter article {padding-top:10px}
+      #letter .greeting {line-height:1.36}
+      #letter .greeting .postscript {line-height:1.34}
+    }
+    #letter .wishes {display:flex;align-items:center;gap:.45em}
+    #letter .wishes p {margin:0;text-wrap:balance}
+    #letter #signature {flex:none;width:5.7em;margin:.28em .25em .08em auto}
+    #letter:not(.expanded):not(.shortCard) #moreLetter {display:none}
+    #letter .wishes p {hyphens:none;-webkit-hyphens:none}
+    #letter #readingPane:focus-visible {outline:1px dotted #8f493552;outline-offset:-2px}
+    #letter:not(.expanded) #readingPane {
+      -webkit-mask-image:linear-gradient(transparent,black 9px,black calc(100% - 8px),transparent);
+      mask-image:linear-gradient(transparent,black 9px,black calc(100% - 8px),transparent)
+    }
+    #letter:not(.expanded):not(.shortCard) #unfold {position:sticky;bottom:0}
+    #letter.shortCard:not(.expanded) article {padding-bottom:32px}
+    #letter.shortCard:not(.expanded) #readingPane {
+      -webkit-mask-image:linear-gradient(transparent,black 9px,black calc(100% - 39px),transparent calc(100% - 4px));
+      mask-image:linear-gradient(transparent,black 9px,black calc(100% - 39px),transparent calc(100% - 4px))
+    }
+    #letter.overflowing:not(.expanded):not(.shortCard) #unfold {
+      background:linear-gradient(100deg,#fbf5e8,#f7eedc 80%,#f3e7d0);
+      box-shadow:0 -1px 0 #aa774542,0 -8px 10px #f7eedc
+    }
+    /* Keep the paper fold above the postscript as the greeting wraps. */
+    #letter:not(.expanded) .paperFace {--folds:none}
+    #letter:not(.expanded) .postscript {position:relative}
+    #letter:not(.expanded) .postscript::before {
+      content:"";position:absolute;left:0;right:0;height:.62rem;pointer-events:none;
+      border-image:linear-gradient(#85552100,#70401110 48%,#fffdf4a0 57%,transparent) 0 fill / 1 / 0 7rem;
+      top:calc(-.45em - .31rem);transform:rotate(-1.25deg)
+    }
+    @container (min-width:500px) {
+      #letter #signature {width:6.42em;margin:.48em clamp(.3em,calc(100% - 23.8em),3.35em) .47em auto}
+      #letter .wishes {gap:1em}
+      #letter .greeting .postscript {hyphens:none;-webkit-hyphens:none}
+    }
+    @container (max-width:415px){
+      #letter:not(.expanded) .postscript::before {top:calc(-.22em - .31rem)}
+      #letter #signature {width:5.38em;margin-right:.65em}
+      #letter .wishes {gap:.22em}
+    }
+    @container (max-height:450px){
+      #letter:not(.expanded) article {padding-bottom:8px}
+      #letter .greeting p {margin-bottom:.55em}
+      #letter .greeting .postscript {margin:.62em 0 .25em}
+      #letter .wishes p {margin:0;text-wrap:pretty}
+    }
+    @container (max-height:395px) {
+      #letter .greeting {font-size:16px;line-height:1.31}
+      #letter article {padding:6px 6% 40px}
+      #letter .greeting .postscript {margin-top:.45em;font-size:.89em}
+      #letter .greeting p {margin-bottom:.4em}
+      #letter .wishes p {margin:0}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <canvas id="world" aria-label="Schneefall im Bergwald vor der Nordkette. Am alten Röhrenfernseher sammeln sich nach und nach Waldtiere." role="img"></canvas>
+    <div id="receiver">
+      <button id="glass" disabled aria-label="Fernseher einschalten" tabindex="-1"></button>
+      <div id="screen" hidden>
+        <div id="player-slot" hidden></div>
+        <div id="phosphor" hidden></div>
+        <canvas id="switch" width="224" height="126" aria-hidden="true" hidden></canvas>
+      </div>
+      <h1 id="heading"><a aria-label="Stille Nacht, Nordkette, © DGM Österreich, CC BY 3.0 AT. Quellenangaben" href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md#datagvat-digitales-gel%C3%A4ndemodell-dgm-%C3%B6sterreich" target="_blank" rel="noopener"
+       title="Szenische Interpretation der Nordkette nach dem Höhenprofil aus Mapzen, CC BY 3.0 AT. © offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich">Stille Nacht</a></h1>
+      <div id="keys" role="group" aria-label="Fernseher">
+        <button id="power" type="button" aria-label="Fernseher einschalten" title="Einschalten" disabled>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v9M6.3 5.2a9 9 0 1 0 11.4 0"/></svg>
+        </button>
+        <a id="youtube" target="_blank" rel="noopener">
+          <span id="display" role="status" aria-live="polite" aria-atomic="true">
+            <span id="legend" aria-hidden="true">CH</span><span id="digits" aria-hidden="true"></span>
+          </span>
+        </a>
+        <div id="tuner">
+          <div class="bank" id="stations" role="group" aria-label="Kanalwahl">
+            <button type="button" class="key" id="channel" disabled title="Nächster Kanal (gedrückt halten für Suchlauf)" aria-label="Nächster Kanal" aria-description="Zum schnellen Durchlaufen gedrückt halten und beim gewünschten Kanal loslassen.">
+              <svg viewBox="0 0 20 12" aria-hidden="true"><path d="M1 11 10 1 19 11Z"/></svg>
+            </button>
+            <button type="button" class="key" id="previous" disabled title="Voriger Kanal (gedrückt halten für Suchlauf)" aria-label="Voriger Kanal" aria-description="Zum schnellen Durchlaufen gedrückt halten und beim gewünschten Kanal loslassen.">
+              <svg viewBox="0 0 20 12" aria-hidden="true"><path d="M1 1 10 11 19 1Z"/></svg>
+            </button>
+          </div>
+          <div class="bank" id="shuffle">
+            <button type="button" class="key" id="next" disabled title="Zufall mit Vorrang für selten gehörte Fassungen" aria-label="Zufall mit Vorrang für selten gehörte Fassungen">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c6 0 7 12 13 12h3m-3 3 3-3-3-3M3 18h2c2.2 0 3.5-1.6 4.9-3.5M14 9.5c1.4-2 2.4-3.5 4-3.5h3m-3-3 3 3-3 3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="bank" id="volume" role="group" aria-label="Lautstärke">
+          <button id="quieter" type="button" class="key" aria-label="Leiser" title="Leiser" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/></svg>
+          </button>
+          <button id="louder" type="button" class="key" aria-label="Lauter" title="Lauter" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg>
+          </button>
+        </div>
+        <div class="bank" id="transport">
+          <button id="play" class="key" type="button" aria-label="Abspielen" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="start" fill="currentColor" d="M7 4.5 19 12 7 19.5Z"/><path class="pause" stroke-width="4" d="M8 5v14m8-14v14"/></svg>
+          </button>
+          <button id="sound" class="key" type="button" aria-label="Ton ausschalten" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 9h4l5-4v14l-5-4H3Z"/><path class="loud" d="M15.5 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="silent" d="m16 10 5 5m0-5-5 5"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="hanger" hidden>
+      <img class="spruce" alt="" decoding="async">
+      <div class="pendant">
+      <span class="cord" aria-hidden="true"></span>
+      <button id="tag" type="button" disabled aria-expanded="false" aria-label="Infos zur Aufnahme anzeigen">
+        <span class="tilt" aria-hidden="true"><span class="turn">
+          <span class="paper recto">
+            <span class="paper-print">
+              <svg class="print" viewBox="0 0 120 79" aria-hidden="true">
+                <defs>
+                  <path id="pine" d="M0 0-3 10-1 9-5 16-2 15-7 23-3 21-9 30-3 28-10 36-2 34-2 41H2V34L10 36 4 28 8 30 3 21 7 22 2 14 5 16 1 9 3 10Z"/>
+                  <path id="starlet" d="M0-5 1-1 4 0 1 1 0 5-1 1-4 0-1-1Z"/>
+                </defs>
+                <circle cx="87" cy="21" r="13.8" fill="#a02f1d"/>
+                <g fill="#273c45"><use href="#starlet" x="30" y="12"/><use href="#starlet" x="12" y="25"/>
+                  <use href="#starlet" x="61" y="6"/><use href="#starlet" x="111" y="11"/></g>
+                <path fill="#667677" d="M0 51 9 43 14 44 29 28 39 34 44 32 52 38 78 27 88 31 93 29 101 38 105 36 120 46V66H0Z"/>
+                <path fill="#203946" d="M0 61 24 48 40 34 45 34 55 18 59 20 64 12 74 28 79 31 94 44 99 40 107 48 120 51V68H0Z"/>
+                <path fill="#f3e7cb" d="M7 56 24 48 41 34 45 34 55 18 59 21 64 12 61 26 65 21 67 30 64 28 57 42 57 37 44 47 51 37 41 41 54 28 54 24 46 36 42 36 32 44 37 43 20 52 23 49ZM72 29 81 36 85 43 77 39 82 44 72 38 70 33 75 37ZM60 49 69 36 68 42 76 48 68 45 56 56Z"/>
+                <path fill="#eee0bf" d="M0 50Q18 49 44 58T120 50V77H0Z"/>
+                <g fill="#1e3439">
+                  <path d="M0 55Q24 53 53 67Q86 55 120 53V77H0Z"/>
+                  <use href="#pine" transform="translate(7 20) scale(1.14)"/><use href="#pine" transform="translate(19 33) scale(.8)"/>
+                  <use href="#pine" transform="translate(29 44) scale(.49)"/><use href="#pine" transform="translate(36 41) scale(.7)"/>
+                  <use href="#pine" transform="translate(46 51) scale(.4)"/><use href="#pine" transform="translate(73 51) scale(.34)"/>
+                  <use href="#pine" transform="translate(82 42) scale(.55)"/><use href="#pine" transform="translate(90 47) scale(.43)"/>
+                  <use href="#pine" transform="translate(98 32) scale(.81)"/><use href="#pine" transform="translate(112 16) scale(1.26)"/>
+                </g>
+                <path fill="#e7daba" d="M0 60 24 63 13 63ZM23 65 52 70 33 68ZM84 62 120 56 104 60ZM56 72 87 65 72 70ZM0 72 20 70 36 74 20 72ZM93 72 120 67 120 69Z"/>
+              </svg>
+              <span class="number"><span id="tagNo"></span>
+                <svg class="flip-icon" viewBox="0 0 24 24"><path d="M6 17c-2.6-.9-4-2.4-4-4.4 0-3.1 4.6-5.3 10.1-5.3s9.9 2.2 9.9 5.3c0 2.7-3.9 5-10.7 5m3.7-4.3-4.2 4.3 4.2 3.5"/></svg>
+              </span>
+            </span>
+          </span>
+          <span class="paper verso">
+            <span class="paper-print">
+              <span id="tagStation"></span>
+              <span class="tag-body">
+                <b id="tagTitle" dir="auto"></b>
+                <span id="tagAuthor" dir="auto"></span>
+                <span id="tagNote"></span>
+              </span>
+              <span id="tagFoot"></span>
+            </span>
+          </span>
+        </span></span>
+        <span class="eyelet" aria-hidden="true"></span>
+      </button>
+      </div>
+    </div>
+    <button id="envelope" aria-controls="letter" aria-expanded="false" aria-label="Weihnachtsbrief von Daniel lesen" title="Brief lesen">
+      <span class="parcel" aria-hidden="true">
+        <span class="mail"><span class="bottomFold"></span><span class="topFold"></span>
+          <span class="wax"><svg viewBox="0 0 40 40"><path d="M20 6v28M8 13l24 14M8 27l24-14M16 9l4 4 4-4M16 31l4-4 4 4M9 18l6-1-1-6m12 18-1-6 6-1m0-4-6-1 1-6M14 29l1-6-6-1"/></svg></span>
+        </span>
+      </span>
+    </button>
+    <svg aria-hidden="true" style="position:absolute;width:0;height:0">
+      <symbol id="retroTV" viewBox="0 0 28 26">
+        <path stroke-width="1.85" d="m8 2 5.5 5.3L20 1M6.5 22l-1 2.5m16-2.5 1 2.5"/>
+        <path fill="currentColor" fill-rule="evenodd" stroke="none" d="M4.6 6Q14 5.3 23.4 6Q27 6.2 27 9.6V19Q27 22.5 23.5 22.5H4.5Q1 22.5 1 19V9.6Q1 6.2 4.6 6ZM5.7 8.6Q3.5 9 3.5 14.3T5.7 20Q11.4 20.7 17.1 20Q19.3 19.7 19.3 14.3T17.1 8.6Q11.4 7.9 5.7 8.6ZM21.2 11.6a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0M21.2 17a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0"/>
+      </symbol>
+    </svg>
+    <aside id="letter" aria-label="Weihnachtsbrief von Daniel" inert>
+      <div class="paperFace">
+        <div class="languages" role="group" aria-label="Sprache / Language"><button lang="de" data-locale="de" aria-pressed="true" aria-label="Deutsch">DE</button><span aria-hidden="true">/</span><button lang="en" data-locale="en" aria-pressed="false" aria-label="English">EN</button></div>
+        <div id="readingPane" tabindex="0" role="region" aria-label="Brief lesen. Die unterstrichenen Aufnahmen schalten den Fernseher um.">
+          <article>
+            <header><svg class="letterhead" aria-hidden="true" viewBox="0 0 158 45">
+              <g stroke-width="1.15"><path d="M3 38l19-9 5 1 11-8 9 2 7-7 6 1 10-12 5 4 5-7 9 15 3-2 12 11 8-7 5 5 4-1 10 7 4-2 20 9M24 39l17-9 6 1 8-7 5 2 10-16-3 14 9-10-3 7 7-14 3 12 4 4-2 4 7-5 5 6 4 1 5 4 7-7 3 4 8 2 6 5M49 38l13-8 5-1 5-5-3 7 7-5 4 2 4-6M73 40l12-10 5 3 5-3 16 9m-29 1 5-5 9 3"/></g>
+              <path d="M13 41q41-6 63-2m24 1 39-2m-87-8 4-3m-1 5 5-4m0 7 7-3m11-17-1 5m27 15-6-4m18 3-2-2M36 34l7-1m-15 2 8-6m8-3 2 2m64-16v-8m-4 4h8"/>
+              <g fill="currentColor" stroke="none"><use href="#pine" transform="translate(21 20) scale(.5)"/><use href="#pine" transform="translate(14 26) scale(.35)"/><use href="#pine" transform="translate(28 29) scale(.25)"/><use href="#pine" transform="translate(138 20) scale(.47)"/><use href="#pine" transform="translate(144 25) scale(.33)"/></g></svg>
+              <span>Innsbruck, Weihnachten 2026</span></header>
+            <div class="greeting">
+              <div lang="de">
+                <p>Für meinen heurigen Weihnachtsgruß habe ich einen alten Röhrenfernseher in den Tiroler Bergen aufgestellt. Und auf jedem Kanal spielt’s dasselbe.</p>
+              </div>
+              <div lang="en" hidden>
+                <p>For this year’s Christmas greeting, I’ve set up an old TV set in the mountains of Tyrol. And every channel plays the same thing.</p>
+              </div>
+              <div class="wishes">
+                <p lang="de">Viel Vergnügen beim Durchzappen und frohe Weihnachten!</p>
+                <p lang="en" hidden>Have fun flipping through the channels and Merry Christmas!</p>
+                <svg role="img" aria-label="Daniel" id="signature" viewBox="0 0 492 219"><defs><mask id="pen" maskUnits="userSpaceOnUse" x="0" y="0" width="492" height="219"><g fill="none" stroke="white" stroke-width="26" stroke-linecap="round"><path d="M92 96Q90 144 98 180" pathLength="1" style="--delay:0ms;--time:320ms"/><path d="M40 89C-14 3 114 0 145 95S63 211 17 200" pathLength="1" style="--delay:320ms;--time:690ms"/><path d="M201 111C175 59 150 122 163 145S201 138 196 109Q191 152 211 159" pathLength="1" style="--delay:1010ms;--time:430ms"/><path d="M215 93L221 147Q244 61 261 153" pathLength="1" style="--delay:1440ms;--time:430ms"/><path d="M277 107L284 148" pathLength="1" style="--delay:1870ms;--time:150ms"/><path d="M304 125C329 119 332 73 314 109C282 182 352 176 382 82" pathLength="1" style="--delay:2020ms;--time:360ms"/><path d="M382 82C451 -74 344 53 375 117Q393 166 480 139" pathLength="1" style="--delay:2380ms;--time:540ms"/><path d="M265 51L278 75" pathLength="1" style="--delay:2920ms;--time:130ms"/></g></mask></defs><path class="ink" fill-rule="evenodd" d="M402 10q5-2 8 1q2 3 2 7l-10 26l-11 29q-6 13-12 25l-3 6q1 9 5 17q3 6 8 11q19 15 43 14l33-3q3 0 3 4q-1 3-4 3q-10 0-20 4q-10 2-20 1q-25-3-43-20q-4-3-7-8q-3-5-4-10q-1-1-2-1q-4 3-8 8q-18 17-38 30q-8 5-16 1q-6-5-9-12q-7-19 5-37l5-6q5-7 13-4q4 3 3 7q-4 16-17 24q-4 3-2 8q1 8 8 11q6 0 11-4q19-14 36-32q9-9 7-22q-2-32 15-60q3-5 8-9q5-7 13-9ZM401 23q-1-1-2 0q-4 2-8 6q-15 20-16 44q-1 6 0 12q4-4 6-10q9-21 17-43q3-4 3-9ZM67 28q15-2 29 3q36 18 54 54l7 18q2 1 2-1q4-9 12-13q7-4 14-1q11 9 14 22l-3 15l1 12q2 8 8 12q2 1 3 2q1 3 0 6q-2 2-5 2q-2 1-3 0q-6-5-8-12l-2-1q-2 1-3 4l-4 5q-8 8-18 3q-4-2-6-6q-1-7-5-12q-6 11-14 21q-31 25-68 40q-10 3-21 5q-13 5-27 3q-3-1-5-4l0-3q3-5 10-5q6 3 13 1q22-4 42-13q5-2 8-5l0-11q-1-28-3-57q-2-8 3-15l2-1q6 2 5 10q-1 5-1 11q2 23 3 46q0 6 3 12q20-9 34-26q10-12 12-26q0-11-3-21q-10-36-42-56q-10-7-21-8l-11 0q-22 2-35 19q-4 10 1 19l2 4q1 3-1 4l-2 1q-5-4-7-11q-4-7-4-15q0-5 4-9q14-18 36-22ZM264 51q7-3 10 4q4 8 6 17q0 2-2 3q-2 0-3-1q-4-10-11-17q-1-3 0-6ZM213 93q3-3 6 0q1 3 1 5q-2 13 1 26q2 2 4-2q5-9 13-17q1-2 4-2q5 0 7 4l12 32q3 3 0 6q-4 2-7-1q-6-11-9-24q-1-2-3-3q-3 1-5 4q-8 12-14 25q-2 5-6 3q-4-4-4-9l-2-37q0-5 2-10ZM180 97q-11 2-14 15q-3 9-3 18q0 10 6 19q4 2 7-1q10-11 10-26q1-3 3-6q1-2 2-4q-2-8-7-13q-2-1-4-2ZM274 112q1-1 2-1l3 1q2 4 2 9q0 7 4 12q1 5-1 10q-2 2-4 1q-8-7-8-17q-1-8 2-15Z"/></svg>
+              </div>
+              <p lang="de" class="postscript">PS: Beim zufälligen Umschalten werden übrigens die Videos bevorzugt, die bislang besonders selten aufgerufen wurden.</p>
+              <p lang="en" class="postscript" hidden>PS: If you use the shuffle button, you’re more likely to land on videos that hardly anyone has watched.</p>
+            </div>
+            <button type="button" id="unfold" aria-expanded="false" aria-controls="story"><span>Erzähl mir mehr!</span><svg aria-hidden="true" viewBox="0 0 20 14"><path d="M3 4l7 6 7-6"/></svg></button>
+            <div id="story" hidden>
+            <section lang="de"><p>Am 24. Dezember 2006 wurden auf YouTube unter anderem zwei Videos hochgeladen, in denen „Stille Nacht, heilige Nacht“ gesungen wird. <a href="#0006"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Das</span> eine</a> wurde in den vergangenen zwanzig Jahren rund 4,2 Millionen Mal aufgerufen, <a href="#2913"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>das</span> andere</a> 82 Mal. Über Videos wie das erste wissen wir aus der Forschung vergleichsweise viel, über Videos wie das zweite erstaunlich wenig. <span lang="en" class="quote">„We ascribe importance to what people watch rather than what people upload“</span>, schreiben Ethan Zuckerman und Ryan McGrady (2026, S. 998) in einem sehr lesenswerten Aufsatz über <a class="source" href="https://ijoc.org/index.php/ijoc/article/download/25773/5287#page=6" target="_blank" rel="noopener noreferrer">YouTube als unbeabsichtigt entstandenes Archiv der <span class="marked">Alltagskultur<svg aria-hidden="true" class="outMark" viewBox="0 0 16 16"><path d="M2.5 6v7.5h8V11M7 9l6.5-6.5M8 2.5h5.5V8"/></svg></span></a>.</p>
+            <p>Ich habe mich in den vergangenen Tagen ein bisschen in diesem Archiv umgesehen. Mit GPT-6.3 Astra habe ich dazu ein kleines Programm geschrieben, das über die YouTube-API in verschiedenen Sprachen nach Aufnahmen von „Stille Nacht“ sucht. Nach zehn Tagen waren es 39.275 Videos von 29.666 YouTube-Kanälen. Davon haben es nach einer Sichtung der Metadaten 3.631 in die engere Auswahl geschafft. Pro Kanal eine Aufnahme.</p>
+            <p>Was macht man mit 3.631 Aufnahmen von „Stille Nacht, heilige Nacht“? Ich habe zunächst einmal nachgeschaut, was sich in Tirol so tut. Bis auf die <a href="#0267"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Rumer</span> Spitze</a> hat Hans Hölbling sein Flügelhorn getragen, um dort „Stille Nacht“ zu spielen (49 Aufrufe). In der <a href="#1036"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Pfarrkirche</span> Mayrhofen</a> singen Ida, Gerlinde und Elisabeth Kröll. Und aus Waidring gibt es sogar eine <a href="#1976"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>siebte</span> Strophe</a>.</p>
+            <p>Auffallend viele Aufnahmen habe ich aus dem Jahr 2020 gefunden. Mit 339 Videos sind es mehr als aus den beiden Jahren davor zusammen. 92 davon wurden allein am Heiligen Abend hochgeladen. „Weihnochtn is erscht, wenn die Musi as Stille Nacht in da Kirchn spült“, schreibt der <a href="#1325"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Musikverein</span> Anger</a> damals in der Videobeschreibung. Weil das in diesem Jahr bekanntlich schwierig war, haben die Musikerinnen und Musiker ihre Stimmen einzeln im „Home Office“ eingespielt. „Frohe Weihnachten und schei gsund bleim!“</p>
+            <p>Es gibt Aufnahmen von <a href="#3067"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>singenden</span> Jugendlichen in einem Innenhof in Mandalay</a>, von <a href="#3333"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Cafébesucher:innen</span> im Bundesstaat New York, die auf Gläsern musizieren</a>, und natürlich auch eine <a href="#2129"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>8-Bit-Version</span> für den Game Boy</a>.</p>
+            <p class="finds">In <a href="#1484"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Wörgl</span></a> singen um 23.57 Uhr an die 400 Leute. Auf einer Bank am <a href="#1924"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Flughafen</span> von Portland</a> summt jemand zur Ukulele, weil ihm der Text nicht mehr einfällt. Wir haben <a href="#0125"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Handglocken</span></a> auf Guam, <a href="#0568"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Steeldrums</span></a> von der Karibikinsel Nevis und <a href="#2409"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>zwei Dudelsäcke</span></a> in der Grotta Gigante. <a href="#1399"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Junji Koyama</span></a> hat sich aus einem Rettich eine Flöte gebaut. Seine Tochter singt mit, das letzte Wort hat die Katze. Und dann erst die singenden Sägen! <a href="#1789"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Mit Klavier</span></a>, <a href="#1564"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>mit Mandoline</span></a>, <a href="#1904"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>mit Cello</span></a>. <a href="#0134"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>David Stützel</span></a> spielt auf einer „echten“ Baumarktsäge. <a href="#0141"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Naoaki Nishimura</span></a> spielt dreistimmig, stellenweise sogar vierstimmig. Allein.</p>
+            <p>Besonders angetan hat es mir <a href="#3313"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>diese</span> Aufnahme aus dem Jahr 1996</a>. Ein Mann spielt „Stille Nacht“ auf seiner Zimmermannssäge. 13 Jahre später landet die Aufnahme auf YouTube. Es sei die einzige Videoaufnahme, die die Familie vom Sägespiel des Vaters habe. „It is absolutely priceless to us now.“</p>
+            <p>636 Aufrufe.</p>
+            </section>
+<section lang="en" hidden>            <p>On Christmas Eve 2006, two of the videos uploaded to YouTube featured people singing “Silent Night”. Over the past twenty years, <a href="#0006"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>one</span> of them</a> has been viewed some 4.2 million times, <a href="#2913"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>the</span> other</a> 82 times. Researchers know quite a bit about videos like the first and surprisingly little about videos like the second. “We ascribe importance to what people watch rather than what people upload,” write Ethan Zuckerman and Ryan McGrady (2026, p. 998) in a paper well worth reading about <a class="source" href="https://ijoc.org/index.php/ijoc/article/download/25773/5287#page=6" target="_blank" rel="noopener noreferrer">YouTube as an accidental archive of everyday <span class="marked">life<svg aria-hidden="true" class="outMark" viewBox="0 0 16 16"><path d="M2.5 6v7.5h8V11M7 9l6.5-6.5M8 2.5h5.5V8"/></svg></span></a>.</p>
+            <p>I’ve spent the past few days having a little look around this archive. With GPT-6.3 Astra, I wrote a small program that uses the YouTube API to search for recordings of “Silent Night” in a number of languages. After ten days I had 39,275 videos from 29,666 YouTube channels. A look through the metadata narrowed the selection down to 3,631. One recording per channel.</p>
+            <p>What do you do with 3,631 recordings of “Silent Night”? I started by seeing what people were up to here in Tyrol. Hans Hölbling carried his flugelhorn all the way up the <a href="#0267"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Rumer</span> Spitze</a> to play “Silent Night” at the summit (49 views). Ida, Gerlinde and Elisabeth Kröll sing in the <a href="#1036"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>parish</span> church in Mayrhofen</a>. There’s even a <a href="#1976"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>seventh</span> verse</a> from Waidring.</p>
+            <p>I came across a remarkable number of recordings from 2020. At 339, there were more than in the previous two years combined. 92 were uploaded on Christmas Eve alone. “<span lang="de">Weihnochtn is erscht, wenn die Musi as Stille Nacht in da Kirchn spült</span>,” the <a href="#1325"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Anger</span> village band</a> wrote in the description of their video that year. It’s only Christmas once the band plays “Silent Night” in church. As you may recall, that proved a little tricky in 2020, so the musicians each recorded their part from their “home office”. “<span lang="de">Frohe Weihnachten und schei gsund bleim!</span>” Merry Christmas and stay well!</p>
+            <p>There are recordings of <a href="#3067"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>teenagers</span> singing in a courtyard in Mandalay</a>, of <a href="#3333"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>customers</span> playing drinking glasses in a coffee shop in New York State</a> and, of course, an <a href="#2129"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>8-bit</span> version for the Game Boy</a>.</p>
+            <p class="finds">At 11.57 pm, some 400 people are singing in <a href="#1484"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Wörgl</span></a>. On a bench at <a href="#1924"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Portland Airport</span></a>, someone is humming along to a ukulele, having forgotten the words. We’ve got <a href="#0125"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>handbells</span></a> on Guam, <a href="#0568"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>steel pans</span></a> from the Caribbean island of Nevis and <a href="#2409"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>two</span> sets of bagpipes</a> in the Grotta Gigante. <a href="#1399"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Junji Koyama</span></a> made himself a slide whistle out of a radish. His daughter sings along. The cat gets the last word. And then there are the musical saws! <a href="#1789"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>With a piano</span></a>, <a href="#1564"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>with a mandolin</span></a>, <a href="#1904"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>with a cello</span></a>. <a href="#0134"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>David Stützel</span></a> plays a “real” saw from the hardware store. <a href="#0141"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>Naoaki Nishimura</span></a> plays in three parts, sometimes even four. All by himself.</p>
+            <p>I’m particularly fond of <a href="#3313"><span class="marked"><svg aria-hidden="true" class="tvMark" viewBox="0 0 28 26"><use href="#retroTV"/></svg>this</span> recording from 1996</a>. A man plays “Silent Night” on his carpenter’s saw. Thirteen years later the recording finds its way onto YouTube. It’s the only video the family has of their father playing the saw. “It is absolutely priceless to us now.”</p>
+            <p>636 views.</p>
+</section>
+            </div>
+          </article>
+        </div>
+        <button id="foldAway" title="Brief zurücklegen" aria-label="Brief zurücklegen"><svg viewBox="0 0 20 20"><path d="M5 5l10 10M5 15 15 5"/></svg></button>
+        <button id="moreLetter" aria-label="Im Brief weiterlesen"><svg viewBox="0 0 20 14"><path d="m3 4 7 6 7-6"/></svg></button>
+      </div>
+    </aside>
+    <div id="notice" role="status">
+      <p id="problem"></p>
+      <p id="message"></p><a id="direct" target="_blank" rel="noopener">Auf YouTube öffnen ↗</a>
+    </div>
+  </main>
+  <script>
+    'use strict';
+    const element = id => document.getElementById(id);
+    const noise = element('switch'), slot = element('player-slot'), message = element('message');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const validViews = count => Number.isSafeInteger(count) && count >= 0;
+    const viewFormat = new Intl.NumberFormat('de-AT');
+    let all = [], current, player, ready = false;
+    let pending = null, timer, animationFrame, awaitingPlay = false;
+    let audio, tone, muted = false;
+    let powered = false, warming = false, generation = 0, apiPromise;
+    let retryStation = null, retriesLeft = 0;
+    const unavailable = new Set();
+
+    // Playback time is cumulative across channels. A paused player, buffering
+    // and a hidden page should not attract new visitors.
+    let played = 0, since = null, active = false;
+    function playClock(running) {
+      const now = performance.now();
+      if (since !== null) played += (now - since) / 1000;
+      since = running && powered && !document.hidden ? now : null;
+      active = since !== null;
+      letter.classList.toggle('playing',active);
+    }
+    function listeningTime() {
+      return played + (since === null ? 0 : (performance.now() - since) / 1000);
+    }
+    const canPlay = () => powered && !document.hidden;
+
+    function readCollection(data) {
+      if (!Array.isArray(data)) throw new TypeError('collection');
+      const ids = new Set();
+      return data.filter(record => {
+        if (typeof record?.id !== 'string' || !/^[\w-]{11}$/.test(record.id) || ids.has(record.id)) return false;
+        ids.add(record.id);
+        return true;
+      });
+    }
+
+    function startTime(duration) {
+      if (!Number.isFinite(duration) || duration <= 5) return 0;
+      const last = Math.min(duration / 3, duration - 5);
+      const first = Math.min(5, duration / 10, last);
+      return first + Math.random() * (last - first);
+    }
+
+    function choose(pool) {
+      if (!pool.length) return;
+      const options = pool.length === 1 ? pool : pool.filter(record => record.id !== current?.id);
+      // A low saved view count increases the odds, without closing the dial
+      // to other performances. Shuffling exhausts the pool before repeating.
+      const weight=item=>!validViews(item.view_count)?1:item.view_count<100?3:item.view_count<1000?2:1;
+      let n=Math.random()*options.reduce((sum,item)=>sum+weight(item),0);
+      const record=options.find(item=>(n-=weight(item))<0) || options[options.length-1];
+      return { ...record, startSeconds: startTime(record.duration_seconds) };
+    }
+
+    function unlockAudio() {
+      try {
+        const Audio = window.AudioContext || window.webkitAudioContext;
+        if (!Audio) return;
+        audio ??= new Audio();
+        if (audio.state === 'suspended') {
+          audio.resume().then(() => { if (!noise.hidden && !tone) tuneSound(); }).catch(() => {});
+        }
+      } catch { /* The animation also works silently. */ }
+    }
+
+    function tuneSound() {
+      if (!audio || audio.state !== 'running' || muted || player.isMuted() || player.getVolume() === 0) return;
+      try {
+        const oscillator = audio.createOscillator();
+        const level = audio.createGain();
+        const now = audio.currentTime;
+        oscillator.type = 'triangle';
+        oscillator.frequency.setValueAtTime(1310, now);
+        oscillator.frequency.exponentialRampToValueAtTime(87, now + .11);
+        level.gain.setValueAtTime(.0001, now);
+        level.gain.exponentialRampToValueAtTime(.055 * player.getVolume() / 100, now + .009);
+        level.gain.exponentialRampToValueAtTime(.0001, now + .13);
+        oscillator.connect(level).connect(audio.destination);
+        oscillator.onended = () => { oscillator.disconnect(); level.disconnect(); };
+        oscillator.start(now);
+        oscillator.stop(now + .14);
+        tone = oscillator;
+      } catch { /* Playback is independent of the tuning sound. */ }
+    }
+
+    function savedViews(record) {
+      if (!validViews(record.view_count)) return '';
+      const count = viewFormat.format(record.view_count) + (record.view_count === 1 ? ' view' : ' views');
+      const stamp = Date.parse(record.metadata_at);
+      return Number.isFinite(stamp) ? count + '\u2003' + new Date(stamp).toISOString().slice(0, 10) : count;
+    }
+
+    function showRecord(record) {
+      current = record;
+      annotateStation(current);
+      syncChannelLink();
+      cueTag(record);
+      // The channel display also serves as the programme label and link.
+      const link = element('youtube');
+      const details = [];
+      if (typeof record.title === 'string' && record.title) details.push(record.title);
+      if (typeof record.creator === 'string' && record.creator) details.push(record.creator);
+      const views = savedViews(record);
+      if (views) details.push(views);
+      link.title = [...details,local('Auf YouTube öffnen ↗','Open on YouTube ↗')].join('\n');
+      link.href = element('direct').href = 'https://www.youtube.com/watch?v=' + record.id;
+      displayKey = '';
+      updateDisplay();
+    }
+
+    function loadRecord(record) {
+      showRecord(record);
+      beginStart();
+      if (!ready) {
+        startReceiver();
+        return;
+      }
+      watchStart();
+      player.loadVideoById({videoId:record.id,startSeconds:record.startSeconds});
+    }
+
+    // 0000 is a deliberate detour. It never enters the song catalogue.
+    const secret = Object.freeze({
+      id:'XGxIE1hr0w4', title:'Rick Astley – Never Gonna Give You Up (New Year’s Eve)', creator:'BBC', startSeconds:0
+    });
+    const channelNumbers = new Map();
+    const channelNumber = record => channelNumbers.get(record?.id) || 0;
+    let volume = 50, lastAudible = volume, volumeUntil = 0, displayKey = '';
+    let quietStart = false, startCheck, buttonTimer;
+    function clearPrompt() {
+      quietStart = false;
+      element('sound').classList.remove('prompt');
+    }
+    let volumeTimer, held = null;
+    const sections = [
+      'M1 0H9L7.6 1.5H2.4Z','M10 .7V8L8.4 7V2.3Z',
+      'M10 9V16.3L8.4 14.7V10Z','M1 17H9L7.6 15.5H2.4Z',
+      'M0 9L1.6 10V14.7L0 16.3Z','M0 .7L1.6 2.3V7L0 8Z',
+      'M.8 8.5L2 7.7H8L9.2 8.5L8 9.3H2Z'
+    ];
+    const segments = [63,6,91,79,102,109,125,7,127,111];
+    function updateDisplay() {
+      const reading = powered && !held?.preview && performance.now()<volumeUntil;
+      const number = reading ? (muted?0:volume) : channelNumber(held?.preview || pending || current);
+      const value = powered ? String(number).padStart(reading ? 2 : 4,'0') : '8888';
+      const label = reading ? 'VOL' : 'CH';
+      const text = !powered?local('Aus','Off'):reading?local('Lautstärke ','Volume ')+number+' %':local('Kanal ','Channel ')+value;
+      if (displayKey === text) return;
+      displayKey = text;
+      const display = element('display');
+      display.setAttribute('aria-label',text);
+      const link = element('youtube');
+      if (powered) {
+        if (!held?.preview) link.setAttribute('aria-label', text + ', ' + link.title);
+      }
+      else {
+        link.removeAttribute('href');
+        link.removeAttribute('aria-label');
+        link.removeAttribute('title');
+      }
+      element('legend').textContent=label;
+      const digits=element('digits');
+      const svgNS = 'http://www.w3.org/2000/svg';
+      // Once the display has four digits, scanning only changes segment states.
+      while(digits.childElementCount>value.length)digits.lastChild.remove();
+      for (let j=0;j<value.length;j++){
+        let svg=digits.children[j];
+        if (!svg){
+          svg=document.createElementNS(svgNS,'svg');
+          svg.setAttribute('viewBox','0 0 10 17');
+          for (const shape of sections){
+            const path=document.createElementNS(svgNS,'path');
+            path.setAttribute('d',shape);
+            svg.appendChild(path);
+          }
+          digits.appendChild(svg);
+        }
+        if(svg.dataset.digit===value[j])continue;
+        svg.dataset.digit=value[j];
+        const mask=segments[Number(value[j])];
+        sections.forEach((_,i)=>svg.children[i].classList.toggle('lit',!!(mask&(1<<i))));
+      }
+    }
+    function volumeReadout() {
+      volumeUntil=performance.now()+1550;
+      clearTimeout(volumeTimer);
+      volumeTimer=setTimeout(updateDisplay,1560);
+      updateDisplay();
+    }
+    // One gesture owns the timer. A cancellation discards the preview.
+    function endPress() {
+      if(!held)return;
+      clearTimeout(held.timer);
+      held.key.classList.remove('held');
+      const preview=held.preview;
+      held=null;
+      if(preview){
+        updateDisplay();
+        element('display').setAttribute('aria-live','polite');
+      }
+    }
+    function bindHold(id,tap,delay,repeat) {
+      const key=element(id);
+      let ignoreClick=false;
+      function start(pointer,code){
+        endPress();
+        const press=held={key,pointer,code,repeated:false,preview:null};
+        const startTime=performance.now();
+        key.classList.add('held');
+        function tick(){
+          if(held!==press)return;
+          if(!canPlay()||key.disabled){endPress();return;}
+          press.repeated=true;
+          const wait=repeat(press,performance.now()-startTime);
+          if(press.preview){
+            element('display').setAttribute('aria-live','off');
+            updateDisplay();
+          }
+          if(wait && held===press)press.timer=setTimeout(tick,wait);
+        }
+        press.timer=setTimeout(tick,delay);
+      }
+      function release(){
+        const {preview,repeated,code}=held;
+        endPress();
+        if(!canPlay()||key.disabled)return;
+        // A short pointer tap keeps native click semantics. On a long
+        // press pointerup commits once, even if Safari omits the click.
+        if(preview)tap(preview);
+        else if(!repeated){
+          if(code)tap();
+          else ignoreClick=false;
+        }
+      }
+      key.addEventListener('pointerdown',e=>{
+        if(!e.isPrimary||e.button!==0||key.disabled)return;
+        ignoreClick=true;
+        key.setPointerCapture(e.pointerId);
+        start(e.pointerId,null);
+      });
+      key.addEventListener('pointerup',e=>{
+        if(held?.key===key && held.pointer===e.pointerId)release();
+      });
+      for(const type of ['pointercancel','lostpointercapture']){
+        key.addEventListener(type,e=>{
+          if(held?.key===key && held.pointer===e.pointerId)endPress();
+        });
+      }
+      key.addEventListener('contextmenu',e=>e.preventDefault());
+      key.addEventListener('keydown',e=>{
+        if(![' ','Enter'].includes(e.key)||e.metaKey||e.altKey||e.ctrlKey)return;
+        e.preventDefault();
+        if(!e.repeat)start(null,e.key);
+      });
+      key.addEventListener('keyup',e=>{
+        if(held?.key!==key || held.code!==e.key)return;
+        e.preventDefault();
+        release();
+      });
+      key.addEventListener('blur',()=>{if(held?.key===key && held.code)endPress();});
+      key.addEventListener('click',e=>{
+        if(e.detail===0 || !ignoreClick)tap();
+      });
+    }
+    window.addEventListener('blur',endPress);
+    window.addEventListener('keydown',e=>{if(e.key==='Escape')endPress();});
+    function applyVolume() {
+      if (!ready) return;
+      // Apply only to the embedded player, never to the computer's mixer.
+      player.setVolume(volume);
+      if (muted) player.mute();
+      else player.unMute();
+      if (muted && tone) {tone.stop();tone=null;}
+    }
+    function changeVolume(delta) {
+      if(!powered||!ready) return;
+      clearPrompt();
+      const next=Math.max(0,Math.min(100,(muted?0:volume)+delta));
+      if(next>0)lastAudible=next;
+      volume=next;
+      muted=next===0;
+      applyVolume();
+      volumeReadout();
+      refreshKeys();
+    }
+    for (const [id,delta] of [['quieter',-5],['louder',5]]) {
+      bindHold(id,()=>changeVolume(delta),375,()=>{
+        changeVolume(delta);
+        return 115;
+      });
+    }
+    // Scan the dial locally. Only the station visible on release reaches
+    // YouTube, the paper tag and the playback history.
+    function adjacentStation(step,from=current) {
+      const start = from===secret && step<0 ? 0 : channelNumber(from)-1;
+      for(let i=1;i<=all.length;i++){
+        const station=all[(start+step*i+all.length)%all.length];
+        if(station.id!==from.id && !unavailable.has(station.id))return station;
+      }
+    }
+    for(const [id,step] of [['channel',1],['previous',-1]]){
+      const advance=from=>step<0 && channelNumber(from)===1 ? secret : adjacentStation(step,from);
+      bindHold(id,(station=advance(current))=>{
+        if(station===secret){tuneZero();return;}
+        if(station?.id===current.id)return;
+        // Failed embeds should still move one channel in the chosen direction.
+        changeChannel(()=>{
+          const next=station || adjacentStation(step);
+          station=null;
+          return next && choose([next]);
+        });
+      },380,(press,elapsed)=>{
+        const next=advance(press.preview || current);
+        if(!next)return;
+        press.preview=next;
+        // A deliberate first step, then accelerate up to 20 channels/s.
+        return 50+280*Math.exp(-(elapsed-380)/850);
+      });
+    }
+    const heard=new Set();
+    function shuffleStation() {
+      const previous=current?.id;
+      return ()=>{
+        const options=all.filter(r=>!unavailable.has(r.id)&&
+          (all.length===1||(r.id!==current?.id && r.id!==previous)));
+        let fresh=options.filter(r=>!heard.has(r.id));
+        if(!fresh.length && options.length){
+          heard.clear();
+          fresh=options;
+        }
+        return choose(fresh);
+      };
+    }
+    function tuneZero() {
+      if (current !== secret) changeChannel(()=>secret);
+    }
+    // Long-press shuffle for 0000. Both sides of the rocker are free to scan.
+    bindHold('next',station=>{
+      if(station===secret)tuneZero();
+      else changeChannel(shuffleStation());
+    },3000,press=>{press.preview=secret;});
+    element('sound').addEventListener('click',()=>{
+      if(!powered||!ready)return;
+      clearPrompt();
+      muted=!muted;
+      if(!muted && volume===0)volume=lastAudible;
+      applyVolume();
+      volumeReadout();
+      refreshKeys();
+    });
+    function refreshKeys() {
+      const switching = pending !== null || warming;
+      const locked = !powered || !all.length || switching;
+      element('channel').disabled = element('previous').disabled = locked;
+      element('next').disabled = locked || (all.length < 2 && current !== secret);
+      element('play').disabled = !powered || switching;
+      for(const id of ['sound','louder','quieter'])element(id).disabled=!ready;
+      const state=ready?player.getPlayerState():-1;
+      const playing=state===1||state===3;
+      element('play').classList.toggle('on',playing);
+      element('sound').classList.toggle('off',muted);
+      const action=powered?'ausschalten':'einschalten';
+      element('power').setAttribute('aria-label','Fernseher '+action);
+      element('power').title=powered?'Ausschalten':'Einschalten';
+      for(const [id,label] of [['play',playing?'Pausieren':'Abspielen'],['sound',muted?'Ton einschalten':'Ton ausschalten']]){
+        element(id).setAttribute('aria-label',label);
+        element(id).title=label;
+      }
+      if(english())translateControls();else updateDisplay();
+    }
+    updateDisplay();
+
+    function cancelAnimation() {
+      clearTimeout(timer);
+      cancelAnimationFrame(animationFrame);
+      noise.hidden = true;
+      if (tone) { tone.stop(); tone = null; }
+    }
+
+    function finishSwitch(playNext = true) {
+      if (!pending) return;
+      const next = pending;
+      pending = null;
+      cancelAnimation();
+      slot.hidden = !powered || !player;
+      if (playNext && canPlay()) loadRecord(next);
+      else if (powered) {cueTag(current,true);annotateStation(current);}
+      refreshKeys();
+    }
+
+    function showStatic() {
+      if (!pending || !noise.hidden) return;
+      clearTimeout(timer);
+      if (!canPlay()) { finishSwitch(false); return; }
+      timer = setTimeout(finishSwitch, 600);
+      const context = noise.getContext('2d');
+      if (!context) { finishSwitch(); return; }
+      slot.hidden = true;
+      noise.hidden = false;
+      const { width, height } = noise;
+      const frame = context.createImageData(width, height);
+      const pixels = frame.data;
+      const started = performance.now();
+
+      function paint(now) {
+        const progress = (now - started) / 360;
+        if (progress >= 1) { finishSwitch(); return; }
+        const beam = progress * height * 1.4 - height * .2;
+        for (let y = 0; y < height; y++) {
+          const line = Math.max(0, 1 - Math.abs(y - beam) / 5) * 92;
+          const base = (y % 2 ? 18 : 28) + line;
+          for (let x = 0; x < width; x++) {
+            const i = (y * width + x) * 4;
+            const value = base + Math.random() * 91;
+            pixels[i] = value * .88;
+            pixels[i + 1] = value;
+            pixels[i + 2] = value * .91;
+            pixels[i + 3] = 255;
+          }
+        }
+        context.putImageData(frame, 0, 0);
+        animationFrame = requestAnimationFrame(paint);
+      }
+      paint(started);
+      tuneSound();
+    }
+
+    const atRest = s => [-1,0,2,5].includes(s);
+    function changeChannel(pick, direct = false) {
+      if (pending || warming || !canPlay()) return;
+      endPress();
+      const next = pick();
+      if (!next) {
+        message.textContent = 'Kein weiterer abspielbarer Kanal in dieser Auswahl.';
+        return;
+      }
+      cancelStart();
+      retryStation = direct || next === secret ? null : pick;
+      retriesLeft = 3;
+      volumeUntil=0;
+      playClock(false);
+      if (!ready || reduced.matches) { loadRecord(next); return; }
+      unlockAudio();
+      pending = next;
+      annotateStation(next);
+      cueTag(next);
+      refreshKeys();
+      if (atRest(player.getPlayerState())) {
+        showStatic();
+      } else {
+        timer = setTimeout(finishSwitch, 700);
+        player.pauseVideo();
+      }
+    }
+
+    element('play').addEventListener('click', () => {
+      if (warming || pending || !canPlay()) return;
+      if (!ready) {
+        beginStart();
+        startReceiver();
+        return;
+      }
+      const state=player.getPlayerState();
+      if(state===1||state===3){
+        cancelStart();
+        playClock(false);
+        player.pauseVideo();
+      }else{
+        beginStart();
+        if(quietStart) {
+          clearPrompt();
+          muted=false;
+          applyVolume();
+        }
+        if(!player.getVideoData?.()?.video_id || unavailable.has(current.id)){
+          unavailable.delete(current.id);
+          loadRecord(current);
+        }else{
+          watchStart();
+          player.playVideo();
+        }
+      }
+    });
+    function pausePage() {
+      cancelStart();
+      endPress();
+      playClock(false);
+      if (pending) {
+        finishSwitch(false);
+        syncChannelLink();
+      }
+      if (ready) player.pauseVideo();
+      else if (powered) setPower(false);
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) pausePage();
+      else refreshKeys();
+    });
+    window.addEventListener('pagehide', pausePage);
+
+    // Never construct a hidden or background embed. Turning off destroys it.
+    function getAPI() {
+      if (window.YT?.Player) return Promise.resolve();
+      if (apiPromise) return apiPromise;
+      apiPromise = new Promise((resolve,reject) => {
+        const script = document.createElement('script');
+        const fail = () => { script.remove(); apiPromise = null; reject(Error('YouTube')); };
+        const timeout = setTimeout(fail,13000);
+        window.onYouTubeIframeAPIReady = () => { clearTimeout(timeout); resolve(); };
+        script.src = 'https://www.youtube.com/iframe_api';
+        script.onerror = () => { clearTimeout(timeout); fail(); };
+        document.head.appendChild(script);
+      });
+      return apiPromise;
+    }
+    // Keep playback intent separate from the observed YouTube state. A pause,
+    // power-off or channel change cancels all remaining attempts for this song.
+    let advanceArmed=false, receiverCheck, checkStep=0, lastProgress=0, lastPosition;
+    function cancelStart() {
+      clearTimeout(startCheck);
+      awaitingPlay=false;
+      advanceArmed=false;
+    }
+    function beginStart() {
+      cancelStart();
+      message.textContent='';
+      checkStep=0;
+      lastProgress=performance.now();
+      lastPosition=undefined;
+      awaitingPlay=true;
+    }
+    function indicateMutedStart() {
+      muted=quietStart=true;
+      element('sound').classList.add('prompt');
+    }
+    function started() {
+      clearTimeout(startCheck);
+      if(!muted && awaitingPlay && player.isMuted())indicateMutedStart();
+      awaitingPlay=false;
+      advanceArmed=true;
+      if(current!==secret)heard.add(current.id);
+      message.textContent='';
+      playClock(true);
+      refreshKeys();
+    }
+    function silentOrPrompt() {
+      if(!canPlay() || !ready || !awaitingPlay || pending)return;
+      if(player.getPlayerState()===1){started();return;}
+      clearTimeout(startCheck);
+      if(!muted && checkStep<2){
+        checkStep=2;
+        indicateMutedStart();
+        player.mute();
+        watchStart(3700);
+        player.playVideo();
+      }else{
+        cancelStart();
+        playClock(false);
+        message.textContent='Zum Abspielen die Play-Taste drücken.';
+      }
+      refreshKeys();
+    }
+    function tryAnother(permanent) {
+      const continuePlayback=awaitingPlay||advanceArmed;
+      cancelStart();
+      playClock(false);
+      if(permanent && current!==secret)unavailable.add(current.id);
+      if(continuePlayback && !held?.preview && canPlay() && current!==secret && retriesLeft>0){
+        const next=retryStation?.();
+        if(next && next.id!==current.id){
+          retriesLeft--;
+          loadRecord(next);
+          refreshKeys();
+          return;
+        }
+      }
+      message.textContent='Hier nicht abspielbar. Bitte den Kanal wechseln.';
+      refreshKeys();
+    }
+    function watchStart(delay=1400) {
+      clearTimeout(startCheck);
+      const version=generation, station=current;
+      lastPosition ??= player.getCurrentTime();
+      startCheck=setTimeout(()=>{
+        if(version!==generation || current!==station || !canPlay() || !ready || pending || !awaitingPlay)return;
+        const state=player.getPlayerState();
+        if(state===1 && player.getVideoData?.()?.video_id===station.id){started();return;}
+        // During a pre-roll the clock can move while the song is still
+        // UNSTARTED. Leave playback and its volume alone while it progresses.
+        const position=player.getCurrentTime();
+        const moving=position>lastPosition+.05;
+        lastPosition=position;
+        if(moving){
+          lastProgress=performance.now();
+          watchStart(1600);
+          return;
+        }
+        if(state===3){
+          if(performance.now()-lastProgress<16000)watchStart(1600);
+          else tryAnother(false);
+          return;
+        }
+        // Some embeds stay cued or paused without firing onAutoplayBlocked.
+        if(checkStep===0){
+          checkStep=1;
+          watchStart(2000);
+          player.playVideo();
+        }else silentOrPrompt();
+      },delay);
+    }
+    function dropReceiver() {
+      generation++;
+      clearTimeout(receiverCheck);
+      warming=false;
+      element('phosphor').hidden=true;
+      if(player){try{player.destroy();}catch{}}
+      player=null;
+      slot.replaceChildren();
+      slot.hidden=true;
+    }
+    function receiverFailed(version) {
+      if(!powered||version!==generation||ready)return;
+      dropReceiver();
+      cancelStart();
+      message.textContent='YouTube antwortet nicht. Mit Play erneut versuchen.';
+      refreshKeys();
+    }
+    function mountReceiver(version, frame) {
+      if(!powered || generation!==version || player || !frame.isConnected)return;
+      const valid=()=>powered && generation===version;
+      let blockedBeforeReady=false;
+      player=new YT.Player(frame,{
+        events:{
+          onReady:()=>{
+            if(!valid())return;
+            clearTimeout(receiverCheck);
+            warming=false;
+            element('phosphor').hidden=true;
+            ready=true;
+            const state=player.getPlayerState();
+            player.setVolume(volume);
+            if(muted)player.mute();
+            if(!canPlay() || !awaitingPlay)player.pauseVideo();
+            else if(state===1)started();
+            else if(blockedBeforeReady)silentOrPrompt();
+            else{
+              lastProgress=performance.now();
+              watchStart();
+              if(state!==3)player.playVideo();
+            }
+            refreshKeys();
+          },
+          onAutoplayBlocked:()=>{
+            if(!valid() || pending || !awaitingPlay)return;
+            if(!ready){blockedBeforeReady=true;return;}
+            silentOrPrompt();
+          },
+          onStateChange:event=>{
+            if(!valid() || !ready)return;
+            const state=event.data;
+            if(document.hidden){if(state===1)pausePage();return;}
+            if(pending){
+              if(noise.hidden && atRest(state) && atRest(player.getPlayerState())){
+                showStatic();
+              }else if(!noise.hidden && !atRest(state))finishSwitch();
+              refreshKeys();
+              return;
+            }
+            const id=player.getVideoData?.()?.video_id;
+            if(id && id!==current.id)return;
+            if(state===1){started();return;}
+            playClock(false);
+            if(state===0 && advanceArmed){
+              advanceArmed=false;
+              if(!held?.preview && canPlay() && (current===secret||all.length>1))changeChannel(shuffleStation());
+            }else if(state===2 && !awaitingPlay)advanceArmed=false;
+            refreshKeys();
+          },
+          onError:event=>{
+            if(!valid())return;
+            if(pending){finishSwitch();return;}
+            if([2,5,100,101,150].includes(event.data)){
+              // An unavailable first video can fail even before onReady.
+              if(!ready)dropReceiver();
+              tryAnother(event.data!==5);
+              return;
+            }
+            if(!ready){receiverFailed(version);return;}
+            cancelStart();
+            playClock(false);
+            message.textContent='Hier nicht abspielbar. Bitte den Kanal wechseln.';
+            refreshKeys();
+          }
+        }
+      });
+      refreshKeys();
+    }
+
+    async function startReceiver() {
+      const version = generation;
+      const initial = current;
+      clearTimeout(receiverCheck);
+      receiverCheck=setTimeout(()=>receiverFailed(version),16000);
+      warming = true;
+      element('phosphor').hidden = reduced.matches;
+      message.textContent = '';
+      refreshKeys();
+      // Start the visible embed in the power click, before the first await.
+      // Attach the API to this exact frame without navigating it a second time.
+      const frame = document.createElement('iframe');
+      frame.id = 'player';
+      frame.title = local('Stille Nacht auf YouTube','Silent Night on YouTube');
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      const params = new URLSearchParams({
+        origin:location.origin, enablejsapi:1, autoplay:muted?0:1, playsinline:1,
+        start:Math.floor(initial.startSeconds), controls:0, rel:0
+      });
+      frame.src = 'https://www.youtube.com/embed/' + initial.id + '?' + params;
+      slot.hidden = false;
+      slot.replaceChildren(frame);
+      try {
+        await getAPI();
+        mountReceiver(version,frame);
+      } catch {
+        receiverFailed(version);
+      }
+    }
+
+    function clickRelay() {
+      if (!audio || muted) return;
+      try {
+        const duration = .072;
+        const buffer = audio.createBuffer(1,Math.floor(audio.sampleRate*duration),audio.sampleRate);
+        const b = buffer.getChannelData(0);
+        for (let i=0;i<b.length;i++) {
+          const t = i/audio.sampleRate;
+          const ring = Math.sin(t*1980)+.58*Math.sin(t*820);
+          b[i] = (.074*ring+.15*(Math.random()-.5))*Math.exp(-95*t)
+            + (t>.027 ? .086*(Math.random()-.5)*Math.exp(-166*(t-.027)) : 0);
+        }
+        const source = audio.createBufferSource();
+        source.buffer = buffer;
+        const gain=audio.createGain();
+        gain.gain.value=volume/100;
+        source.connect(gain);gain.connect(audio.destination);
+        source.onended = () => {source.disconnect();gain.disconnect();};
+        source.start();
+      } catch { /* Optional mechanical sound. */ }
+    }
+    const tag=element('tag'), hanger=element('hanger');
+    const summitId='BuZXDAAcjTI';
+    function placeTag(glassTop,glassLeft) {
+      // The tie stays on the bare stem. Only the free end moves when
+      // the listener brings the reverse of the tag closer to read it.
+      const beside=!portrait && (glassTop<193 || glassLeft>=205 && glassTop<283);
+      const phone=portrait && W<570;
+      const compact=phone || !beside && glassTop<224;
+      const fw=Math.round(min(112,max(60,min(W*.18,H*.128))));
+      const fh=Math.round(fw*1.29);
+      // On the shortest phones put the notes beside the robin.
+      let bw=min(W-28,max(244,min(280,W*.19)));
+      let bh=max(144,min(202,glassTop-(compact?36:62)));
+      let inset=min(W*.155,max(W*.12,124));
+      if (beside && !(reading && glassLeft<186)) {
+        bw=min(239,glassLeft-20);
+        bh=bw<190?214:194;
+        inset=min(glassLeft*.5,158);
+      } else if (phone) {
+        bw=lowRidge?max(174,min(210,Math.round(W*.49))):227;
+        bh=Math.round(min(159,max(139,T-.155*S-29)));
+        inset=min(bw*.5+9,W*.277);
+      }
+      bw=Math.round(bw);
+      bh=Math.round(bh);
+      const pin=Math.round(min(218,max(51,inset)));
+      // The attachment point is at 59% x 53% on this photograph.
+      const spread=Math.round(min(410,max(160,pin*1.93)));
+      const twig=Math.round(min(spread*.155,phone?min(18,glassTop*.069):compact?10:beside?20:glassTop*.079));
+      const drop=Math.round(twig+min(78,max(31,H*.055)));
+      const x=max(0,bw*.5+(lowRidge?7:beside?10:14)-pin);
+      const topLimit=phone?max(33,min(53,T-bh-.155*S+9)):drop;
+      const y=Math.round(beside?drop:min(drop,topLimit,glassTop-bh-8));
+      const dims={pin,twig,spread,fw,fh,bw,bh,fs:min(17,Math.max(14,bh/11.1)),
+        line:drop-twig,distance:Math.hypot(x,y-twig),lift:max(drop+fh,y+bh)+22};
+      for (const [k,v] of Object.entries(dims))hanger.style.setProperty('--'+k,v+'px');
+      hanger.style.setProperty('--angle',Math.atan2(x,y-twig)+'rad');
+      hanger.classList.toggle('compact',compact);
+      hanger.classList.toggle('narrow',beside && bw<206);
+    }
+    function turnTag(open) {
+      tag.setAttribute('aria-expanded',String(open));
+      hanger.classList.toggle('reading',open);
+      tag.setAttribute('aria-label',open?
+        local('Anhänger zurückdrehen. ','Turn tag back. ')+['tagStation','tagTitle','tagAuthor','tagNote','tagFoot']
+          .map(k=>element(k).textContent).filter(Boolean).join(', '):local('Anhänger umdrehen und Infos zur Aufnahme lesen','Turn the tag over to read about the recording'));
+    }
+    function printTag(record,open=true) {
+      const no=String(channelNumber(record)).padStart(4,'0');
+      const summit=record.id===summitId;
+      element('tagNo').textContent=no;
+      element('tagTitle').classList.toggle('extended',!summit && record.title?.length>30);
+      element('tagTitle').textContent=summit?'Rumer Spitze':record.title;
+      element('tagAuthor').textContent=record.creator;
+      element('tagNote').textContent=summit?local('Flügelhorn am Gipfelkreuz über Innsbruck, 2019.','Flugelhorn by the summit cross above Innsbruck, 2019.'):'';
+      const seconds=record.duration_seconds;
+      const length=seconds?Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'):'';
+      element('tagStation').textContent=no+(length?'\u2003'+length:'');
+      const foot=element('tagFoot');
+      const info=savedViews(record)||(record===secret?'Sonderprogramm':'Stille Nacht');
+      foot.replaceChildren();
+      for (const part of info.split('\u2003')) {
+        const label=document.createElement('span');
+        label.textContent=part;
+        if(foot.firstChild)foot.append('\u2003');
+        foot.append(label);
+      }
+      turnTag(open);
+    }
+
+    // Start the half-turn with the tuner. The same record is delivered
+    // again when playback starts, so it must not trigger a second turn.
+    const leaf=tag.querySelector('.tilt');
+    let tagRecord=null, flip=null;
+    function stopFlip() {
+      if (!flip) return;
+      flip.onfinish=null;
+      flip.cancel();
+      flip=null;
+    }
+    function cueTag(record,instant=false) {
+      if (!record || record===tagRecord) return;
+      const spin=tagRecord && record.id!==tagRecord.id && !instant &&
+        !reduced.matches && !document.hidden && leaf.animate && hanger.classList.contains('reading');
+      stopFlip();
+      tagRecord=record;
+      if(reading){printTag(record,false);return;}
+      if (!spin) { printTag(record); return; }
+      // Only ever face the viewer with legible type. Change the ink
+      // edge-on and use the opposite edge for the incoming face.
+      const pose=(angle,k=1)=>'perspective(1500px) rotateY('+angle+'deg) scale('+k+')';
+      flip=leaf.animate([{transform:pose(0)},{transform:pose(-90,.91)}],
+        {duration:155,easing:'ease-in',fill:'forwards'});
+      flip.onfinish=()=>{
+        stopFlip();
+        printTag(record);
+        flip=leaf.animate([{transform:pose(90,.91)},{transform:pose(-3),offset:.8},{transform:pose(0)}],
+          {duration:253,easing:'ease-out'});
+        flip.onfinish=()=>{flip=null;};
+      };
+    }
+    function manualTurn(open) {
+      if (!powered || !tagRecord) return;
+      stopFlip();
+      hanger.classList.add('manual');
+      printTag(tagRecord,open);
+    }
+    tag.onclick=()=>manualTurn(!hanger.classList.contains('reading'));
+    document.addEventListener('keydown',e=>{
+      if(e.key==='Escape' && hanger.classList.contains('reading'))manualTurn(false);
+    });
+    reduced.addEventListener('change',()=>{
+      if (reduced.matches && flip) { stopFlip(); printTag(tagRecord); }
+    });
+    hanger.hidden=false;
+
+    // Resolve links against the actual dial, including the four fixed presets.
+    function linkedStation() {
+      if (!/^#\d{4}$/.test(location.hash)) return;
+      const number = Number(location.hash.slice(1));
+      if (number === 0) return secret;
+      const station = all[number - 1];
+      if (station) return { ...station, startSeconds: 0 };
+    }
+    function syncChannelLink() {
+      const hash = '#' + String(channelNumber(current)).padStart(4,'0');
+      if (location.hash === hash) return;
+      // Only committed changes reach the URL. Zapping never fills Back history.
+      try { history.replaceState(history.state, '', hash); }
+      catch { /* Playback still works if the browser blocks history updates. */ }
+    }
+    function followChannelLink() {
+      if (!powered) return; // Power reads the latest link, even while the list loads.
+      const station = location.hash ? linkedStation() : openingRecord;
+      if (!station) { syncChannelLink(); return; }
+      endPress();
+      if (pending) finishSwitch(false);
+      if (station.id === current.id) { syncChannelLink(); return; }
+      if (warming) dropReceiver();
+      unavailable.delete(station.id);
+      changeChannel(() => station, true);
+    }
+    window.addEventListener('hashchange', () => {
+      if (document.hidden) {
+        document.addEventListener('visibilitychange', followChannelLink, { once:true });
+      } else followChannelLink();
+    });
+
+    // Keep the summit as the default opener, independent of its dial position.
+    const mountainLink = new URLSearchParams(location.search).get('start') === 'rumerspitze';
+    let openingRecord;
+    function setPower(on, requestedRecord=null) {
+      if (on === powered || (on && (!all.length || document.hidden))) return;
+      unlockAudio();
+      clickRelay();
+      generation++;
+      playClock(false);
+      powered = on;
+      annotateStation(on?current:null);
+      cancelStart();
+      clearTimeout(receiverCheck);
+      clearTimeout(buttonTimer);
+      element('power').classList.remove('click');
+      if (!reduced.matches) {
+        void element('power').offsetWidth;
+        element('power').classList.add('click');
+        buttonTimer=setTimeout(()=>element('power').classList.remove('click'),410);
+      }
+      document.body.classList.toggle('live',on);
+      tag.disabled=!on;
+      stopFlip();
+      tagRecord=null;
+      if (on) hanger.classList.remove('manual');
+      element('screen').hidden = !on;
+      element('glass').hidden = on;
+      element('glass').classList.toggle('afterglow',!on);
+      wake();
+      clearTimeout(volumeTimer);
+      volumeUntil=0;
+      endPress();
+      if (on) {
+        unavailable.clear();
+        element('problem').textContent = '';
+        // Keep the YouTube link available if the requested embed fails.
+        const linked = requestedRecord || linkedStation();
+        retryStation = linked || (mountainLink && openingRecord) ? null : shuffleStation();
+        retriesLeft = 3;
+        loadRecord(linked || openingRecord || retryStation());
+      } else {
+        if (quietStart) muted=false;
+        clearPrompt();
+        pending = null;
+        warming = awaitingPlay = ready = false;
+        cancelAnimation();
+        if (player) {
+          try { player.destroy(); } catch {}
+          player = null;
+        }
+        slot.replaceChildren();
+        slot.hidden = true;
+        element('phosphor').hidden = true;
+        message.textContent = '';
+        refreshKeys();
+      }
+    }
+    element('glass').onclick=()=>setPower(true);
+    element('power').onclick=()=>setPower(!powered);
+    setInterval(() => { if (!document.hidden && ready) refreshKeys(); },400);
+    (async () => {
+      try {
+        const catalogue = await catalogueRequest;
+        // Preserve the original four dial positions when expanding the catalogue.
+        const firstStations=['Gx-AhJxXVs8','hDIg15gPTSM','un8E1ZvBocw','wVA0SIhsF3E'];
+        const order=r=>firstStations.includes(r.id)?firstStations.indexOf(r.id):firstStations.length;
+        all = readCollection(catalogue)
+          .filter(record=>record.id!==secret.id)
+          .sort((a,b)=>order(a)-order(b)).slice(0,9999);
+        if (!all.length) {
+          element('problem').textContent = 'Keine freigegebene Fassung vorhanden.';
+          return;
+        }
+        all.forEach((record,i)=>channelNumbers.set(record.id,i+1));
+        const summit = all.find(record => record.id === summitId);
+        if (summit) openingRecord = { ...summit, startSeconds: 0 };
+        else if (mountainLink && !linkedStation()) element('problem').textContent = 'Die Rumer Spitze ist nicht mehr verfügbar. Beim Einschalten kommt eine andere Fassung.';
+        element('power').disabled = element('glass').disabled = false;
+      } catch {
+        element('problem').textContent = location.protocol === 'file:' ?
+          'Bitte über den lokalen HTTP-Server öffnen.' : 'Die Sammlung konnte nicht geladen werden.';
+      }
+    })();
+
+    // All positions use one lens calibration. Front keys, glass and the HTML video
+    // surface follow the same projection, including the 200px minimum height.
+    const main = document.querySelector('main'); let canvas = element('world');
+    const {min,max,sin,cos,exp,PI,abs,pow} = Math;
+    const clamp = v => min(1,max(0,v));
+    const mix = (a,b,f) => a+(b-a)*f;
+    let W,H,S,L,T,B,scale,portrait,ground,back,ratio,calibration,foreground,lowRidge;
+    let elapsed = 0, glow = 0, mouse = 0, eye = 0;
+    function rect(el,x,y,w,h) {
+      Object.assign(el.style,{left:x+'px', top:y+'px', width:w+'px', height:h+'px'});
+    }
+    // The single camera parameter drives the calibrated scene and the paper.
+    const envelope=element('envelope'), letter=element('letter'), pane=element('readingPane'),
+      closePaper=element('foldAway'), more=element('moreLetter'), signature=element('signature');
+    const stationLinks=[...pane.querySelectorAll('a[href^="#"]')];
+    let reading=false, reveal=0, slide=null, axis, letterBox;
+    const story=element('story'),unfold=element('unfold'),face=letter.querySelector('.paperFace');
+    const greetings=[...pane.querySelectorAll('.greeting [lang]')];
+    function labelFold(){
+      unfold.querySelector('span').textContent=story.hidden?local('Erzähl mir mehr!','Tell me more!'):local('Wieder einklappen','Fold back up');
+    }
+    function showStory(open,animate=true){
+      if(open===letter.classList.contains('expanded'))return;
+      const startHeight=face.offsetHeight;
+      for(const el of [story,face])for(const a of el.getAnimations())a.cancel();
+      story.hidden=!open;
+      letter.classList.toggle('expanded',open);
+      unfold.setAttribute('aria-expanded',String(open));
+      labelFold();
+      const motion=animate&&!reduced.matches;
+      if(motion){
+        const timing={duration:open?700:420,easing:'cubic-bezier(.22,.72,.24,1)'};
+        face.animate([{height:startHeight+'px'},{height:face.offsetHeight+'px'}],timing);
+        if(open)story.animate([
+          {transform:'perspective(1050px) rotateX(-89deg)',opacity:0,boxShadow:'0 -8px 24px #64441b60'},
+          {opacity:1,offset:.35},
+          {transform:'perspective(1050px) rotateX(0deg)',opacity:1,boxShadow:'0 0 0 #64441b00'}
+        ],{duration:760,easing:'cubic-bezier(.36,.06,.24,1)'});
+      }
+      pane.scrollTo({top:open?unfold.offsetTop-6:0,behavior:motion&&open?'smooth':'instant'});
+      letterProgress();
+    }
+    unfold.onclick=()=>showStory(story.hidden);
+    let signed=false;
+    function letterProgress(){
+      more.hidden=pane.scrollTop+pane.clientHeight>=pane.scrollHeight-4;
+      letter.classList.toggle('shortCard',story.hidden&&pane.clientHeight<280);
+      letter.classList.toggle('overflowing',story.hidden&&pane.scrollHeight>pane.clientHeight+8);
+      if(signed || !reading || reveal<.999)return;
+      const bounds=pane.getBoundingClientRect(),ink=signature.getBoundingClientRect();
+      if(ink.top+ink.height*.78>bounds.bottom-(story.hidden?40:0) || ink.bottom<bounds.top)return;
+      signed=true;
+      signature.setAttribute('class',reduced.matches?'':'writing');
+      // Keep the entire original outline visible after the pen has passed.
+      setTimeout(()=>signature.removeAttribute('class'),3290);
+    }
+    signature.setAttribute('class','waiting');
+    pane.addEventListener('scroll',letterProgress,{passive:true});
+    more.onclick=()=>pane.scrollBy({top:Math.max(108,pane.clientHeight*.72),behavior:reduced.matches?'instant':'smooth'});
+    function annotateStation(record){
+      for(const a of stationLinks){
+        if(powered && record && record.id===all[Number(a.hash.slice(1))-1]?.id)a.setAttribute('aria-current','true');
+        else a.removeAttribute('aria-current');
+      }
+    }
+    function openPaper(value){
+      if(reading===value)return;
+      reading=value;
+      endPress();
+      manualTurn(false);
+      envelope.setAttribute('aria-expanded',String(value));
+      envelope.inert=value;
+      letter.inert=!value;
+      main.classList.toggle('letter-view',value);
+      if(value)letter.style.visibility='visible';
+      slide={from:reveal,to:+value,start:performance.now(),duration:reduced.matches?0:Math.max(250,930*Math.abs(reveal-Number(value)))};
+      tickPaper(slide.start);
+    }
+    function tickPaper(now){
+      if(!slide)return;
+      const {from,to,start,duration}=slide;
+      const f=duration&&!reduced.matches?clamp((now-start)/duration):1;
+      reveal=mix(from,to,f*f*f*(10+f*(-15+6*f)));
+      layout();
+      due=0;
+      wake();
+      if(f<1){const move=slide;requestAnimationFrame(t=>{if(slide===move)tickPaper(t)});return;}
+      slide=null;
+      letter.style.visibility=reading?'visible':'hidden';
+      if(reading){pane.focus({preventScroll:true});letterProgress();}
+      else envelope.focus({preventScroll:true});
+    }
+    envelope.onclick=()=>openPaper(true);
+    closePaper.onclick=()=>openPaper(false);
+    document.addEventListener('keydown',e=>{
+      if(e.key==='Escape'&&reading){e.preventDefault();openPaper(false);}
+    });
+    for(const a of stationLinks){
+      a.title='Kanal '+a.hash.slice(1)+' von vorne abspielen';
+      a.addEventListener('click',e=>{
+        if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+        e.preventDefault();
+        const station=all[Number(a.hash.slice(1))-1];
+        if(!station){element('problem').textContent='Senderliste noch nicht verfügbar.';return;}
+        const track={...station,startSeconds:0};
+        if(!powered){setPower(true,track);return;}
+        endPress();
+        if(pending)finishSwitch(false);
+        if(warming)dropReceiver();
+        unavailable.delete(station.id);
+        changeChannel(()=>track,true);
+      });
+    }
+    const langs=[...letter.querySelectorAll('[data-locale]')];
+    const blocks=[...pane.querySelectorAll('section')];
+    function english(){return document.documentElement.lang==='en';}
+    function local(de,en){return english()?en:de;}
+    function letterLanguage(lang,remember=true){
+      const before=blocks.find(b=>!b.hidden);
+      const inGreeting=story.hidden || pane.scrollTop<unfold.offsetTop-30;
+      const old=[...before.children], top=pane.scrollTop;
+      const bottom=pane.scrollHeight-pane.clientHeight-top<5;
+      const line=top+pane.clientHeight*.32;
+      const index=Math.max(0,old.findLastIndex(el=>el.offsetTop<=line));
+      const part=(line-old[index].offsetTop)/max(1,old[index].offsetHeight);
+      document.documentElement.lang=lang;
+      document.title=local('Stille Nacht / Weihnachtsbrief','Silent Night / Christmas letter');
+      for(const btn of langs)btn.setAttribute('aria-pressed',String(btn.dataset.locale===lang));
+      for(const block of [...blocks,...greetings])block.hidden=block.lang!==lang;
+      labelFold();
+
+      letter.setAttribute('aria-label',local('Weihnachtsbrief von Daniel','A Christmas letter from Daniel'));
+      pane.setAttribute('aria-label',local('Brief lesen. Die unterstrichenen Aufnahmen schalten den Fernseher um.','Read the letter. Underlined recordings change the TV channel.'));
+      letter.querySelector('header span').textContent=local('Innsbruck, Weihnachten 2026','Innsbruck, Christmas 2026');
+      for(const [el,de,en] of [[envelope,'Brief lesen','Read the letter'],[closePaper,'Brief zurücklegen','Put the letter back'],[more,'Weiterlesen','Read on']]){
+        el.title=local(de,en);el.setAttribute('aria-label',el.title);
+      }
+      for(const a of pane.querySelectorAll('a.source'))a.title=local('Aufsatz in neuem Tab öffnen (PDF)','Open article in a new tab (PDF)');
+      for(const a of stationLinks)a.title=local('Kanal '+a.hash.slice(1)+' von vorne abspielen','Play channel '+a.hash.slice(1)+' from the start');
+      const target=blocks.find(b=>!b.hidden).children[index];
+      pane.scrollTop=inGreeting?(top<4?0:bottom?pane.scrollHeight:top):
+        bottom?pane.scrollHeight:target.offsetTop+part*target.offsetHeight-pane.clientHeight*.32;
+      if(remember){
+        const url=new URL(location.href);
+        url.searchParams.set('lang',lang);
+        try {history.replaceState(history.state,'',url);} catch {}
+      }
+      translateControls();
+      letterProgress();
+    }
+    for(const b of langs)b.onclick=()=>letterLanguage(b.dataset.locale);
+    const uiLabels={
+      'Fernseher':'TV','Fernseher einschalten':'Turn on the TV','Fernseher ausschalten':'Turn off the TV','Einschalten':'Turn on','Ausschalten':'Turn off',
+      'Kanalwahl':'Tuning','Nächster Kanal':'Next channel','Voriger Kanal':'Previous channel','Zufall mit Vorrang für selten gehörte Fassungen':'Shuffle, favouring less played recordings',
+      'Lautstärke':'Volume','Leiser':'Volume down','Lauter':'Volume up','Abspielen':'Play','Pausieren':'Pause','Ton einschalten':'Unmute','Ton ausschalten':'Mute',
+      'Infos zur Aufnahme anzeigen':'Show recording details','Stille Nacht auf YouTube':'Silent Night on YouTube',
+      'Nächster Kanal (gedrückt halten für Suchlauf)':'Next channel (hold to scan)','Voriger Kanal (gedrückt halten für Suchlauf)':'Previous channel (hold to scan)',
+      'Zum schnellen Durchlaufen gedrückt halten und beim gewünschten Kanal loslassen.':'Hold to scan, release to tune.',
+      'Schneefall im Bergwald vor der Nordkette. Am alten Röhrenfernseher sammeln sich nach und nach Waldtiere.':'Snow falling in the woods below the Nordkette. Animals gather round an old TV.',
+      'Flügelhorn am Gipfelkreuz über Innsbruck, 2019.':'Flugelhorn by the summit cross above Innsbruck, 2019.',
+      'Zum Abspielen die Play-Taste drücken.':'Press Play to start.','Hier nicht abspielbar. Bitte den Kanal wechseln.':'Unavailable here. Please change channels.',
+      'YouTube antwortet nicht. Mit Play erneut versuchen.':'YouTube is not responding. Press Play to retry.',
+      'Kein weiterer abspielbarer Kanal in dieser Auswahl.':'No other channel available in this selection.',
+      'Auf YouTube öffnen ↗':'Open on YouTube ↗','Sonderprogramm':'Special programme',
+      'Rotkehlchen aufscheuchen':'Startle the robin','Hase aufscheuchen':'Startle the hare','Reh aufscheuchen':'Startle the deer','Junges Reh aufscheuchen':'Startle the fawn','Fuchs aufscheuchen':'Startle the fox'
+    };
+    const backwards=Object.fromEntries(Object.entries(uiLabels).map(([k,v])=>[v,k]));
+    function translateControls(){
+      const dict=english()?uiLabels:backwards;
+      for(const el of main.querySelectorAll('#keys [aria-label],#keys [title],#keys,#glass,#world,#tag,.wildlife,#player')){
+        for(const attr of ['aria-label','title','aria-description']){
+          const old=el.getAttribute(attr);if(dict[old])el.setAttribute(attr,dict[old]);
+        }
+      }
+      for(const id of ['direct','message','tagNote','problem']){
+        const el=element(id);if(dict[el.textContent])el.textContent=dict[el.textContent];
+      }
+      const yt=element('youtube');
+      if(yt.title)yt.title=yt.title.replace(/(Auf YouTube öffnen|Open on YouTube) ↗$/,local('Auf YouTube öffnen ↗','Open on YouTube ↗'));
+      updateDisplay();
+      if(tagRecord && tag.getAttribute('aria-label')?.startsWith(english()?'Anhänger':'Turn'))turnTag(hanger.classList.contains('reading'));
+    }
+
+    const initialLang=new URLSearchParams(location.search).get('lang');
+    letterLanguage(initialLang==='en'?'en':'de',false);
+    function fitPaper(){
+      const stack=H>485 && (W/H<1.135 || W<635);
+      const gap=stack?min(26,max(9,W*.028)):min(64,max(10,W*.028,H*.026));
+      const w=stack?min(630,W-2*gap):min(640,Math.max(278,Math.min(W*.437,W-335)),W-314);
+      const h=stack?min(.515*H,H-319-gap):min(H-2*gap,920);
+      const x=stack?(W-w)*.5:W-w-gap;
+      const y=stack?H-gap-h:(H-h)/2;
+      const stage=stack?W:x;
+      // Reserve the animals' landing spots from the start, even before they arrive.
+      const snow=H-B;
+      const deep=portrait && snow>.24*S+min(.29*W,136);
+      const beside=!portrait && snow<56;
+      const ew=Math.round(portrait
+        ? min(184,.16*H,W*(deep?.32:.216))
+        : beside ? min(.094*W,62) : min(184,H*.188,W*.155,snow*1.14));
+      const eh=ew*.63;
+      const envX=portrait ? W*(deep?.7:.5) : beside ? W-ew*.65 : W*.5+S*.305;
+      const envY=min(H-ew*.39-5,max(H*(deep?.88:.91),B+snow*.57));
+      rect(envelope,envX-ew/2,envY-eh/2,ew,eh);
+      rect(letter,x,y,w,h);
+      letter.style.setProperty('--point',max(16.5,min(18.5,w*.038))+'px');
+      // Travel from the snow toward the reader and unfold out of the envelope.
+      const rise=clamp((reveal-.13)/.87);
+      const fold=clamp((reveal-.23)/.77);
+      const stay=1-fold;
+      letter.style.transform='perspective(1450px) translate('+(envX-x-w*.5)*(1-rise)+'px,'+
+        ((envY-y-h*.6)*(1-rise)-sin(rise*PI)*H*.043)+'px) rotateZ('+(-9*stay)+'deg) rotateX('+
+        (37*stay)+'deg) scale('+mix(ew/w,1,rise)+')';
+      letter.style.clipPath=stay?'inset('+(stay*42)+'% 0 '+(stay*24)+'% 0)':'none';
+      letter.style.opacity=String(clamp((reveal-.14)*3.25));
+      envelope.style.opacity=String(clamp(1.33-4.3*reveal));
+      envelope.style.visibility=reveal>.35?'hidden':'visible';
+      envelope.style.transform='translateY('+(-min(reveal,.36)*H*.27)+'px) rotate('+(-9+reveal*6)+'deg) scale('+(1+.5*reveal)+')';
+      const targetS=stack?max(290,min(.83*W,.66*H,S*.85)):max(290,min(stage*.76,S*.747,H*.87));
+      const goal=stack?y-min(69,max(15,H*.066)):min(H*.705,H-17);
+      const spread=portrait&&!deep ? clamp((S/W-.7)/.235)*(1-reveal) : 0;
+      return {stack,stage,targetS,goal,spread,beside};
+    }
+    function layout() {
+      W=main.clientWidth;H=main.clientHeight;
+      portrait = W/H<1.135;
+      // Fill the space vacated by the controls, keeping the top of the
+      // cabinet below the ridge and a snow bank in front of the screen.
+      S = Math.round(max(290,portrait ? min(.935*W,.8*H) : min(.65*W,.89*H,H<590 ? W-290 : W)));
+      scale=S/485;
+      L=(W-S)/2;
+      let glassWidth=Math.round(338*scale), glassHeight=max(200,Math.round(glassWidth*9/16));
+      // In portrait, give the near animals a strip of physical bezel to
+      // stand in front of. The complete video stays above their ears.
+      let lip=(portrait?42:18)*scale;
+      const cabinetHeight=glassHeight+80*scale+lip;
+      B=portrait ? min(.766*H,max(.655*H,.255*H+cabinetHeight)) : min(.79*H,.274*H+cabinetHeight);
+      // Keep the entire front panel reachable with Safari's toolbars open.
+      // For shallow phone landscapes the label hangs beside the set.
+      if (H<590 && !portrait) B=min(max(B,cabinetHeight+.165*H),max(cabinetHeight+25,H-68));
+      else if (portrait) B=max(B,min(H-65,glassHeight+lip+175));
+      // With the notes facing forward, keep a perch between the bottom of
+      // the card and the top of the set. Leave the foreground animals room.
+      if (portrait && W<570) {
+        const perch=min(235,H-cabinetHeight-.37*S);
+        B=max(B,cabinetHeight+perch);
+      }
+      letterBox=fitPaper();
+      const {stack,stage,targetS,goal}=letterBox;
+      axis=mix(W/2,stage/2,reveal);
+      if(reveal>0){
+        S=mix(S,targetS,reveal);
+        scale=S/485;
+        L=axis-S/2;
+        glassWidth=Math.round(338*scale);
+        glassHeight=max(200,Math.round(glassWidth*9/16));
+        lip=(portrait?42:18)*scale;
+        B=mix(B,max(goal,glassHeight+80*scale+lip+14),reveal);
+        main.style.setProperty('--notice-x',axis+'px');
+        main.style.setProperty('--notice-y',max(2,B-glassHeight-lip-80*scale-45)+'px');
+        main.style.setProperty('--notice-w',max(248,stage-32)+'px');
+      }
+      ground=B;
+      const glassTop=Math.round(B-lip-glassHeight);
+      const glassLeft=Math.round(L+35*scale);
+      T=glassTop-80*scale;
+      foreground=min(.943*H,B+S*.349);
+      if(stack && reveal)foreground=min(foreground, mix(foreground,max(B+S*.19,letterBox.goal+H*.066),reveal));
+      const side=max((L+12)/532,min(scale*.941,(L+15)/475));
+      const out=max(side,min(scale, .81*H/992));
+      const up=max(T-9*scale+3, min(196, .49*S)*reveal)/401;
+      const snow=max((H-B+9)/284,min(scale,(H-B)/218));
+      // Project the close cabinet almost orthographically, letting the wide
+      // angle side bands and the distant horizon adapt to the viewport.
+      const ax=[0,532,581,919,1052,1586];
+      const ay=[0,401,490,668,707,992];
+      const bx=[L-14*scale-532*out,L-14*scale,glassLeft,glassLeft+glassWidth,
+        L+506*scale,max(W+12,L+506*scale+534*out)];
+      const by=[T-9*scale-401*up,T-9*scale,glassTop,glassTop+glassHeight,
+        B+21*scale,B+21*scale+285*snow];
+      calibration={ax,ay,bx,by};
+      lowRidge=portrait && W<570 && T<201;
+      placeTag(glassTop,glassLeft);
+      hanger.style.scale=String(1-reveal*(stack?.36:.22));
+      hanger.style.opacity=String(1-reveal*clamp((125-glassTop)/42));
+      hanger.inert=reading && glassTop<98;
+      if(reading && !slide)requestAnimationFrame(letterProgress);
+      // Do not let the normal-size reading tag drop in front of the glass.
+      if(reading && glassTop<156 && hanger.classList.contains('reading'))manualTurn(false);
+      back=[0,0,1586,992];
+      rect(element('receiver'),L,T,S,B-T);
+      rect(element('glass'),glassLeft-L-7*scale,glassTop-T-4*scale,glassWidth+14*scale,glassHeight+8*scale);
+      rect(element('screen'),glassLeft-L,glassTop-T,glassWidth,glassHeight);
+      // The fascia stays aligned with the perforated grille. On a
+      // small screen give the switches some of the unused bezel width.
+      const area=max(49,S*.134), height=glassHeight+scale*7;
+      const center=432.4*scale, offset=glassTop-T-2*scale;
+      rect(element('keys'),center-area/2,offset,area,height);
+      const power=element('power'), diameter=min(area*.864,height*.211);
+      power.style.width=power.style.height=diameter+'px';
+      power.style.fontSize=diameter*.33+'px';
+      element('heading').style.top=glassTop-T-13.2*scale+'px';
+      ratio=min(2.5,devicePixelRatio,Math.sqrt(4130000/(W*H)));
+      const pixelW=Math.round(W*ratio),pixelH=Math.round(H*ratio);
+      if(canvas.width!==pixelW)canvas.width=pixelW;
+      if(canvas.height!==pixelH)canvas.height=pixelH;
+    }
+
+    // The alpha films are cut at 24 fps. Each clip lists its first frame and
+    // length in a row-major sheet. World positions stay independent of pixels.
+    const films = {"3":{"name":"rotkehlchen","w":144,"h":128,"span":96,"foot":106,"cols":12,"rows":11,"clips":{"fly":[0,6],"land":[6,17],"look":[23,44],"sleep":[67,25],"rise":[92,22],"turn":[114,12]},"count":126},"13":{"name":"schneehase","w":208,"h":176,"span":144,"foot":157,"cols":13,"rows":14,"clips":{"walk":[0,15],"land":[15,24],"look":[39,47],"sleep":[86,31],"rise":[117,24],"turn":[141,16],"run":[157,13]},"count":170},"28":{"name":"reh","w":256,"h":240,"span":204,"foot":217,"cols":16,"rows":15,"clips":{"walk":[0,25],"land":[25,8],"look":[33,55],"graze":[88,50],"sleep":[138,36],"rise":[174,31],"turn":[205,18],"run":[223,14]},"count":237},"48":{"name":"jungreh","w":208,"h":192,"span":163,"foot":174,"cols":16,"rows":15,"clips":{"walk":[0,25],"land":[25,8],"look":[33,50],"graze":[83,50],"sleep":[133,36],"rise":[169,31],"turn":[200,18],"run":[218,14]},"count":232},"73":{"name":"rotfuchs","w":340,"h":214,"span":166,"foot":183,"cols":12,"rows":19,"clips":{"walk":[0,20],"land":[20,38],"look":[58,36],"breathe":[94,10],"sleep":[104,34],"rise":[138,24],"turn":[162,20],"run":[182,12],"veer":[194,17],"veerHalf":[211,17]},"count":228}};
+    // The full-resolution start plates use a lighter encoding. Replace them
+    // with the original photographs once the first frame is on screen.
+    const photos = {};
+    async function photograph(name, priority='low') {
+      const img=new Image();
+      img.decoding='async';
+      img.fetchPriority=priority;
+      img.src='/xmas2026/media/'+name+'.webp';
+      await img.decode();
+      return img;
+    }
+    const requested=new Set();
+    function prepare(name) {
+      if(requested.has(name))return;
+      requested.add(name);
+      photograph(name).then(img=>{
+        photos[name]=img;
+        wake();
+      }).catch(()=>console.warn('Bild nicht verfügbar',name));
+    }
+    function warmScene() {
+      document.querySelector('.spruce').src='/xmas2026/media/spruce.webp';
+      prepare('winter');
+      if(canvas.getContext('webgl2'))prepare('graphit');
+    }
+
+    // Diffuse light on the ground from a rectangular CRT, in cabinet widths.
+    // The alpha channel holds irradiance only. Both renderers keep the relief,
+    // shadows and texture of the original snow. No video pixels are sampled.
+    function screenLight(){
+      const field=document.createElement('canvas');
+      const w=field.width=320,h=field.height=128;
+      const ctx=field.getContext('2d'),image=ctx.createImageData(w,h);
+      const pixels=image.data;
+      // Integrate the near and far edges of the screen once. Its lower edge
+      // sits above the ground, so the pool peaks forward of the contact line.
+      function edge(x,r){
+        return (Math.atan((.35+x)/r)+Math.atan((.35-x)/r))/r;
+      }
+      for(let j=0;j<h;j++){
+        const y=(j+.5)/h*.72-.05;
+        const depth=.5*(y+Math.sqrt(y*y+.002));
+        const z=.015+depth*(2.48+1.75*depth);
+        const bottom=Math.hypot(z,.065),top=Math.hypot(z,.445);
+        const fade=ease(clamp((y+.045)/.062))*ease(clamp((.67-y)/.23));
+        for(let i=0;i<w;i++){
+          const side=(i+.5)/w*2-1;
+          const x=side*(1+1.1*y);
+          const power=.5*z*(edge(x,bottom)-edge(x,top));
+          const k=4*(j*w+i);
+          // Canvas uses the warm colour with its native overlay blend.
+          pixels[k]=255;pixels[k+1]=204;pixels[k+2]=154;
+          pixels[k+3]=255*power*fade*ease(clamp((1-abs(side))/.24));
+        }
+      }
+      ctx.putImageData(image,0,0);
+      return field;
+    }
+
+    // Only the current frame goes to the GPU. The same small surface serves
+    // the fallback renderer and the alpha test for a tap on the animal.
+    const tiles = {};
+    function tile(a) {
+      const {name,frame}=a, {w,h,cols}=films[a.when];
+      let t=tiles[name];
+      if (!t) {
+        const surface=document.createElement('canvas');
+        surface.width=w; surface.height=h;
+        t=tiles[name]={surface,ctx:surface.getContext('2d',{willReadFrequently:true})};
+      }
+      if(t.frame!==frame){
+        t.ctx.clearRect(0,0,w,h);
+        t.ctx.drawImage(photos[name],frame%cols*w,Math.floor(frame/cols)*h,w,h,0,0,w,h);
+        t.frame=frame;
+        t.alpha=null;
+      }
+      return t;
+    }
+
+    // An explicit choice in this URL applies to the forest alone. Keep the
+    // system preference for the power switch and channel-change effects.
+    const animateForest=new URLSearchParams(location.search).get('motion')==='on';
+    const stillForest=()=>reduced.matches&&!animateForest;
+    const visits=new Map();
+    const species=new Map([
+      [3, ['Rotkehlchen',14,.34,9.3]], [13, ['Hase',22,.79,13.2]],
+      [28, ['Reh',35,1.22,12.4]], [48, ['Junges Reh',29,2.16,10.6]],
+      [73, ['Fuchs',39,1.83,11.8]]
+    ]);
+    const ease = u=>u*u*(3-2*u);
+    const lengthOf = (id,clip)=>films[id].clips[clip][1]/24;
+    let visibleAnimals=[],fastUntil=0;
+    function pose(when,clip,phase,x,y,width,z,options={}) {
+      const film=films[when], {name,w,h,span,foot}=film;
+      const [first,count]=film.clips[clip], k=width/span;
+      const frame=first+min(count-1,Math.floor(count*clamp(phase)));
+      const dest=[x-w*k/2,y-foot*k,w*k,h*k];
+      return {when,name,frame,clip,phase,x,y,z,width,dest,young:when===48,
+        perch:when===3,rest:clip==='sleep'||clip==='rise',...options};
+    }
+
+    // The fox film uses a 67 cm reference span. Each walking cycle covers
+    // 34.3 cm at 24 degrees to the camera. The last foot plant stops the root.
+    const foxStep=34.3*cos(24*PI/180)/67;
+    const foxBrake=8.71/67;
+    const foxStride=89.64*cos(27*PI/180)/67;
+    function foxSlope(a){
+      if(a.when!==73)return 0;
+      if(a.clip==='land')return .063*ease(a.phase);
+      if(a.clip==='turn')return .063*(1-ease(a.phase));
+      if(a.rest)return .063*(a.clip==='rise'?a.phase:1-a.phase);
+      return a.clip==='walk'||a.clip==='run'?0:.063;
+    }
+    // Branch at the next planted pair of paws, or directly from the last
+    // step of the approach. These film cuts share their first and last poses.
+    function foxEscape(v,t,dt,age,steps,x,y,s,z){
+      const go=v.escape,cycle=lengthOf(73,'walk');
+      if(!go.clip){
+        const halfSteps=Math.ceil(2*age/cycle);
+        if(halfSteps<=steps*2){
+          go.clip=halfSteps%2?'veerHalf':'veer';
+          go.at=halfSteps*cycle/2;
+          go.offset=foxBrake+foxStep*(steps-halfSteps/2);
+          go.skip=0;
+        }else{
+          const join=13/37;
+          go.at=steps*cycle+join*lengthOf(73,'land');
+          if(age>go.at)return;
+          go.clip='veer';
+          go.offset=foxBrake*pow(1-join/.4,2);
+          go.skip=5/16;
+        }
+      }
+      if(age<go.at)return;
+      return fleeFox(go,t,v,dt,x-go.offset*s,y,s,z);
+    }
+    function fleeFox(go,t,v,dt,x,y,s,z){
+      const clip=go.clip||'turn';
+      const pivot=lengthOf(73,clip)*.9;
+      if(!go.started)Object.assign(go,{started:true,age:(go.skip||0)*pivot});
+      else go.age+=dt;
+      // The arc and footfalls are already in the film. Only translate the
+      // root, accelerating into the first bound at the end of the turn.
+      const turn=clamp(go.age/pivot);
+      x-=.115*s*pow(clamp((turn-.82)/.18),2);
+      if(turn<1)return pose(73,clip,turn,x,y,s,z,{leaving:true});
+      const cycle=(go.age-pivot)/lengthOf(73,'run');
+      const travel=foxStride*cycle;
+      x-=travel*s;
+      if(x< -s){v.returnAt=t+species.get(73)[1];return null;}
+      return pose(73,'run',cycle%1,x,y-s*travel*.084,s,z,{leaving:true});
+    }
+    function visitor(id,v,dt,t){
+      const still=stillForest();
+      const bird=id===3, hare=id===13, fox=id===73, young=id===48;
+      const deer=!bird&&!hare&&!fox, side=young||hare?1:-1;
+      const size=min(S,H*.8);
+      const z=bird?2.94:hare?2.58:fox?2.31:young?4.63:3.72;
+      const [,wait,delay,period]=species.get(id);
+      let s,x,y,arrival,tracks;
+      const age=v.age;
+      const at=(clip,u,px=x,py=y,opt={})=>pose(id,clip,u,px,py,s,z,opt);
+      // The entrance and landing share the first exposure of the next clip.
+      // Let an interrupted jump finish, even if the music has already stopped.
+      if(bird){
+        s=max(35,S*.124);
+        x=L+S*(lowRidge ? .642 : portrait ? .48 : .278);
+        y=T+S*(portrait?.051:.046);
+        arrival=1;
+        if(!still&&age<arrival&&!v.airborne){
+          const q=age/arrival;
+          return at('fly',(age*5)%1,mix(-.13*S,x-.033*S,q),
+            y-(1-q)*.104*S-sin(PI*q)*.115*S-.022*S,{air:true});
+        }
+        const land=still?1:clamp((age-arrival)/lengthOf(id,'land'));
+        x-=.033*S*(1-land)*(1-land);
+        y-=.022*S*(1-ease(clamp(land*1.5)));
+        if(land<1&&!v.airborne)return at('land',land,x,y,{air:land<.63});
+        if(still||!v.hop&&age>=8.57&&powered&&!v.escape)v.hop=1;
+        else if((v.hop>0||age>8.3&&powered&&!v.bed&&!v.escape)&&v.hop<1)v.hop=clamp(v.hop+dt/.27);
+        const hop=v.hop;
+        x+=hop*.046*S;
+        y+=hop*(portrait?.001:.002)*S;
+        if(hop>0&&hop<1&&!v.bed&&!v.escape){
+          return at('look',0,x,y-.035*S*4*hop*(1-hop),{air:true});
+        }
+      } else if(hare){
+        s=portrait?min(.334*size,(foreground-B)*1.3):.265*size;
+        x=portrait ? W*(.701+.082*letterBox.spread)
+          : axis+max(S*.515+s*.48,min(S*.678,axis-s*.58));
+        if(letterBox.beside)x=mix(axis+S*.5+s*.52,x,reveal);
+        y=portrait?B+.72*s:min(ground+S*.13,.9*H);
+        arrival=1.87;
+        tracks={start:W+.64*s,near:x,floor:y,s,age};
+        if(!still&&age<arrival){
+          const steps=age*3/arrival,n=Math.floor(steps),p=steps-n;
+          const leap=clamp(p/.71),height=s*(portrait?.13:.275)*4*leap*(1-leap);
+          return at('walk',p,mix(tracks.start,x,(n+leap)/3),y-height,
+            {air:height>0,altitude:height,tracks});
+        }
+      } else if(deer){
+        s=portrait?size*(young?.306:.374):min(size*(young?.302:.407),L*1.35);
+        const margin=min(s*.465,L-s*.485-S*.022);
+        const flank=young ? (lowRidge ? .398 : .316) : .29;
+        x=portrait?W/2+side*S*flank:axis+side*min(S*(young?.771:.754),axis-margin);
+        y=portrait?T+s*(young?.651:.606):ground-S*(young?.106:.047);
+        const from=side<0?-s*.545:W+s*.545;
+        const steps=portrait?2:max(1,Math.round(abs(x-from)/(s*.67)));
+        arrival=steps*(young?1.08:1.04);
+        if(!still&&age<arrival){
+          const u=age/arrival,p=(u*steps)%1;
+          const px=portrait?x+side*(1-ease(u))*s*.08:mix(from,x,u);
+          const py=portrait?y+(1-ease(u))*s*.508:y+.006*s*sin(p*PI*2);
+          return at('walk',p,px,py);
+        }
+      } else {
+        s=portrait?min(.416*S,(foreground-B+.055*S)/.972):size*.383;
+        x=portrait?W*(.237-.041*letterBox.spread):min(L-.4*s,max(axis-S*.642,s*.51));
+        y=portrait?foreground-.021*S:min(ground+.18*S,.943*H);
+        const cycle=lengthOf(id,'walk');
+        const steps=v.steps??=max(3,Math.ceil((x/s+.66-foxBrake)/foxStep));
+        arrival=cycle*steps;
+        if(!still&&v.escape&&(age<arrival+lengthOf(id,'land')||v.escape.clip)){
+          const departure=foxEscape(v,t,dt,age,steps,x,y,s,z);
+          if(departure!==undefined)return departure;
+        }
+        if(!still&&age<arrival){
+          const u=age/cycle;
+          return at('walk',u%1,x-s*(foxBrake+foxStep*(steps-u)),y);
+        }
+      }
+      const settled=arrival+lengthOf(id,'land');
+      if(!bird&&!still&&age<settled){
+        const p=clamp((age-arrival)/lengthOf(id,'land'));
+        return at('land',p,fox?x-s*foxBrake*pow(1-clamp(p/.4),2):x,y,{tracks});
+      }
+
+      if(v.escape&&still){v.returnAt=t+wait;return null;}
+      v.quiet=powered?0:v.quiet+dt;
+      const sleeping=!powered&&!v.escape&&(still||v.quiet>delay);
+      // Finish the nearest half of a glance or grazing cycle before a change
+      // of posture. A complete cycle ends at its original neutral stance.
+      if(still)v.action=null;
+      if(!still&&!v.action&&!v.escape&&!v.bed&&powered){
+        v.idle+=dt;
+        if(v.idle>v.pause){
+          v.action=deer&&!portrait&&v.round%2===1?'graze':'look';
+          v.round++;v.idle=0;v.phase=0;v.pause=period*(.62+Math.random()*.42);
+        }
+      }
+      if(v.action){
+        const hurry=v.escape||sleeping;
+        const rate=hurry?(v.phase<.5?-1:1)*(v.escape?6:2.6):1;
+        v.phase+=dt*rate/lengthOf(id,v.action);
+        if(v.phase>0&&v.phase<1)return at(v.action,v.phase,x,y,{tracks});
+        v.action=null;
+      }
+      // A reversal halfway through lying down retraces those frames. Once
+      // fully asleep, the animal has a separate, quicker waking sequence.
+      if(still){v.bed=powered?0:1;v.rising=false;}
+      else if(sleeping||v.bed>0){
+        if(!sleeping&&v.bed===1)v.rising=true;
+        const duration=lengthOf(id,v.rising?'rise':'sleep');
+        v.bed=clamp(v.bed+(sleeping?1:v.escape?-3.8:-1)*dt/duration);
+        if(v.bed===0||v.bed===1)v.rising=false;
+      }
+      if(v.bed>0){
+        const ridge=deer&&portrait?(.292+(young?.1:0))*s*ease(v.bed):0;
+        return at(v.rising?'rise':'sleep',v.rising?1-v.bed:v.bed,x,y-ridge,{asleep:v.bed===1});
+      }
+      if(fox&&!still&&!v.escape)return at('breathe',(age-settled)/3.3%1);
+      if(!v.escape)return at('look',0,x,y,{tracks});
+
+      const go=v.escape;
+      if(fox)return fleeFox(go,t,v,dt,x,y,s,z);
+      if(!go.started)Object.assign(go,{started:true,age:0});
+      go.age+=dt;
+      const pivot=v.airborne?0:lengthOf(id,'turn')*(bird?.55:hare?.6:.64);
+      const turn=pivot?clamp(go.age/pivot):1;
+      if(!bird)x+=side*s*.087*ease(turn);
+      if(turn<1)return at('turn',turn,x,y+s*.028*sin(PI*turn),{leaving:true});
+      const u=go.age-pivot;
+      if(bird){
+        if(v.airborne){x=v.airborne[0]*W;y=v.airborne[1]*H;}
+        const k=u/1.12;
+        x+=(W-x+s)*(.56*k+.44*k*k);
+        y-=(.165*S+.34*H)*(1-exp(-2.05*k))-.043*S*sin(PI*k*2)*k;
+        if(x<=W+s&&y>=-s)return pose(id,'fly',(u*5)%1,x,y+.036*s*sin(10*PI*u),
+          s*(1-.225*clamp(k)),z,{air:true,leaving:true});
+      }else{
+        // During a bound the centre of mass follows a parabola. Contact is
+        // short and the animal recedes slightly on the way into the forest.
+        const cycle=u/(hare?.47:.52),n=Math.floor(cycle),p=cycle-n;
+        const flight=clamp(p/(hare?.72:.8));
+        const stride=hare?.94:1.26;
+        const travel=stride*(n+flight)*s;
+        const depth=clamp(travel/(2.3*s)),w=s*(1-depth*(deer?.195:.12));
+        const altitude=w*4*flight*(1-flight)*(hare?.26:.195);
+        x+=side*travel;
+        y-=depth*s*(deer&&!portrait?.29:.105)+altitude;
+        if(x>=-w&&x<=W+w)return pose(id,'run',p,x,y,w,z,{leaving:true,air:altitude>0,altitude});
+      }
+      v.returnAt=t+wait;
+      return null;
+    }
+    function visitors(t,dt=0){
+      const animals=[];
+      for(const [id] of species){
+        // Fetch only the next visitors. A late sheet starts at its first
+        // frame rather than skipping the animal's entrance on a slow link.
+        const name=films[id].name;
+        if(!photos[name]){
+          if(powered && t>=id-min(19,id*.54+3))prepare(name);
+          continue;
+        }
+        if(t<id)continue;
+        let v=visits.get(id);
+        if(v?.returnAt&&(!powered||t<v.returnAt))continue;
+        if(!v||v.returnAt){
+          const start=v?t:max(id,t-dt);
+          v={age:t-start,hop:0,bed:0,quiet:0,idle:0,round:0,pause:1.4+id%4};
+          visits.set(id,v);
+        }else v.age+=dt*(v.escape&&!v.escape.started&&v.age<4?(id===73?1.38:3):1);
+        const a=visitor(id,v,dt,t);
+        if(a){
+          animals.push(a);
+          if(a.air||a.leaving||a.clip==='walk') fastUntil=elapsed+.1;
+        }
+      }
+      return animals.sort((a,b)=>b.z-a.z);
+    }
+
+    function frighten(id){
+      const v=visits.get(id), a=visibleAnimals.find(item=>item.when===id);
+      if(!a||!v||v.escape||v.returnAt)return;
+      if(id===3&&a.air)v.airborne=[a.x/W,a.y/H];
+      v.escape={};
+      wake();
+    }
+    function solid(a,u,v) {
+      if(u<0||u>=1||v<0||v>=1)return false;
+      const t=tile(a), {width:w,height:h}=t.surface;
+      if(!t.alpha)t.alpha=t.ctx.getImageData(0,0,w,h).data;
+      return t.alpha[4*(Math.floor(v*h)*w+Math.floor(u*w))+3]>96;
+    }
+    function animalAt(x,y,pad=0) {
+      for(let i=visibleAnimals.length-1;i>=0;i--){
+        const a=visibleAnimals[i];
+        if (visits.get(a.when)?.escape) continue;
+        const [left,top,w,h]=a.dest;
+        const dx=x-left-eye*(a.z-3)*S/a.z, dy=y-top;
+        if (a.z>3 && x>L && x<L+S && y>T+scale*14) continue;
+        if (!a.air&&y>a.y-a.width*(a.perch?.01:.048)+pad) continue;
+        if (solid(a,dx/w,dy/h)) return a;
+        if (pad) {
+          for(const [sx,sy] of [[-1,0],[1,0],[0,-1],[0,1]])
+            if(solid(a,(dx+sx*pad)/w,(dy+sy*pad)/h))return a;
+        }
+      }
+    }
+    function underPointer(e) {
+      if(e.target.closest('button,a,#screen,#keys,#notice,#letter'))return;
+      const box=main.getBoundingClientRect();
+      return animalAt(e.clientX-box.left,e.clientY-box.top,e.pointerType==='touch'?6:0);
+    }
+    // WebKit can report the synthesized click as a mouse event. Remember
+    // the touched silhouette before the animal moves, and ignore drags.
+    let animalPress=null;
+    main.addEventListener('pointerdown',e=>{
+      animalPress=null;
+      if(!e.isPrimary||e.button!==0)return;
+      const a=underPointer(e);
+      if(!a)return;
+      animalPress={pointer:e.pointerId,id:a.when,x:e.clientX,y:e.clientY};
+      main.setPointerCapture(e.pointerId);
+    });
+    function cancelAnimalPress(e){
+      if(animalPress?.pointer===e.pointerId)animalPress=null;
+    }
+    main.addEventListener('pointercancel',cancelAnimalPress);
+    main.addEventListener('lostpointercapture',cancelAnimalPress);
+    main.addEventListener('pointerup',e=>{
+      const tap=animalPress;
+      if(!tap||tap.pointer!==e.pointerId)return;
+      animalPress=null;
+      if(Math.hypot(e.clientX-tap.x,e.clientY-tap.y)>12)return;
+      frighten(tap.id);
+      main.style.cursor='';
+    });
+    main.addEventListener('pointermove',e=>{
+      if(e.pointerType==='mouse')main.style.cursor=underPointer(e)?'pointer':'';
+    });
+    const animalButtons=new Map();
+    function positionTargets(animals) {
+      for(const [id,[label]] of species) {
+        const a=animals.find(item=>item.when===id);
+        let button=animalButtons.get(id);
+        if (!a || visits.get(id)?.escape) {
+          if(button)button.hidden=true;
+          continue;
+        }
+        if(!button) {
+          button=document.createElement('button');
+          button.className='wildlife';
+          button.setAttribute('aria-label',local(label+' aufscheuchen',uiLabels[label+' aufscheuchen']));
+          button.onclick=()=>frighten(id);
+          animalButtons.set(id,button);
+          main.appendChild(button);
+        }
+        const [dx,dy,w,h]=a.dest;
+        const left=max(0,dx+min(w,0)), right=min(W,dx+max(w,0));
+        const bottom=a.z>3&&portrait?min(T+14*scale,dy+h):dy+h;
+        button.hidden=right-left<10||bottom-dy<9;
+        if(!button.hidden && (button===document.activeElement||!button.style.width)) rect(button,left,dy,right-left,bottom-dy);
+      }
+    }
+
+    // Perspective projection with a fixed screen plane. Geometry for the forest
+    // floor, the CRT and the wildlife carries calibrated photographic textures.
+    function makeScene(gl) {
+      function compile(kind,source) {
+        const shader=gl.createShader(kind);
+        gl.shaderSource(shader,'#version 300 es\nprecision highp float;\n'+source);
+        gl.compileShader(shader);
+        if (!gl.getShaderParameter(shader,gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(shader));
+        return shader;
+      }
+      function program(vs,fs) {
+        const p=gl.createProgram();
+        gl.attachShader(p,compile(gl.VERTEX_SHADER,vs));
+        gl.attachShader(p,compile(gl.FRAGMENT_SHADER,fs));
+        gl.linkProgram(p);
+        if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
+        const loc={};
+        for(let i=0;i<gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i++){
+          const {name}=gl.getActiveUniform(p,i);
+          loc[name]=gl.getUniformLocation(p,name);
+        }
+        return {p,...loc};
+      }
+
+      const camera=`
+        uniform vec2 size,base;
+        uniform float unit,dx;
+        vec4 project(vec3 p) {
+          float d=p.z;
+          vec2 uv=base+(3.*p.xy+vec2(dx*(d-3.),0.))*unit/d;
+          return vec4((uv/size*2.-1.)*vec2(1.,-1.)*d,d*1.005-.32,d);
+        }
+        float hash(float k){return fract(sin(k*137.179)*43166.37);}
+      `;
+      const paper=program(camera+`
+        layout(location=0) in vec2 vertex;
+        uniform vec4 rect,crop;
+        uniform float distanceToEye;
+        uniform highp int kind;
+        uniform float screenX[6],screenY[6];
+        out vec2 tex,uv,offset;
+        const float ax[6]=float[6](0.,532.,581.,919.,1052.,1586.);
+        const float ay[6]=float[6](0.,401.,490.,668.,707.,992.);
+        void main(){
+          uv=vertex;
+          tex=crop.xy+uv*crop.zw;
+          vec2 pix=rect.xy+uv*rect.zw;
+          float d=distanceToEye;
+          if(kind==0) {
+            vec2 grid=uv*5.;
+            int i=min(4,int(grid.x)),j=min(4,int(grid.y));
+            vec2 f=grid-vec2(i,j);
+            vec2 p=mix(vec2(ax[i],ay[j]),vec2(ax[i+1],ay[j+1]),f);
+            pix=mix(vec2(screenX[i],screenY[j]),vec2(screenX[i+1],screenY[j+1]),f);
+            // The mountain occupies the middle latitudes in this lens.
+            // Allocate more vertical resolution there, keeping trunks straight.
+            if(p.y<401.){
+              float q=p.y/401.;
+              p.y-=24.*smoothstep(.0,.19,q)*(1.-smoothstep(.2,.82,q));
+            }
+            tex=p/vec2(1586.,992.);
+            // Project the snowy slope, forest stands, far ridge and sky.
+            float y=(pix.y-base.y)/unit;
+            float ground=clamp(.746/(.247+max(-.186,y)),1.28,12.);
+            float width=abs(p.x-788.);
+            float forest=mix(13.,5.8,smoothstep(220.,730.,width));
+            float peak=1.-smoothstep(205.,399.,p.y);
+            forest+=peak*15.*(1.-smoothstep(280.,637.,width));
+            d=mix(forest,ground,smoothstep(552.,647.,p.y));
+            float body=(1.-smoothstep(247.,281.,width))*smoothstep(358.,406.,p.y);
+            d=mix(d,3.,body*(1.-smoothstep(688.,727.,p.y)));
+          }
+          offset=(pix-base)/unit;
+          gl_Position=project(vec3(offset*d/3.,d));
+        }
+      `,`
+        in vec2 tex,uv,offset;
+        uniform float dx;
+        uniform sampler2D plate;
+        uniform highp int kind;
+        uniform vec4 properties;
+        uniform float light,clock;
+        uniform vec2 size;
+        out vec4 frag;
+        float randomAt(vec2 p){
+          vec3 a=fract(vec3(p.xyx)*vec3(.1031,.103,.0973));
+          a+=dot(a,a.yzx+33.33);
+          return fract((a.x+a.y)*a.z);
+        }
+        float mist(vec2 p){
+          vec2 i=floor(p),f=fract(p);
+          f=f*f*(3.-2.*f);
+          return mix(mix(randomAt(i),randomAt(i+vec2(1,0)),f.x),
+            mix(randomAt(i+vec2(0,1)),randomAt(i+1.),f.x),f.y);
+        }
+        // Convert lens coordinates on the cabinet to the closer exposure.
+        // Sharpness is localized to the focal plane, with bokeh at both ends.
+        uniform sampler2D spillMap,detail;
+        uniform float pixel,screenX[6],screenY[6];
+        // The forest colour and the depth test share the same snow silhouette.
+        float snowCrest(float x){
+          const float top[33]=float[33](457.,428.,426.,420.,423.,418.,422.,425.,430.,433.,428.,427.,430.,428.,430.,428.,430.,429.,426.,421.,422.,425.,423.,420.,416.,412.,411.,409.,411.,416.,429.,448.,475.);
+          float q=clamp((x-542.)/16.,0.,31.9999);
+          int ix=int(floor(q));
+          return mix(top[ix],top[ix+1],fract(q));
+        }
+        vec3 radiance(vec3 c){return c*c;}
+        float inside(vec2 p,vec2 a,vec2 b,float soft){
+          vec2 edge=smoothstep(a,a+soft,p)*(1.-smoothstep(b-soft,b,p));
+          return edge.x*edge.y;
+        }
+        void main(){
+          vec4 c=texture(plate,tex);
+          if(kind==0) {
+            // Fixed focus at the tube. Use a continuous circle of confusion
+            // across the mesh bands even in very shallow browser windows.
+            float lod=max(0.,log2(1560./(pixel*size.x)));
+            float falloff=1.-smoothstep(.25,.535,tex.y);
+            vec4 field=textureLod(plate,tex,lod+.535);
+            c=mix(c,field,falloff);
+          }
+          float grain=randomAt(gl_FragCoord.xy)-.5;
+          gl_FragDepth=gl_FragCoord.z;
+          if(kind==0) {
+            vec2 p=tex*vec2(1586.,992.);
+            float crest=snowCrest(p.x);
+            // The alpine backdrop is on a much more distant plane. Project
+            // it with a narrower range of scales than the near snowy clearing.
+            if(p.y<438.){
+              float aspect=size.x/size.y;
+              float fit=smoothstep(.71,1.15,aspect);
+              float focal=max(.91*size.y/992.,size.x/1950.);
+              float x=790.+(gl_FragCoord.x/pixel-mix(size.x*.5,(screenX[1]+screenX[4])*.5,.34))/focal;
+              float extent=abs(x-790.);
+              // Keep one projection down the trunks. Beyond the treetops
+              // use screen height, independent of the stretched TV mesh.
+              float y=size.y-gl_FragCoord.y/pixel;
+              float start=mix(screenY[0],screenY[1],.71);
+              float end=mix(screenY[1],screenY[2],.35);
+              float v=mix(282.,404.,(y-start)/(end-start));
+              float forestY=mix(p.y,min(v,406.),smoothstep(281.,321.,p.y));
+              // Fade at the snow line, retaining the original falloff at the sides.
+              float side=smoothstep(237.,302.,abs(p.x-788.));
+              float fade=mix(min(crest-3.,438.),386.,side);
+              float nearTrees=1.-smoothstep(mix(min(crest-10.,431.),281.,side),fade,p.y);
+              vec2 slope=vec2(x,forestY)/vec2(1585.,992.);
+              float lod=max(0.,log2(1./(pixel*focal)))+.36*(1.-smoothstep(281.,345.,p.y));
+              vec3 ridge=textureLod(plate,slope,lod).rgb;
+              // The closer dark spruce boughs define the edge of the opening.
+              float edge=smoothstep(399.,505.,extent);
+              ridge=mix(ridge,min(c.rgb,ridge),edge);
+              float mask=(1.-smoothstep(536.,702.,extent))*fit*nearTrees;
+              c.rgb=mix(c.rgb,ridge,mask);
+            }
+            // Project the stands beside the set independently of the cabinet
+            // mesh. Keep trunks and boughs at one scale, anchored in the snow.
+            float rim=1051.-15.*smoothstep(484.,541.,p.y);
+            float outside=max(539.-p.x,p.x-rim);
+            float flank=p.x<539.?screenX[1]:min(size.x-screenX[4],max(screenX[1],.25*size.x));
+            if(outside>0. && p.y<716. && flank>.01*size.x){
+              float y=size.y-gl_FragCoord.y/pixel;
+              float foot=mix(screenY[2],screenY[3],.64);
+              // Crop at the sides on wide viewports instead of squeezing the trees.
+              float field=p.x<539.?(screenX[1]-screenX[0])/532.:(screenX[5]-screenX[4])/534.;
+              float treeScale=max(foot/612.,flank/360.);
+              float border=p.x<539.?532.:1052.;
+              float offsetX=p.x<539.?-161.:161.;
+              float tx=border+offsetX+(p.x-border)*field/treeScale;
+              if(tx>1584.)tx=1584.-abs(mod(tx-1584.+350.,700.)-350.);
+              float ty=612.+(y-foot)/treeScale;
+              float lod=max(0.,log2(1./(pixel*treeScale)))+.27;
+              vec3 trees=textureLod(plate,vec2(tx,ty)/vec2(1586.,992.),lod).rgb;
+              // Feather the transition in the canopy and the snow, leaving
+              // the projecting snow cap, icicle and bezel untouched.
+              float margin=mix(60.,26.,smoothstep(240.,420.,p.y))+54.*smoothstep(573.,678.,p.y);
+              float mask=smoothstep(0.,margin,outside)*(1.-smoothstep(670.,716.,p.y));
+              c.rgb=mix(c.rgb,trees,mask*smoothstep(.01,.07,flank/size.x));
+            }
+            if(p.y<686.)gl_FragDepth=max(gl_FragDepth,.974);
+            if(p.x>540.&&p.x<1050.&&p.y>406.&&p.y<695.) {
+              // Write a depth silhouette for the snow cap and the front panel.
+              // Backlit snow is clearly separated from the dark tree line here.
+              // Trace the irregular crest of the actual relief. Darkening in
+              // a crease is a shadow, never a hole through to the forest.
+              bool cap=p.y>=crest+grain*1.25&&p.y<468.;
+              bool face=p.x>=546.&&p.x<=1031.&&p.y>461.;
+              if(cap||face)gl_FragDepth=1.0025-.16/3.;
+            }
+            // Near branches crossing the left and right drifts pass in front
+            // of the legs of the more distant visitors.
+            if(p.y>608. && p.y<677. && (p.x<325.||p.x>1263.) && c.b<.269 && c.r<.198)
+              gl_FragDepth=min(gl_FragDepth,1.0025-.16/3.54);
+            float cover=inside(p,vec2(551.,456.),vec2(1027.,689.),16.);
+            if(cover>.001){
+              vec2 closeUV=(vec2(254.,392.)+(p-vec2(544.,462.))*vec2(2.19,1.986))/vec2(1585.,992.);
+              // The glass is recessed within the bezel.
+              closeUV.y+=(p.y-565.)*.000033;
+              float pane=inside(p,vec2(575.,486.),vec2(928.,673.),6.);
+              closeUV.x+=pane*(dx*.26+.0014*sin(p.y*.012));
+              vec3 cabinet=texture(detail,closeUV).rgb;
+              c.rgb=mix(c.rgb,cabinet,cover);
+            }
+            vec3 cool=c.rgb*vec3(.832,.899,.997);
+            // The amber standby light catches the icicles over the switch.
+            vec2 lensLED=(p-vec2(978.,516.))/vec2(43.,42.);
+            cool+=vec3(.25,.084,.013)*exp(-dot(lensLED,lensLED))*
+              (1.-smoothstep(.0,.56,light))*(.91+.09*sin(clock*1.96));
+            // Shift only the softly lit valley, leaving the foreground cold.
+            float sunset=(1.-smoothstep(191.,324.,p.y))*smoothstep(.36,.88,c.r);
+            cool+=sunset*vec3(.063,.028,.008);
+            if(light>.001 && p.y>441.) {
+              vec2 tubeUV=(offset+vec2(1.078,.05))/vec2(2.,.72);
+              float power=texture(spillMap,tubeUV).a;
+              vec2 tube=(p-vec2(750.5,579.))/vec2(177.,94.);
+              float u=pow(abs(tube.x),12.)+pow(abs(tube.y),12.);
+              float edge=1.-smoothstep(.0,.124,abs(pow(u,.0833333)-1.));
+              float metal=inside(p,vec2(555.,461.),vec2(951.,692.),21.);
+              float spill=clamp(light,0.,1.4);
+              // Add reflected light in linear space. Let the existing
+              // drifts catch the light while the dark, recessed areas stay cool.
+              float snow=dot(c.rgb,vec3(.25,.62,.13));
+              float bounce=power*spill*snow*snow*smoothstep(.19,.44,snow);
+              vec3 lit=radiance(cool)+vec3(2.44,1.59,.48)*bounce;
+              // Small glints on the bezel. No video pixels are sampled.
+              lit+=vec3(.094,.057,.032)*spill*metal*(edge*.123+.005+.029*c.r);
+              lit+=spill*vec3(.011,.007,.004)*exp(-9.*dot(offset+vec2(.08,.02),offset+vec2(.08,.02)));
+              cool=sqrt(lit);
+            }
+            vec2 lens=gl_FragCoord.xy/(size*pixel)-.5;
+            float radius=dot(lens,lens);
+            // Lens falloff and a single film response for the full exposure.
+            c.rgb=cool*(1.-.46*radius)+grain*.014;
+          }else if(kind==2) {
+            float low=properties.x;
+            float strength=properties.z;
+            float focus=properties.w;
+            float faceX=properties.y>0.?uv.x:1.-uv.x;
+            // Keep the distant animals slightly outside the plane of focus.
+            vec2 h=fwidth(tex)*focus;
+            vec4 north=texture(plate,tex-vec2(0.,h.y));
+            vec4 south=texture(plate,tex+vec2(0.,h.y));
+            vec4 west=texture(plate,tex-vec2(h.x,0.));
+            vec4 east=texture(plate,tex+vec2(h.x,0.));
+            vec4 mid=c;
+            float weight=mid.a*3.+north.a+south.a+west.a+east.a;
+            c.rgb=(3.*mid.a*mid.rgb+north.a*north.rgb+south.a*south.rgb+west.a*west.rgb+east.a*east.rgb)/max(.001,weight);
+            c.a=smoothstep(.04,.974,weight/7.);
+            float toward=(properties.y>0.?west.a-east.a:east.a-west.a);
+            float rim=clamp(.61*toward+.26*(south.a-north.a),0.,1.);
+            // Fine uneven ice ridge cutting into the coat at ground contact.
+            float foot=low;
+            if(properties.y>1.)foot-=(properties.y-1.)*(uv.x-.5);
+            float boundary=foot+.019*(mist(vec2(uv.x*8.,19.))-.5)+.009*sin(uv.x*24.)+.008*grain;
+            float margin=boundary-uv.y;
+            c.a*=smoothstep(-.009,.014,margin);
+            vec3 lightSource=vec3(1.,.693,.381);
+            float face=smoothstep(.395,1.,faceX);
+            float contact=smoothstep(-.005,.074,margin);
+            vec3 skylight=mix(vec3(.532,.644,.808),vec3(.365,.457,.594),smoothstep(.0,.78,uv.y));
+            vec3 ambient=skylight*mix(vec3(.88,.96,1.),vec3(1.02),c.r);
+            float irradiance=light*strength*min(1.18,.05+.85*face+1.12*rim);
+            vec3 fur=radiance(c.rgb*ambient)+irradiance*radiance(c.rgb*lightSource);
+            fur+=vec3(.0025,.004,.0065)*focus+irradiance*vec3(.010,.005,.002);
+            c.rgb=sqrt(fur)*(.61+.39*contact);
+            c.rgb+=.02*grain;
+          }else if(kind==5) {
+            // Small compressed ovals with an irregular raised rim. Holes
+            // catch cool sky light, the lip catches the set on the near side.
+            vec2 p=uv*2.-1.;
+            p.x+=p.y*properties.y;
+            float radius=length(p)+.21*(mist(p*5.)-.5)+.07*grain;
+            float base=1.-smoothstep(.12,.77,radius);
+            float lip=exp(-92.*(radius-.69)*(radius-.69))*smoothstep(-.4,.74,p.y);
+            c=vec4(mix(vec3(.045,.088,.163),vec3(.685,.721,.812),lip),
+              properties.x*(.52*base+.31*lip));
+          }else if(kind==3) {
+            vec2 v=(uv-.5)*2.;
+            v.x+=properties.y*v.y;
+            float shadow=exp(-dot(v,v)*3.76)*(1.+.18*(mist(v*6.)-.5));
+            c=vec4(.037,.067,.113,properties.x*shadow);
+          }else {
+            vec2 q=(uv-.5)*2.;
+            float density=mist(q*2.+clock*.34)*.62+mist(q*4.-clock*.62)*.38;
+            c=vec4(.77,.87,.96,properties.x*density*max(0.,1.-dot(q,q)));
+          }
+          if(c.a<.01)discard;
+          frag=c;
+        }
+      `);
+      const snow=program(camera+`
+        uniform float clock,pixel,light;
+        out vec4 color;
+        out float focus;
+        void main(){
+          float id=float(gl_VertexID)+1.;
+          float d=.79+15.3*pow(hash(id+751.),.81);
+          float t=clock;
+          float k=hash(id*4.3);
+          float v=.156+.334*k;
+          vec2 dims=d*size/unit/3.;
+          float gust=.084*sin(t*.71)-.062*cos(t*.27+3.);
+          float sway=.029*sin(t*1.74+id)+.011*cos(t*3.+id*1.5);
+          vec2 path=vec2(t*.055+gust+sway,t*v+.019*sin(t*2.15-id));
+          vec2 q=fract(vec2(hash(id*21.05),hash(id*5.7))+path/(dims*1.1))*1.1-.05;
+          vec3 p=vec3((q*size-base)*d/unit/3.,d);
+          gl_Position=project(p);
+          float radius=unit*(.0017+.0055*pow(k,2.1))*3./d;
+          float blur=abs(1./d-1./3.)*.021*unit;
+          focus=radius/(radius+blur);
+          gl_PointSize=clamp(pixel*(radius+blur),1.2,38.);
+          float warm=light*exp(-dot(p.xy,p.xy)*2.)*(1.-smoothstep(2.35,3.2,d));
+          color=vec4(mix(vec3(.76,.863,.992),vec3(1.,.86,.69),warm),
+            (.25+.57*hash(id*6.37))*(.28+.72*focus));
+        }
+      `,`
+        in vec4 color;
+        in float focus;
+        out vec4 frag;
+        void main(){
+          vec2 p=gl_PointCoord-.5;
+          p.x*=1.+focus*.22;
+          p.x+=.12*p.y;
+          float r=2.*length(p);
+          frag=vec4(color.rgb,color.a*(1.-smoothstep(focus*.34,1.,r)));
+        }
+      `);
+
+      // Only upload a texture when its source changes.
+      const images={}, uploaded={};
+      function texture(key,film) {
+        const tex=gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D,tex);
+        gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,film?gl.LINEAR:gl.LINEAR_MIPMAP_LINEAR);
+        if(film)gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,film.w,film.h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+        images[key]=tex;
+      }
+      for(const film of Object.values(films))texture(film.name,film);
+      function plate(key) {
+        const img=photos[key];
+        if(!img||uploaded[key]===img)return;
+        if(!images[key])texture(key);
+        gl.bindTexture(gl.TEXTURE_2D,images[key]);
+        gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);
+        gl.generateMipmap(gl.TEXTURE_2D);
+        uploaded[key]=img;
+      }
+      function plane(nx,ny) {
+        const vao=gl.createVertexArray();
+        gl.bindVertexArray(vao);
+        const points=[],indices=[];
+        for (let j=0;j<=ny;j++) for(let i=0;i<=nx;i++) {
+          const a=j*(nx+1)+i;
+          points.push(i/nx,j/ny);
+          if(i<nx&&j<ny) indices.push(a,a+1,a+nx+1,a+1,a+nx+2,a+nx+1);
+        }
+        gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+        gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(points),gl.STATIC_DRAW);
+        gl.enableVertexAttribArray(0);
+        gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());
+        gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(indices),gl.STATIC_DRAW);
+        return {vao,count:indices.length};
+      }
+      const models=[plane(120,115),null,plane(1,1)];
+      function select(p) {
+        gl.useProgram(p.p);
+        gl.uniform2f(p.size,W,H);
+        gl.uniform2f(p.base,axis,ground);
+        gl.uniform1f(p.unit,S);
+        gl.uniform1f(p.dx,eye);
+        gl.uniform1f(p.clock,elapsed);
+        gl.uniform1f(p.light,glow);
+      }
+      function layer(kind,name,dest,z,source,props=[0,0,0,0]){
+        const img=photos[name];
+        const [u,v,w,h]=source||[0,0,img.width,img.height];
+        gl.bindTexture(gl.TEXTURE_2D,images[name]);
+        gl.uniform1i(paper.kind,kind);
+        gl.uniform4fv(paper.rect,dest);
+        gl.uniform4f(paper.crop,u/img.width,v/img.height,w/img.width,h/img.height);
+        gl.uniform4fv(paper.properties,props);
+        gl.uniform1f(paper.distanceToEye,z);
+        const model=models[min(kind,2)];
+        gl.bindVertexArray(model.vao);
+        gl.drawElements(gl.TRIANGLES,model.count,gl.UNSIGNED_SHORT,0);
+      }
+      function shade(x,y,w,h,alpha,z,tilt=0) {
+        gl.depthMask(false);
+        layer(3,'winter',[x-w*.5,y-h*.5,w,h],z,null,[alpha,tilt,0,0]);
+        gl.depthMask(true);
+      }
+      function creature(a) {
+        const {dest,x,y,z,width,name,frame,air,perch,young,rest}=a;
+        const fox=a.when===73, slope=foxSlope(a);
+        if(uploaded[name]!==frame){
+          gl.bindTexture(gl.TEXTURE_2D,images[name]);
+          gl.texSubImage2D(gl.TEXTURE_2D,0,0,0,gl.RGBA,gl.UNSIGNED_BYTE,tile(a).surface);
+          uploaded[name]=frame;
+        }
+        const roe=z>3, bunny=!roe&&!perch&&!fox;
+        const sink=air?0:perch?.016:roe?.103:fox?.039:.097;
+        const base=air?1.3:(y-dest[1]-sink*width)/dest[3];
+        const facing=fox?1+slope*dest[2]/dest[3]:(perch||x<axis?1:-1);
+        const strength=perch?.77:young?.128:roe?.192:bunny?.598:fox?.79:.572;
+        const focus=young?1.53:roe?.998:perch?.217:.243;
+        const dir=young?-1:1;
+        const floor=y+(a.altitude||0)-sink*width;
+        if(a.tracks && !stillForest()){
+          const {s,age,floor:level,start,near}=a.tracks;
+          // Each bound has a flight and a short stationary landing phase.
+          for(let j=0;j<3;j++){
+            const since=age-(j+.71)*1.87/3;
+            if(since<0||since>47)continue;
+            const tx=mix(start,near,(j+1)/3);
+            const ty=level-s*.078;
+            gl.depthMask(false);
+            if(j<2){
+              for(const [side,shift] of [[-.19,-.026],[.115,.004],[.177,-.038]]){
+                const w=s*(side<0?.146:.219), h=w*.358;
+                layer(5,'winter',[tx+side*s-w*.5,ty+shift*s,w,h],
+                  z+.01,null,[.67*exp(-since*.087),.31,0,0]);
+              }
+            }
+            if(since<.49){
+              const k=since/.49;
+              for(const side of [-1,1]){
+                const r=s*(.038+.316*k);
+                const px=tx+side*(.21+.225*k)*s,py=ty-s*.098*4*k*(1-k);
+                layer(4,'winter',[px-r*.6,py-r*.35,r*1.2,r*.66],
+                  z+.007,null,[.67*(1-k),0,0,0]);
+              }
+            }
+            gl.depthMask(true);
+          }
+        }
+        if(!perch) {
+          const side=x<axis?-1:1;
+          const soft=roe?.27:.344;
+          // Contact, penumbra, and a long cool shadow cast away from the tube.
+          shade(x+side*width*.113,floor-.011*width,width*1.61,width*.216,air?.114:soft,z+.02,side*.37);
+          if(!air) {
+            if(roe&&!rest){
+              for(const foot of [-.26,.129]){
+                shade(x+foot*width*dir,floor,width*.334,width*.076,.62,z+.01);
+              }
+            } else {
+              for(const point of [-.227,0,.227]){
+                shade(x+point*width,floor-point*slope*width,width*.641,width*.107,.428,z+.01);
+              }
+              shade(x+side*width*.316,floor+width*.016,width*1.33,width*.176,.263*glow,z+.03,-side*.3);
+            }
+          }
+        } else if(!air)shade(x,y,width*.75,width*.152,.52,z+.01);
+        layer(2,name,dest,z,null,[base,facing,strength,focus]);
+        // A little condensed breath drifts up and dissipates in the cold air.
+        if(a.asleep && !perch && !stillForest()) {
+          // Short, out-of-phase plumes of breath over the tucked muzzles.
+          const cycle=fox?4.7:roe?5.4:3.34;
+          const f=((elapsed+z*2.7)%cycle)/1.44;
+          if(f<1.) {
+            const w=width*(.046+f*.174);
+            const cx=x+width*dir*((fox?.10:roe?.11:-.367)+f*.064);
+            const cy=y-width*((fox?.18:roe?.211:.14)+.136*f);
+            layer(4,'winter',[cx-w*.5,cy-w*.32,w,w*.64],z-.006,null,[.235*sin(f*PI),0,0,0]);
+          }
+        } else if(roe && a.clip==='look' && !a.phase && !stillForest()) {
+          const f=((elapsed+(young?2.16:0))%4.75)/1.56;
+          if (f<1.) {
+            const w=width*(.079+f*.245);
+            const cx=x+(width*(.457+f*.19))*dir;
+            const cy=y-width*(.745+.089*f);
+            layer(4,'winter',[cx-w*.5,cy-w*.25,w,w*.53],2.08,null,[.36*sin(f*PI),0,0,0]);
+          }
+        }
+      }
+      return animals=>{
+        gl.activeTexture(gl.TEXTURE0);
+        plate('winter');
+        plate('graphit');
+        plate('spill');
+        gl.viewport(0,0,canvas.width,canvas.height);
+        gl.clearColor(.015,.033,.074,1);
+        gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+        gl.enable(gl.BLEND);
+        gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+        select(paper);
+        gl.uniform1f(paper.pixel,ratio);
+        gl.uniform1fv(paper['screenX[0]'],calibration.bx);
+        gl.uniform1fv(paper['screenY[0]'],calibration.by);
+        gl.activeTexture(gl.TEXTURE1);
+        gl.bindTexture(gl.TEXTURE_2D,images.spill || images.winter);
+        gl.uniform1i(paper.spillMap,1);
+        gl.activeTexture(gl.TEXTURE2);
+        gl.bindTexture(gl.TEXTURE_2D,images.graphit);
+        gl.uniform1i(paper.detail,2);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.enable(gl.DEPTH_TEST);
+        gl.depthFunc(gl.LEQUAL);
+        layer(0,'winter',back,8);
+        for(const a of animals)if(a.z>3)creature(a);
+        gl.depthFunc(gl.ALWAYS);
+        for(const a of animals)if(a.z<3)creature(a);
+        gl.depthFunc(gl.LEQUAL);
+        gl.depthMask(false);
+        gl.bindVertexArray(null);
+        select(snow);
+        gl.uniform1f(snow.pixel,ratio);
+        gl.drawArrays(gl.POINTS,0,min(3500,Math.ceil(W*H/602)));
+        gl.depthMask(true);
+      };
+    }
+
+    // Same calibrated image and receiver in browsers without WebGL 2.
+    function flatScene(c) {
+      function exposure(img) {
+        const {ax,ay,bx,by}=calibration;
+        for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+          c.drawImage(img,ax[i],ay[j],ax[i+1]-ax[i],ay[j+1]-ay[j],
+            bx[i],by[j],bx[i+1]-bx[i]+.5,by[j+1]-by[j]+.5);
+        }
+      }
+      return animals=>{
+        c.setTransform(ratio,0,0,ratio,0,0);
+        exposure(photos.winter);
+        if(glow>0){
+          c.save();
+          c.globalCompositeOperation='overlay';
+          c.globalAlpha=clamp(glow);
+          c.drawImage(photos.spill,axis-1.078*S,B-.05*S,2*S,.72*S);
+          c.restore();
+        }
+        c.fillStyle='#06102b21';c.fillRect(0,0,W,H);
+        for(const a of animals) {
+          const {dest,z,x,y,width,air,perch}=a;
+          c.save();
+          if(z>3){
+            c.beginPath();c.rect(0,0,W,H);c.moveTo(L,T+26*scale);
+            const top=[42,18,10,14,9,16,20,19,21,19,20,19,12,16,14,8,2,0,0,11,45];
+            top.forEach((v,i)=>c.lineTo(L+i*S/20,T+v*scale));
+            c.lineTo(L+S,B);c.lineTo(L,B);c.closePath();
+            c.clip('evenodd');
+          }
+          if(!air) {
+            const floor=y-width*(perch?.021:a.when===73?.039:.085),slope=foxSlope(a);
+            c.save();c.translate(x,floor);c.scale(1,.135);
+            const soft=c.createRadialGradient(0,0,0,0,0,width*.59);
+            soft.addColorStop(0,'rgba(9,18,34,.72)');soft.addColorStop(1,'rgba(9,18,34,0)');
+            c.fillStyle=soft;c.fillRect(-width,-width,width*2,width*2);c.restore();
+            c.beginPath();c.moveTo(0,0);c.lineTo(0,floor);c.lineTo(x-width*.6,floor);
+            for(let i=0;i<38;i++){
+              const u=i/37-.5;
+              c.lineTo(x+width*u,floor+width*(.008*sin(i*.74)+(-slope*u)));
+            }
+            c.lineTo(W,floor);c.lineTo(W,0);c.closePath();c.clip();
+          }
+          const [dx,dy,w,h]=dest;
+          c.filter=z>3?'brightness(.58) saturate(.58) blur(.75px)':
+            'brightness('+(.61+.18*clamp(glow))+') saturate(.79)';
+          c.drawImage(tile(a).surface,dx,dy,w,h);
+          c.restore();
+        }
+        c.fillStyle='rgba(222,240,255,.55)';
+        for(let i=0;i<330;i++){
+          const x=((.5+.5*cos(i*313))*W+elapsed*11)%W;
+          const y=(i*68.2+elapsed*(40+i%37))%H;
+          c.beginPath();c.arc(x,y,.4+(i%7)*.15,0,2*PI);c.fill();
+        }
+      };
+    }
+    let render,last=0,due=0,request=0,sceneReady=false;
+    function frame(now) {
+      request=0;
+      if(document.hidden||!render)return;
+      const still=stillForest();
+      if(!still){
+        request=requestAnimationFrame(frame);
+        // Keep the 30 Hz cadence on displays with uneven callback intervals.
+        // Do not discard an entire display refresh for a slightly early frame.
+        if(now+3<due)return;
+        const interval=1000/(elapsed<fastUntil?60:30);
+        due=(abs(now-due)<interval*.5?due:now)+interval;
+      }
+      const dt=min(1/15,max(0,(now-last)/1000));
+      last=now;
+      if(!still)elapsed+=dt;
+      const target=!powered?0:!noise.hidden?1.44:warming?1.14:active?.984+.025*sin(4*elapsed+.34*cos(elapsed*1.83))+.021*sin(7.43*elapsed)+.02*sin(1.47*elapsed):.54;
+      glow=still?target:mix(glow,target,1-exp(-dt*(powered?6.25:11)));
+      if(glow>0 && !photos.spill)photos.spill=screenLight();
+      eye=still?0:mix(eye,mouse,1-exp(-dt*3.1));
+      visibleAnimals=visitors(listeningTime(),dt);
+      positionTargets(visibleAnimals);
+      render(visibleAnimals);
+      if(!sceneReady){
+        sceneReady=true;
+        main.classList.add('painted');
+        requestAnimationFrame(warmScene);
+        const preview=new URLSearchParams(location.search).get('brief');
+        if(preview==='ende'||preview==='lesen'||preview==='fundstuecke'){
+          if(preview==='fundstuecke'){
+            showStory(true,false);
+            pane.scrollTop=pane.querySelector('section:not([hidden]) .finds').offsetTop-24;
+          }
+          requestAnimationFrame(()=>openPaper(true));
+        }
+      }
+    }
+    function wake() {
+      if(!request&&!document.hidden)request=requestAnimationFrame(frame);
+    }
+    async function initScene() {
+      layout();
+      await Promise.all(['winter','graphit'].map(async name=>{
+        photos[name]=await photograph(name+'-start','high').catch(()=>photograph(name,'high'));
+      }));
+      const gl=canvas.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'low-power'});
+      if(gl) {
+        try {
+          render=makeScene(gl);
+          canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();render=null;});
+          canvas.addEventListener('webglcontextrestored',()=>{render=makeScene(gl);wake();});
+        } catch(e) {
+          console.warn('WebGL',e.message);
+          const copy=canvas.cloneNode();
+          canvas.replaceWith(copy);
+          canvas=copy;
+        }
+      }
+      if(!render)render=flatScene(canvas.getContext('2d'));
+      new ResizeObserver(()=>{
+        if(W===main.clientWidth && H===main.clientHeight)return;
+        layout();wake();
+      }).observe(main);
+      main.addEventListener('pointermove',e=>{
+        if(e.pointerType==='mouse')mouse=(e.clientX/W-.5)*.012;
+      });
+      main.addEventListener('pointerleave',()=>{mouse=0;});
+      function resumeForest(){
+        if(request)cancelAnimationFrame(request);
+        request=due=0;
+        last=performance.now();
+        wake();
+      }
+      reduced.addEventListener('change',resumeForest);
+      document.addEventListener('visibilitychange',resumeForest);
+      window.addEventListener('pageshow',resumeForest);
+      // Reduced motion still shows the changes in light and visitor count.
+      setInterval(()=>{if(stillForest())wake();},500);
+      wake();
+    }
+    initScene().catch(()=>{element('problem').textContent='Die Winterlandschaft konnte nicht geladen werden.';});
+  </script>
+</body>
+</html>
