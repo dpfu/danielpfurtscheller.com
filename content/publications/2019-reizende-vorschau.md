@@ -4,7 +4,6 @@ title: Reizende Vorschau. Thumbnail-Bilder als Teil multimodaler Verweisbaustein
 description: 'Pfurtscheller, Daniel (2019): Reizende Vorschau. Thumbnail-Bilder als
   Teil multimodaler Verweisbausteine und kontaktorientierter Medienlogik zwischen
   Teasing und Clickbaiting.'
-catalog_summary: "Was darf ein Vorschaubild versprechen? In YouTube-Kommentaren verhandelt das Publikum die Grenze zwischen einer gelungenen Vorschau und Clickbait."
 date: '2019-01-01'
 year: 2019
 display_type: Buchkapitel

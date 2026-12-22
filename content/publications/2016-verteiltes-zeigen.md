@@ -5,7 +5,6 @@ title: Verteiltes Zeigen. Multimodalität in Illustrierten Zeitschriften um 1900
 description: 'Pfurtscheller, Daniel (2016): Verteiltes Zeigen. Multimodalität in Illustrierten
   Zeitschriften um 1900 am Beispiel serieller Bildverwendung in der populären Wochenzeitschrift
   "Das interessante Blatt".'
-catalog_summary: "In der Wiener Wochenzeitschrift „Das interessante Blatt“ stehen um 1900 oft mehrere Bilder in einer Reihe. Was lässt sich mit einer Bildfolge zeigen?"
 date: '2016-01-01'
 year: 2016
 display_type: Buchkapitel

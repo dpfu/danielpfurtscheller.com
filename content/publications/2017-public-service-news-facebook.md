@@ -3,7 +3,6 @@ title: 'Public Service News on Facebook: Exploring Journalistic Usage Patterns a
   Reaction Data'
 description: 'Pfurtscheller, Daniel (2017): Public Service News on Facebook: Exploring
   Journalistic Usage Patterns and Reaction Data.'
-catalog_summary: "Wie verbreiten öffentlich-rechtliche Sender in Europa ihre Nachrichten auf Facebook und wie reagiert das Publikum? Das Poster skizziert eine Pilotstudie zur Facebook-Seite der „Zeit im Bild“."
 date: '2017-01-01'
 year: 2017
 display_type: Abstract

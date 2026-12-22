@@ -2,7 +2,6 @@
 title: 'Medienräume: Materialität und Regionalität'
 description: 'Dander, Valentin; Gründhammer, Veronika; Ortner, Heike; Pfurtscheller,
   Daniel; Rizzolli, Michaela (2013): Medienräume: Materialität und Regionalität.'
-catalog_summary: "Kann man die Entfernung zwischen zwei Orten aufheben? Die Einführung zum Band „Medienräume“ setzt bei Stefan Zweigs Schilderung der Telegrafie über den Atlantik an."
 date: '2013-01-01'
 year: 2013
 display_type: Editorial

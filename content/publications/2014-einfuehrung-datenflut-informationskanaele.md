@@ -2,7 +2,6 @@
 title: Zur Einführung – Datenflut und Informationskanäle
 description: 'Ortner, Heike; Pfurtscheller, Daniel; Rizzolli, Michaela; Wiesinger,
   Andreas (2014): Zur Einführung – Datenflut und Informationskanäle.'
-catalog_summary: "Ab wann sind viele Daten zu viele? Die Einleitung führt von der Rede über die „Datenflut“ zu den Fragen, die der Sammelband aufgreift."
 date: '2014-01-01'
 year: 2014
 display_type: Editorial

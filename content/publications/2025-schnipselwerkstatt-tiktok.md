@@ -3,7 +3,6 @@ title: In der Schnipselwerkstatt. Multimodale Videozitate, Verwertungspraktiken 
   Reflexivität auf TikTok
 description: 'Pfurtscheller, Daniel (2025): In der Schnipselwerkstatt. Multimodale
   Videozitate, Verwertungspraktiken und Reflexivität auf TikTok.'
-catalog_summary: "Mit „Stitch“ und „Duett“ lassen sich auf TikTok Ausschnitte aus fremden Videos in die eigenen einbauen. Wie verändert sich das Zitat bei der Weiterverarbeitung?"
 date: '2025-01-01'
 year: 2025
 display_type: Buchkapitel

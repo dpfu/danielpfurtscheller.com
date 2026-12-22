@@ -2,7 +2,6 @@
 title: 'Kommunikationsstile im medialen Wandel: Einführung und Aufbau des Sammelbandes'
 description: 'Blasch, Lisa; Pfurtscheller, Daniel; Schröder, Thomas (2018): Kommunikationsstile
   im medialen Wandel: Einführung und Aufbau des Sammelbandes.'
-catalog_summary: "Ein Bild kann eine Nachricht leichter verständlich machen. Macht es sie auch oberflächlicher? Mit solchen Fragen führen wir in den Sammelband ein."
 date: '2018-01-01'
 year: 2018
 display_type: Editorial

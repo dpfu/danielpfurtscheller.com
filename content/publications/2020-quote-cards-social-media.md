@@ -3,7 +3,6 @@ title: More than recycled snippets of news. Quote cards as recontextualized disc
   on social media
 description: 'Pfurtscheller, Daniel (2020): More than recycled snippets of news. Quote
   cards as recontextualized discourse on social media.'
-catalog_summary: "Wie wird aus einem Satz eine Zitatkarte auf Facebook? Eine Analyse der Gestaltungsmuster öffentlich-rechtlicher Sender in Österreich, Deutschland und der Schweiz."
 date: '2020-01-01'
 year: 2020
 display_type: Artikel

@@ -2,7 +2,6 @@
 title: Problemaufriss
 description: 'Bülow, Lars; Diehr, Anne; Pfurtscheller, Daniel; Thome, Sebastian (2021):
   Problemaufriss.'
-catalog_summary: "Als die ersten Lockdowns verhängt wurden, begann auch die Auseinandersetzung darüber, wie mit der Pandemie umzugehen sei. Hier setzt das Themenheft an."
 date: '2021-01-01'
 year: 2021
 display_type: Editorial

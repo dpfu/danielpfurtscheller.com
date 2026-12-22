@@ -3,7 +3,6 @@ title: "„Der Moment wenn die Chefin ein Weihnachtsbaum ist ❤“. Weihnachten
   Ressource in der politischen Social-Media-Kommunikation"
 description: 'Pfurtscheller, Daniel (2020): „Der Moment wenn die Chefin ein Weihnachtsbaum
   ist ❤“. Weihnachten als kommunikative Ressource in der politischen Social-Media-Kommunikation.'
-catalog_summary: "Was hat ein Weihnachtsbaum auf einem politischen Social-Media-Account zu suchen? Ein Blick darauf, wie Politiker:innen das Fest für ihre Auftritte nutzen."
 date: '2020-01-01'
 year: 2020
 display_type: Buchkapitel

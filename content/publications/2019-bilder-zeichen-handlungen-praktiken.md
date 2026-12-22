@@ -3,7 +3,6 @@ title: Bilder zwischen Zeichen, Handlungen und Praktiken. Grundbegriffe einer ha
   visuellen Kommunikationsforschung
 description: 'Pfurtscheller, Daniel (2019): Bilder zwischen Zeichen, Handlungen und
   Praktiken. Grundbegriffe einer handlungsorientierten visuellen Kommunikationsforschung.'
-catalog_summary: "Was tun Menschen, wenn sie auf Twitter mit Bildern aufeinander reagieren? Die Beispiele zeigen, wie sich Bildgebrauch als soziales Handeln untersuchen lässt."
 date: '2019-01-01'
 year: 2019
 display_type: Buchkapitel

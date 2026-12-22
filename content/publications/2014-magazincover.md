@@ -2,7 +2,6 @@
 title: Das Magazincover. Eine multimodale Pressetextsorte im Vergleich
 description: 'Pfurtscheller, Daniel (2013): Das Magazincover. Eine multimodale Pressetextsorte
   im Vergleich.'
-catalog_summary: "Ein Titelblatt soll vertraut aussehen und zugleich auf die neue Ausgabe neugierig machen. Wie lösen verschiedene Magazine diese Aufgabe?"
 abstract: >-
   Das Magazincover ist eine kontaktorientierte Pressetextsorte, mit der journalistische
   Informationen angekündigt und visuell präsentiert werden; als ‚Verpackung‘ des

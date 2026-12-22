@@ -2,7 +2,6 @@
 title: Lokales Fernsehen in Tirol
 description: 'Dorner, Christiane; Pfurtscheller, Daniel (2013): Lokales Fernsehen
   in Tirol.'
-catalog_summary: "Seit Ende der 1990er-Jahre sind in Tirol zahlreiche private Fernsehsender entstanden. Wir stellen vor, wo sie senden und was ihr Programm auszeichnet."
 abstract: >-
   Seit dem Ende der 1990er Jahre nimmt die Zahl der privaten Fernsehveranstalter in
   Tirol zu, mittlerweile gibt es ein beachtliches Angebot von Lokalsendern. Der Beitrag

@@ -5,7 +5,6 @@ title: 'Digitale Live-Öffentlichkeiten: Eine medienlinguistische Analyse von pa
 description: 'Pfurtscheller, Daniel (2024): Digitale Live-Öffentlichkeiten: Eine medienlinguistische
   Analyse von parlamentarischen Live-Tickern auf DerStandard.at. Digital live publics:
   A media-linguistic analysis of parliamentary liveblogs on DerStandard.at.'
-catalog_summary: "Wie entsteht beim Lesen das Gefühl, im Parlament live dabei zu sein? Eine Analyse von 45.332 Tickermeldungen auf derStandard.at."
 date: '2024-01-01'
 year: 2024
 display_type: Artikel

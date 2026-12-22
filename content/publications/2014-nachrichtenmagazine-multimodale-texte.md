@@ -2,7 +2,6 @@
 title: 'Funktionale Bausteine von multimodalen Texten: Nachrichtenmagazine als Kommunikationsangebote'
 description: 'Pfurtscheller, Daniel (2014): Funktionale Bausteine von multimodalen
   Texten: Nachrichtenmagazine als Kommunikationsangebote.'
-catalog_summary: "Eine Überschrift kündigt einen Beitrag an, ein Bild weckt Interesse. Wie lassen sich Magazinseiten danach beschreiben, was ihre einzelnen Teile leisten?"
 abstract: >-
   Die komplexen Beziehungen zwischen semiotischen Ressourcen und ihrer Kombination in
   multimodalen Dokumenten wurden bereits in der Vergangenheit hervorgehoben. Die

@@ -73,7 +73,7 @@
     {{ end }}
   {{ end }}
 
-  {{ $hasMain := or .Params.abstract .Params.catalog_summary .Content }}
+  {{ $hasMain := or .Params.abstract .Content }}
 
   <article class="wrap publication-detail">
     <header class="publication-hero">
@@ -106,20 +106,10 @@
               <div class="article-body"><p>{{ . }}</p></div>
             </section>
           {{ end }}
-        {{ else }}
-          {{ with .Params.catalog_summary }}
-            <section class="publication-section">
-              <h2>Zum Beitrag</h2>
-              <div class="article-body">
-                <p>{{ . }}</p>
-                {{ with $.Params.abstract_url }}<p><a href="{{ . }}">Zusammenfassung beim Verlag</a></p>{{ end }}
-              </div>
-            </section>
-          {{ end }}
         {{ end }}
         {{ with .Content }}
           <section class="publication-section">
-            {{ if or $.Params.abstract $.Params.catalog_summary }}<h2>Anmerkungen</h2>{{ end }}
+            {{ if $.Params.abstract }}<h2>Anmerkungen</h2>{{ end }}
             <div class="article-body">
               {{ . }}
             </div>

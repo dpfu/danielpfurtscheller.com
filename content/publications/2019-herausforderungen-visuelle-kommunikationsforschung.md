@@ -4,7 +4,6 @@ title: Theoretische, thematische, forschungsethische und methodologische Herausf
 description: 'Lobinger, Katharina; Reißmann, Wolfgang; Pfurtscheller, Daniel; Brantner,
   Cornelia; Venema, Rebecca; Marchiori, Eleonora (2019): Theoretische, thematische,
   forschungsethische und methodologische Herausforderungen der Visuellen Kommunikationsforschung.'
-catalog_summary: "Was verlangen bewegte Bilder, virtuelle Umgebungen und automatisierte Analyseverfahren von der Forschung? Ein Überblick über offene Methodenfragen."
 date: '2019-01-01'
 year: 2019
 display_type: Buchkapitel

@@ -4,7 +4,6 @@ title: "»Ich bin seit Montag Zuhause in Quarantäne« – Zur Verbindung von Er
 description: 'Michel, Sascha; Pfurtscheller, Daniel (2021): »Ich bin seit Montag Zuhause
   in Quarantäne« – Zur Verbindung von Erzählen und Argumentieren in Social-Media-Kommentaren
   zu politischen Reden.'
-catalog_summary: "Wie wird eine persönliche Erfahrung zum politischen Argument? Wir untersuchen 650 Kommentare zu den Lockdown-Reden von Angela Merkel und Sebastian Kurz."
 date: '2021-01-01'
 year: 2021
 display_type: Artikel

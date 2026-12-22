@@ -3,7 +3,6 @@ title: Medienlinguistisch transkribieren. Transkriptions- und Annotationspraktik
   in der qualitativen Forschung zu digitaler Medienkommunikation
 description: 'Pfurtscheller, Daniel (2022): Medienlinguistisch transkribieren. Transkriptions-
   und Annotationspraktiken in der qualitativen Forschung zu digitaler Medienkommunikation.'
-catalog_summary: "Was gehört ins Transkript, wenn sich auf dem Bildschirm neben dem gesprochenen Wort noch allerhand anderes tut?"
 date: '2022-01-01'
 year: 2022
 display_type: Buchkapitel

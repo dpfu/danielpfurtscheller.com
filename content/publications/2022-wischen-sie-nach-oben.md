@@ -3,7 +3,6 @@ title: "„Wischen Sie nach oben für die ganze Geschichte.“ Multimodales Erz�
   journalistischen Instagram-Stories"
 description: 'Pfurtscheller, Daniel (2022): „Wischen Sie nach oben für die ganze Geschichte.“
   Multimodales Erzählen in journalistischen Instagram-Stories.'
-catalog_summary: "Auf dem Smartphone blättert man sich durch eine Nachricht. Wie erzählen Redaktionen mit Fotos, kurzen Videos und Text eine Geschichte über mehrere Seiten hinweg?"
 date: '2022-01-01'
 year: 2022
 display_type: Proceedings

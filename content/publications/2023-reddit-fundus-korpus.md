@@ -2,7 +2,6 @@
 title: Vom Fundus zum Korpus. Reddit als Medium und digitale Sprachressource
 description: 'Pfurtscheller, Daniel (2023): Vom Fundus zum Korpus. Reddit als Medium
   und digitale Sprachressource.'
-catalog_summary: "Worüber schreiben die Leute in r/Austria und r/de, und wie unterscheiden sich ihre Beiträge sprachlich? Ein Vergleich mit Blick auf den Deutschunterricht."
 date: '2023-01-01'
 year: 2023
 display_type: Artikel

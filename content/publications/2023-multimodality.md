@@ -1,7 +1,6 @@
 ---
 title: Multimodality
 description: 'Hansen, Solveig L.; Pfurtscheller, Daniel (2023): Multimodality.'
-catalog_summary: "Wie greifen Sprache, Bilder, Gesten und Töne ineinander? Der Lexikonbeitrag führt in die Analyse ihres Zusammenspiels ein."
 abstract: >-
   Multimodality is the key term denoting that two or more modes are combined for
   communicative aims. Contributions to multimodal theory have come from gestalt theory,

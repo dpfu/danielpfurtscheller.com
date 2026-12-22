@@ -3,7 +3,6 @@ title: 'Persuasives Handeln: objektbezogen, multimodal, massenmedial. Gebrauch d
   „Taferln“ in österreichischen TV-Wahldebatten'
 description: 'Pfurtscheller, Daniel (2016): Persuasives Handeln: objektbezogen, multimodal,
   massenmedial. Gebrauch der „Taferln“ in österreichischen TV-Wahldebatten.'
-catalog_summary: "Was passiert in einer Fernsehdiskussion, wenn jemand ein „Taferl“ in die Kamera hält? Beispiele aus österreichischen Wahlkämpfen zeigen, wie sich mit Gegenständen argumentieren lässt."
 abstract: >-
   Austrian TV debates are held as roundtable talks with little formal rules, in
   particular the use of documents and objects brought along is not prohibited. This

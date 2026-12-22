@@ -2,7 +2,6 @@
 title: Media as cookie cutters. Exploring the digital mediality of news on Instagram
 description: 'Pfurtscheller, Daniel (2024): Media as cookie cutters. Exploring the
   digital mediality of news on Instagram.'
-catalog_summary: "Warum sehen sich die Nachrichten verschiedener Redaktionen auf Instagram so ähnlich? Eine Analyse der sprachlichen und visuellen Vorgaben der Plattform."
 date: '2024-01-01'
 year: 2024
 display_type: Buchkapitel

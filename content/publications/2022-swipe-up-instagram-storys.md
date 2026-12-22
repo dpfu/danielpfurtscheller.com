@@ -2,7 +2,6 @@
 title: Swipe Up! Multimodale Nachrichtenpräsentation in journalistischen Instagram-Storys
 description: 'Pfurtscheller, Daniel (2022): Swipe Up! Multimodale Nachrichtenpräsentation
   in journalistischen Instagram-Storys.'
-catalog_summary: "Nach der Abmoderation der „Tagesschau“ greift Jan Hofer zum Smartphone und macht ein Selfie. Was aus dieser Szene auf Instagram wird, ist der Ausgangspunkt der Untersuchung."
 date: '2022-01-01'
 year: 2022
 display_type: Buchkapitel

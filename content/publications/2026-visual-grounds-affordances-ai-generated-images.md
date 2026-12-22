@@ -3,7 +3,6 @@ title: On Exploring the Visual Grounds and Affordances of AI-Generated Images Th
   Multimodal Walkthroughs
 description: 'Pfurtscheller, Daniel; Christ, Katharina (2026): On Exploring the Visual
   Grounds and Affordances of AI-Generated Images Through Multimodal Walkthroughs.'
-catalog_summary: "Ein Bild aus Worten erzeugen, ein vorhandenes verändern oder eine Vorlage als Referenz nutzen. Welche dieser Möglichkeiten legen die Oberflächen von Bildgeneratoren nahe?"
 date: '2026-05-12'
 year: 2026
 display_type: Buchkapitel

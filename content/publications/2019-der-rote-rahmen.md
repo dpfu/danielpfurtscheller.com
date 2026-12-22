@@ -3,7 +3,6 @@ title: Der rote Rahmen. Beobachtungen zur Medienkultur des Nachrichtenmagazins e
   eines visuellen Musterhinweises
 description: 'Pfurtscheller, Daniel (2019): Der rote Rahmen. Beobachtungen zur Medienkultur
   des Nachrichtenmagazins entlang eines visuellen Musterhinweises.'
-catalog_summary: "Woran erkennt man ein Nachrichtenmagazin? Die Spur eines schmalen roten Streifens am Rand der Titelseite führt zum amerikanischen Time Magazine."
 abstract: >-
   Ein roter Rahmen auf der Titelseite ist ein Hinweis auf einen bestimmen
   Zeitschriftentyp. Ziel des Beitrags ist es, den roten Rahmen als

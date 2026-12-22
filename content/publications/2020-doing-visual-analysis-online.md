@@ -4,7 +4,6 @@ title: Doing visual analysis online. Forschungsethische Herausforderungen und Ha
 description: 'Venema, Rebecca; Pfurtscheller, Daniel; Lobinger, Katharina (2020):
   Doing visual analysis online. Forschungsethische Herausforderungen und Handlungsempfehlungen
   zur Analyse vernetzter Bilder.'
-catalog_summary: "Ein Bild ist im Netz frei zugänglich. Darf man es deshalb auch in einer Studie zeigen? Wir diskutieren, was bei der Arbeit mit Bildern aus sozialen Medien zu bedenken ist."
 date: '2020-01-01'
 year: 2020
 display_type: Buchkapitel

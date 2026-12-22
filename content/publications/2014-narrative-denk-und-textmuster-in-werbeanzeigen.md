@@ -1,7 +1,6 @@
 ---
 title: Narrative Denk- und Textmuster in Werbeanzeigen
 description: 'Pfurtscheller, Daniel (2014): Narrative Denk- und Textmuster in Werbeanzeigen.'
-catalog_summary: "Eine einzige Anzeige kann eine ganze Geschichte nahelegen. Wie ergänzen wir beim Betrachten, was vor oder nach dem abgebildeten Moment passiert?"
 abstract: >-
   Aktuelle Ansätze der kognitiven Erzähltheorie konzipieren Narration als strategisches
   Muster des menschlichen Denkens mit dem wir versuchen, Phänomene wie Zeit und

@@ -2,7 +2,6 @@
 title: Zitieren via Screenshot. Digitale Pragmatik und Medialität bildbasierter Zitierpraktiken
 description: 'Pfurtscheller, Daniel (2023): Zitieren via Screenshot. Digitale Pragmatik
   und Medialität bildbasierter Zitierpraktiken.'
-catalog_summary: "Zwei Bildschirmfotos, ein Vorher und ein Nachher. Das Meme „How it started vs. how it’s going“ zeigt, wie sich mit Screenshots auf Twitter zitieren lässt."
 abstract: >-
   Digitale Zitierpraktiken entstehen und verändern sich in einem Wechselspiel von
   technischen Bedingungen und kommunikativen Anforderungen. Der Beitrag fokussiert die

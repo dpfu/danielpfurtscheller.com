@@ -4,7 +4,6 @@ title: Von Neutrinos und Röntgenblicken. Multimodale Wissenskommunikation in Vi
 description: 'Niemann, Philipp; Pfurtscheller, Daniel (2024): Von Neutrinos und Röntgenblicken.
   Multimodale Wissenskommunikation in Virtual-Reality-Umgebungen aus produkt- und
   rezeptionsanalytischer Perspektive.'
-catalog_summary: "Wie erkundet man ein Neutrinoexperiment in der virtuellen Realität? Wir kombinieren Blickaufzeichnungen und Interviews mit einer Analyse der virtuellen Umgebung."
 abstract: >-
   This study investigates the communication of complex scientific concepts through
   virtual reality (VR) environments and interactive 360-degree videos, using the

@@ -2,7 +2,6 @@
 title: Scherzen mit Bild und Text. Medienbilder und Mediendesign in komischen Verwendungszusammenhängen
 description: 'Pfurtscheller, Daniel (2016): Scherzen mit Bild und Text. Medienbilder
   und Mediendesign in komischen Verwendungszusammenhängen.'
-catalog_summary: "Wie lässt sich mit der Gestaltung einer Seite ein Witz machen? Beispiele zeigen, wie Bilder und Texte einander eine komische Wendung geben."
 abstract: >-
   Based on the assumption that comicality is the result of a communicative and
   interactive game, an interpretation further developed by approaching the issue from

@@ -4,7 +4,6 @@ title: Über Nachrichten reden, „aber hart!“. Emotionalisierung, multimodale
 description: 'Pfurtscheller, Daniel (2019): Über Nachrichten reden, „aber hart!“.
   Emotionalisierung, multimodale Inszenierung und kommunikative Aneignung von Nachrichtentexten
   in Videoblogs auf YouTube.'
-catalog_summary: "Aus einer Nachricht wird ein Auftritt vor der Kamera. An einem Video von LeFloid lässt sich verfolgen, wie der YouTuber Meldungen aufgreift und emotional inszeniert."
 abstract: >-
   YouTube ist vor allem für jüngere Menschen eine wichtige Informationsquelle. Der
   Beitrag untersucht Formen der Emotionalisierung und kommunikative Aneignung von

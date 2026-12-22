@@ -1,7 +1,6 @@
 ---
 title: Visuelle Zeitschriftengestaltung
 description: 'Pfurtscheller, Daniel (2017): Visuelle Zeitschriftengestaltung.'
-catalog_summary: "Wie lenken Nachrichtenmagazine den Blick ihrer Leser:innen? Das Buch entwickelt ein Modell dafür, wie Bilder, Texte und die Gestaltung der Seiten zusammenwirken."
 date: '2017-01-01'
 year: 2017
 display_type: Monographie

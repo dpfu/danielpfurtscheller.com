@@ -4,7 +4,6 @@ title: Bildethik praktisch. Verantwortungsvoller Umgang mit personenbezogenem Bi
 description: 'Christ, Katharina; Lobinger, Katharina; Pfurtscheller, Daniel; Venema,
   Rebecca (2024): Bildethik praktisch. Verantwortungsvoller Umgang mit personenbezogenem
   Bildmaterial in der Wissenschaft.'
-catalog_summary: "Was tun, wenn auf einem Forschungsfoto Personen zu erkennen sind? Wir diskutieren Möglichkeiten und Grenzen der Anonymisierung und geben Empfehlungen für die Veröffentlichung."
 date: '2024-01-01'
 year: 2024
 display_type: Artikel

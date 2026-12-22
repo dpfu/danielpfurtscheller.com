@@ -3,7 +3,6 @@ title: "„Klasse Greta gut gekontert“. Reflexive Zitierpraktiken und Rekontex
   von ‚schlagfertiger‘ Social-Media-Interaktion"
 description: 'Pfurtscheller, Daniel (2022): „Klasse Greta gut gekontert“. Reflexive
   Zitierpraktiken und Rekontextualisierung von ‚schlagfertiger‘ Social-Media-Interaktion.'
-catalog_summary: "Wann gilt eine Antwort als schlagfertig? Auf Twitter und in der journalistischen Berichterstattung lässt sich verfolgen, wie andere eine Erwiderung zitieren und bewerten."
 date: '2022-01-01'
 year: 2022
 display_type: Buchkapitel

@@ -4,7 +4,6 @@ title: 'Visual literacies in transition: multimodal co-production with generativ
 description: 'Thomson, T. J.; Pfurtscheller, Daniel; Lobinger, Katharina; Laba, Nataliia;
   Christ, Katharina (2025): Visual literacies in transition: multimodal co-production
   with generative AI.'
-catalog_summary: "Wer im Journalismus mit KI Bilder erzeugt, muss auch beurteilen können, wie sie zustande kommen. Welche Fähigkeiten braucht es dafür?"
 date: '2025-01-01'
 year: 2025
 display_type: Artikel

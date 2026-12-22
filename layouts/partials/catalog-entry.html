@@ -32,7 +32,6 @@
     {{ if eq .Section "talks" }}
       {{ with $context }}<p>{{ . }}{{ with $place }} · {{ . }}{{ end }}</p>{{ end }}
     {{ else }}
-      {{ with .Params.catalog_summary }}<p>{{ . }}</p>{{ end }}
       {{ with $people }}<p class="entry-context people">{{ partial "author-names.html" . }}</p>{{ end }}
       {{ if $titleLinks }}<p class="entry-actions"><a class="overview-more" href="{{ .RelPermalink }}" aria-label="Zur Publikation „{{ $displayTitle }}“">Zur Publikation</a></p>{{ end }}
     {{ end }}

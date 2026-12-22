@@ -4,7 +4,6 @@ title: 'From private phones to public screens: Cross-media recontextualization o
 description: 'Pfurtscheller, Daniel (2022): From private phones to public screens:
   Cross-media recontextualization of chat discourse in the case of the Austrian ÖVP
   corruption affair.'
-catalog_summary: "In der österreichischen ÖVP-Korruptionsaffäre gelangten private Chatnachrichten an die Öffentlichkeit. Wie verändert sich ein Chat, wenn er zitiert oder nachgespielt wird?"
 abstract: >-
   The profound establishment of text-based interaction via mobile messenger services
   has not only changed interpersonal communication, but also reshaped its quotability.

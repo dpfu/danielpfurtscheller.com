@@ -2,7 +2,6 @@
 title: Schneller, bunter, leichter? Kommunikationsstile im medialen Wandel
 description: 'Blasch, Lisa; Pfurtscheller, Daniel; Schröder, Thomas (2018): Schneller,
   bunter, leichter? Kommunikationsstile im medialen Wandel.'
-catalog_summary: "Was ändert sich am Erzählen, Erklären und Unterhalten, wenn sich die Medien verändern? Die Beiträge gehen dieser Frage an unterschiedlichen Formaten nach."
 date: '2018-01-01'
 year: 2018
 display_type: Herausgabe

@@ -5,7 +5,6 @@ title: Alltägliche Medienkritik in der Social-Media-Interaktion auf Facebook. Z
 description: 'Pfurtscheller, Daniel (2020): Alltägliche Medienkritik in der
   Social-Media-Interaktion auf Facebook. Zur Rekonstruktion medienkritischer Praktiken
   am Beispiel des Facebook-Accounts von Zeit im Bild (ZIB).'
-catalog_summary: "Unter den Beiträgen der „Zeit im Bild“ auf Facebook wird auch die Berichterstattung selbst zum Thema. Was genau kritisiert das Publikum und wie bringt es seine Kritik vor?"
 date: '2020-01-01'
 year: 2020
 display_type: Buchkapitel

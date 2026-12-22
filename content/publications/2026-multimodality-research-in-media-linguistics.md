@@ -1,7 +1,6 @@
 ---
 title: "Multimodality Research in Media Linguistics"
 description: "Multimodality Research in Media Linguistics. Ein Rückblick und Ausblick auf die Multimodalitätsforschung in der Medienlinguistik."
-catalog_summary: "Wie kamen Bilder überhaupt ins Blickfeld der Linguistik? Ein kurzer Rückblick auf die Anfänge der Multimodalitätsforschung und ein Ausblick auf offene Fragen."
 date: "2026-11-16"
 year: 2026
 display_type: Buchkapitel
