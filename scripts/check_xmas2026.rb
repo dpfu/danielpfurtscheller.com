@@ -25,6 +25,10 @@ channels = %w[de en].map do |lang|
   section[1].scan(/href="#(\d{4})"/).flatten.map(&:to_i)
 end
 abort "Inconsistent Christmas letter links" unless channels.first == channels.last &&
-  channels.first.uniq.size == 21 && channels.first.all? { |n| n.between?(1, ids.size) }
+  channels.first.uniq.size == 23 && channels.first.all? { |n| n.between?(1, ids.size) }
+
+{ 358 => "l7Dgt9dM7L0", 829 => "Im-rRMDqUag" }.each do |channel, id|
+  abort "Wrong Christmas favourite on channel #{channel}" unless channels.first.include?(channel) && ids[channel - 1] == id
+end
 
 puts "Christmas card check passed (#{ids.size} channels, both letters)."
