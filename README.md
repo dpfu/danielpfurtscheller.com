@@ -56,7 +56,7 @@ the letter. Both build targets copy this release alongside the Hugo site.
 Preview both together with `make build` and `python3 -m http.server --bind 127.0.0.1 --directory public`.
 
 The release in `microsites/xmas2026/` comes from
-[dpfu/xmas2026](https://github.com/dpfu/xmas2026/tree/f087c13ca08779fc76cf6072ac1452e395321e43).
+[dpfu/xmas2026](https://github.com/dpfu/xmas2026/tree/caf93beaf8c28f970e6e8766754b69039e09b0d0).
 For updates, export only `index.html`, `videos.json` and `media/` from the
 published branch. Preserve the local asset paths and the canonical and preview
 URLs on www.danielpfurtscheller.com. Run `make test` before publishing.
