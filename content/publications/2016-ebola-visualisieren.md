@@ -4,6 +4,22 @@ title: Wenn Nachrichtenmagazine Ebola erklären und Viren visualisieren. Multimo
 description: 'Pfurtscheller, Daniel (2016): Wenn Nachrichtenmagazine Ebola erklären
   und Viren visualisieren. Multimodale Wissensformate am Beispiel der Ebola-Berichterstattung
   2014.'
+catalog_summary: "Wie zeigt man etwas, das mit bloßem Auge unsichtbar ist? Eine Untersuchung der Bilder und Erklärungen in der Berichterstattung über die Ebola-Epidemie 2014."
+abstract: >-
+  Der Beitrag versucht ein handlungstheoretisch fundiertes Herangehen an die
+  Multimodalität wissensbezogener Berichterstattung in populären Zeitschriften. Es wird
+  für eine medienlinguistische Zeitschriftenforschung argumentiert, die bei
+  Untersuchungen die multimodale Gestaltung von Zeitschriften und ihrer Beiträge in den
+  Blick nimmt. Einleitend wird der Forschungsstand skizziert und auf Defizite des
+  Forschungsfeldes hingewiesen. In einem zweiten Schritt werden zentrale Begriffe einer
+  handlungstheoretischen Multimodalitätsauffassung und kommunikative Ressourcen der
+  Zeitschriftenausstattung erörtert. Die empirische Analyse stellt anschließend einige
+  Strategien multimodaler Beitragsgestaltung ins Zentrum, wie sie in der
+  Berichterstattung über Ebola im Jahr 2014 in deutschsprachigen Nachrichtenmagazinen
+  zu beobachten waren. Diese Gestaltungsstrategien deuten darauf hin, dass die
+  kombinierte Verwendung kommunikativer Ressourcen vor dem Hintergrund des
+  journalistischen Bemühens zu sehen sind, Beiträge sowohl hinsichtlich ihrer
+  Verständlichkeit als auch ihrer Attraktivität zu optimieren.
 date: '2016-01-01'
 year: 2016
 display_type: Buchkapitel

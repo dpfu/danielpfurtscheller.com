@@ -3,6 +3,7 @@ title: Öffentlichen Sprachgebrauch auf Facebook untersuchen. Zugänge, Probleme
   Hilfe
 description: 'Pfurtscheller, Daniel (2020): Öffentlichen Sprachgebrauch auf Facebook
   untersuchen. Zugänge, Probleme, Erste Hilfe.'
+catalog_summary: "Öffentlich lesbar, für die Forschung schwer zugänglich. Der Beitrag beschreibt, wie sich Beiträge und Kommentare von Facebook-Seiten für die Sprachanalyse gewinnen ließen."
 date: '2020-01-01'
 year: 2020
 display_type: Buchkapitel

@@ -8,6 +8,7 @@ description: 'Bucher, Hans-Jürgen; Kuhnhenn, Martha; Pfurtscheller, Daniel (202
   Stöbers Kritik gendergerechter Sprache. Zum Beitrag „Genderstern und Binnen-I. Zu
   falscher Symbolpolitik in Zeiten eines zunehmenden Illiberalismus“ (Publizistik,
   Heft 1, 2021).'
+catalog_summary: "In unserer Replik auf Rudolf Stöber prüfen wir, welche sprachwissenschaftlichen Positionen er in seiner Kritik an Genderstern und Binnen-I aufgreift und wie er sie darstellt."
 date: '2021-01-01'
 year: 2021
 display_type: Beitrag

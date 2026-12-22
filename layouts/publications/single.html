@@ -73,7 +73,7 @@
     {{ end }}
   {{ end }}
 
-  {{ $hasMain := or .Params.abstract .Content }}
+  {{ $hasMain := or .Params.abstract .Params.catalog_summary .Content }}
 
   <article class="wrap publication-detail">
     <header class="publication-hero">
@@ -97,15 +97,29 @@
       <div class="publication-main" aria-label="Inhalt">
         {{ with .Params.abstract }}
           <section class="publication-section">
-            <h2>Abstract</h2>
-            <div class="article-body">
-              {{ . | markdownify }}
-            </div>
+            <h2>{{ if $.Params.abstract_en }}Zusammenfassung{{ else }}Abstract{{ end }}{{ with $.Params.abstract_version }} ({{ . }}){{ end }}</h2>
+            <div class="article-body" lang="{{ $.Params.abstract_lang | default "de" }}"><p>{{ . }}</p></div>
           </section>
+          {{ with $.Params.abstract_en }}
+            <section class="publication-section" lang="en">
+              <h2>Abstract{{ with $.Params.abstract_version }} ({{ . }}){{ end }}</h2>
+              <div class="article-body"><p>{{ . }}</p></div>
+            </section>
+          {{ end }}
+        {{ else }}
+          {{ with .Params.catalog_summary }}
+            <section class="publication-section">
+              <h2>Zum Beitrag</h2>
+              <div class="article-body">
+                <p>{{ . }}</p>
+                {{ with $.Params.abstract_url }}<p><a href="{{ . }}">Zusammenfassung beim Verlag</a></p>{{ end }}
+              </div>
+            </section>
+          {{ end }}
         {{ end }}
         {{ with .Content }}
           <section class="publication-section">
-            {{ if $.Params.abstract }}<h2>Anmerkungen</h2>{{ end }}
+            {{ if or $.Params.abstract $.Params.catalog_summary }}<h2>Anmerkungen</h2>{{ end }}
             <div class="article-body">
               {{ . }}
             </div>

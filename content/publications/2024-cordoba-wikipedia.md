@@ -1,6 +1,7 @@
 ---
 title: Córdoba in der deutschen Wikipedia
 description: 'Pfurtscheller, Daniel (2024): Córdoba in der deutschen Wikipedia.'
+catalog_summary: "„Schmach“ oder „Wunder“? Schon bei der Wahl der Artikelüberschrift wird in der Wikipedia verhandelt, wie an Österreichs 3:2 gegen Deutschland bei der WM 1978 erinnert werden soll."
 date: '2024-01-01'
 year: 2024
 display_type: Buchkapitel

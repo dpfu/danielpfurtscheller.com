@@ -3,6 +3,7 @@ title: "„Wischen Sie nach oben für die ganze Geschichte.“ Multimodales Erz�
   journalistischen Instagram-Stories"
 description: 'Pfurtscheller, Daniel (2022): „Wischen Sie nach oben für die ganze Geschichte.“
   Multimodales Erzählen in journalistischen Instagram-Stories.'
+catalog_summary: "Auf dem Smartphone blättert man sich durch eine Nachricht. Wie erzählen Redaktionen mit Fotos, kurzen Videos und Text eine Geschichte über mehrere Seiten hinweg?"
 date: '2022-01-01'
 year: 2022
 display_type: Proceedings
@@ -57,14 +58,21 @@ open_access:
   checked: '2026-05-21'
   url: 'https://doi.org/10.3726/b20759'
   license: 'cc-by-nc-nd'
-abstract: Der Beitrag beschreibt Social-Media-Stories als flüchtiges Medienformat,
-  bespricht Besonderheiten der digitalen Medialität und untersucht spezifische Nutzungspraktiken
-  anhand journalistischer Instagram-Stories. Zentral für die Medialität von Social-Media-Stories
-  ist eine seitenbasierte Darstellungsform, die für eine mobile Nutzung via Smartphone
-  konzipiert ist. Nutzer:innen wird es via Story-Funktion ermöglicht, Fotos und kurze
-  Videoclips als Momentaufnahmen chronologisch anzuordnen, zu beschriften, mit grafischen
-  oder interaktiven Elementen zu versehen und für einen bestimmten Zeitraum mit anderen
-  zu teilen. Der Beitrag untersucht exemplarisch, wie Journalist:innen etablierter
-  Medienorganisationen mit diesen Affordanzen im Rahmen ihrer Medienberichterstattung
-  umgehen.
+abstract: >-
+  Der Beitrag beschreibt Social-Media-Stories als flüchtiges Medienformat, bespricht
+  Besonderheiten der digitalen Medialität und untersucht spezifische Nutzungspraktiken
+  anhand journalistischer Instagram-Stories. Zentral für die Medialität von
+  Social-Media-Stories ist eine seitenbasierte Darstellungsform, die für eine mobile
+  Nutzung via Smartphone konzipiert ist. Nutzer:innen wird es via Story-Funktion
+  ermöglicht, Fotos und kurze Videoclips als Momentaufnahmen chronologisch anzuordnen,
+  zu beschriften, mit grafischen oder interaktiven Elementen zu versehen und für einen
+  bestimmten Zeitraum mit anderen zu teilen. Der Beitrag untersucht exemplarisch, wie
+  Journalist:innen etablierter Medienorganisationen mit diesen Affordanzen im Rahmen
+  ihrer Medienberichterstattung umgehen. In der vernetzten Präsentation digitaler
+  Nachrichten lassen sich fragmentarische Erzählformen ausmachen, bei denen die
+  crossmediale Verbreitung und Bewerbung digitaler Nachrichten im Vordergrund steht.
+  Der Beitrag zeigt mit einer qualitativen Detailanalyse, dass für das flüchtige
+  Erzählen via Social-Media-Stories aber auch etablierte Genres des Print- und
+  Fernsehjournalismus adaptiert werden und diskutiert diese mediatisierten
+  Erzählpraktiken vor dem Hintergrund des Problemfeldes von Erzählen und Journalismus.
 ---

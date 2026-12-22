@@ -1,6 +1,17 @@
 ---
 title: Serielle Formen in Nachrichtenmagazinen
 description: 'Pfurtscheller, Daniel (2015): Serielle Formen in Nachrichtenmagazinen.'
+catalog_summary: "Vom Aufbau des Hefts bis zur einzelnen Bildfolge verfolgt die Studie, wie Nachrichtenmagazine mit Wiederholung und Variation arbeiten."
+abstract: >-
+  Der vorliegende Beitrag untersucht Formen und Funktionen des Seriellen in
+  deutschsprachigen Nachrichtenmagazinen aus medienlinguistischer Perspektive.
+  Ausgehend von theoretischen Überlegungen zu seriellen Zusammenhängen im Medium
+  Zeitschrift werden serielle Formen auf drei Ebenen verortet: (i) auf der Makroebene
+  der Heftstruktur, (ii) auf der Mesoebene der Seitengestaltung und (iii) auf der
+  Mikroebene des Beitrags und seiner Textbausteine. Anhand ausgewählter Beispiele wird
+  die multimodale Orchestrierung serieller Formen analysiert, wobei insbesondere die
+  Funktion von Bildern in seriellen Zusammenhängen genauer betrachtet wird.
+abstract_version: Manuskript
 date: '2015-01-01'
 year: 2015
 display_type: Buchkapitel

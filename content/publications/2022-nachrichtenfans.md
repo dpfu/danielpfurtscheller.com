@@ -3,6 +3,7 @@ title: Nachrichtenfans. Fankommunikation in der interaktiven Nachbearbeitung von
   Fernsehnachrichten auf Twitter
 description: 'Pfurtscheller, Daniel (2022): Nachrichtenfans. Fankommunikation in der
   interaktiven Nachbearbeitung von österreichischen Fernsehnachrichten auf Twitter.'
+catalog_summary: "Auch Nachrichtensendungen haben Fans. In den Tweets, die parallel zu den ORF-Nachrichten erscheinen, lässt sich beobachten, wie sie sich als solche zu erkennen geben."
 date: '2022-01-01'
 year: 2022
 display_type: Buchkapitel
@@ -62,4 +63,5 @@ abstract: This paper deals with fan communication in relation to news media orga
   “being a news fan” is expressed in social media, elaborates exemplary fan practices,
   and sheds light on the specifics of news-related fan cultures in the interplay of
   legacy and digital media.
+abstract_lang: en
 ---

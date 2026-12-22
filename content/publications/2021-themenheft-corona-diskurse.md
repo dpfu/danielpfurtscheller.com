@@ -4,6 +4,7 @@ aliases:
 - /publications/2021-guest-editor-corona-diskurse/
 description: 'Bülow, Lars; Diehr, Anne; Pfurtscheller, Daniel; Thome, Sebastian (2021):
   Themenheft 90/2021: Corona-Diskurse in und über Österreich.'
+catalog_summary: "Wie sprach man in Österreich über die Pandemie, wie sprach man anderswo über Österreich? Das Themenheft der Wiener Linguistischen Gazette verbindet beide Perspektiven."
 date: '2021-01-01'
 year: 2021
 display_type: Herausgabe

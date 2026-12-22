@@ -3,6 +3,7 @@ title: Medienlinguistisch transkribieren. Transkriptions- und Annotationspraktik
   in der qualitativen Forschung zu digitaler Medienkommunikation
 description: 'Pfurtscheller, Daniel (2022): Medienlinguistisch transkribieren. Transkriptions-
   und Annotationspraktiken in der qualitativen Forschung zu digitaler Medienkommunikation.'
+catalog_summary: "Was gehört ins Transkript, wenn sich auf dem Bildschirm neben dem gesprochenen Wort noch allerhand anderes tut?"
 date: '2022-01-01'
 year: 2022
 display_type: Buchkapitel
@@ -64,19 +65,16 @@ citation_formats:
     Medienkommunikation. In Cordula Schwarze & Sven Grawunder (eds.), Transkription
     und Annotation gesprochener Sprache und multimodaler Interaktion, 186–210. Tübingen:
     Narr.'
-abstract: Transkription und Annotation als Praxen empirischer Forschung in der Linguistik
-  und benachbarten Disziplinen erschließen Audiound Videodaten für die Analyse. Diese
-  Verfahren stützen sich auf umfangreiche multidisziplinäre Traditionen, müssen jedoch
-  entlang neuer technischer Möglichkeiten und Bearbeitungstools sowie veränderter
-  Datentypen weiterentwickelt werden. Dabei bleiben Ansprüche wie Transparenz, Detailfülle,
-  Konsistenz und allgemeine Zugänglichkeit gültig, werden aber um Anforderungen an
-  Reliabilität und Maschinenlesbarkeit erweitert, was zu Anpassungen und gegebenenfalls
-  Standardisierungen in der Durchführung führen sollte.
-
-  Dieser Band fokussiert
-  auf die Forschungspraxis selbst, was erlaubt, die individuelle disziplinäre Perspektive
-  in den Hintergrund zu rücken und gemeinsame Fragen herauszustellen. Neben einzelnen
-  Konzepten von Transkription und Annotation werden Probleme und ihre Lösungen auf
-  den Themengebieten von Phonetik und Prosodie, Multimodalität und Interaktion, Mehrsprachigkeit
-  sowie methodologische Fragen exemplarisch und datenbasiert vorgestellt.
+abstract: >-
+  Der Beitrag beschäftigt sich mit Herausforderungen der multimodalen Transkription im
+  Kontext medienlinguistischer Fragestellungen. Der Fokus liegt dabei auf digitaler
+  Multimodalität und der Untersuchung digitaler und audiovisueller Formate in
+  medienvermittelter Kommunikation. Anhand exemplarischer Fälle von
+  Social-Media-Interaktion (auf Twitter und YouTube) wird gezeigt, welche medialen
+  Bedingungen multimodales Transkribieren in digitalen Medien antrifft und wie
+  Transkripte als Arbeitsmittel zur Analyse und Darstellung von digitaler
+  Multimodalität angelegt sein können. Der Beitrag diskutiert zum einen grundsätzliche
+  Fragen der Medialität multimodaler Transkripte und zeigt zum anderen
+  Herausforderungen sowie Chancen der digitalen Transkription für (medienlinguistische)
+  Interaktionsanalysen auf.
 ---

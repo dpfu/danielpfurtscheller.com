@@ -4,11 +4,6 @@
 {{ $entryType := .Params.display_type | default .Params.entry_type }}
 {{ $titleLinks := true }}
 {{ $displayTitle := .Params.short_title | default .Title }}
-{{ $summary := "" }}
-{{ if ne .Section "talks" }}
-  {{ with .Params.abstract }}{{ $summary = . }}{{ end }}
-  {{ if not $summary }}{{ with .Description }}{{ $summary = . }}{{ end }}{{ end }}
-{{ end }}
 {{ with .CurrentSection }}
   {{ if isset .Params "catalog_title_links" }}
     {{ $titleLinks = .Params.catalog_title_links }}
@@ -37,9 +32,9 @@
     {{ if eq .Section "talks" }}
       {{ with $context }}<p>{{ . }}{{ with $place }} · {{ . }}{{ end }}</p>{{ end }}
     {{ else }}
-      {{ with $summary }}<p>{{ . | markdownify | plainify | truncate 420 }}</p>{{ end }}
-      {{ with $people }}<p class="entry-context people">{{ delimit . "; " }}</p>{{ end }}
-      {{ if $titleLinks }}<p class="entry-actions"><a class="overview-more" href="{{ .RelPermalink }}">Mehr</a></p>{{ end }}
+      {{ with .Params.catalog_summary }}<p>{{ . }}</p>{{ end }}
+      {{ with $people }}<p class="entry-context people">{{ partial "author-names.html" . }}</p>{{ end }}
+      {{ if $titleLinks }}<p class="entry-actions"><a class="overview-more" href="{{ .RelPermalink }}" aria-label="Zur Publikation „{{ $displayTitle }}“">Zur Publikation</a></p>{{ end }}
     {{ end }}
     {{ if eq .Section "talks" }}
       {{ $talkLinks := slice }}

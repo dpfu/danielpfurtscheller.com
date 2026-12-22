@@ -2,6 +2,7 @@
 title: Datenflut und Informationskanäle
 description: 'Ortner, Heike; Pfurtscheller, Daniel; Rizzolli, Michaela; Wiesinger,
   Andreas (2014): Datenflut und Informationskanäle.'
+catalog_summary: "Die Beiträge untersuchen den Umgang mit großen Datenmengen an Beispielen aus der politischen Kommunikation, der Übersetzung und dem Geocaching."
 date: '2014-01-01'
 year: 2014
 display_type: Herausgabe

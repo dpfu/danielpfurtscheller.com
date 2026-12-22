@@ -4,6 +4,7 @@ title: "»Ich bin seit Montag Zuhause in Quarantäne« – Zur Verbindung von Er
 description: 'Michel, Sascha; Pfurtscheller, Daniel (2021): »Ich bin seit Montag Zuhause
   in Quarantäne« – Zur Verbindung von Erzählen und Argumentieren in Social-Media-Kommentaren
   zu politischen Reden.'
+catalog_summary: "Wie wird eine persönliche Erfahrung zum politischen Argument? Wir untersuchen 650 Kommentare zu den Lockdown-Reden von Angela Merkel und Sebastian Kurz."
 date: '2021-01-01'
 year: 2021
 display_type: Artikel
@@ -68,19 +69,21 @@ citation_formats:
     seit Montag Zuhause in Quarantäne« – Zur Verbindung von Erzählen und Argumentieren
     in Social-Media-Kommentaren zu politischen Reden. Zeitschrift für Literaturwissenschaft
     und Linguistik 51(2). 255–279. https://doi.org/10.1007/s41244-021-00199-y.
-abstract: "Zusammenfassung\n Dieser Artikel untersucht die Verbindung von Erzählen
-  und Argumentieren im Kontext politischer Reden zur Coronakrise. Die qualitative
-  Untersuchung basiert auf einem Korpus von 650 Kommentaren, die Nutzer*innen im Anschluss
-  an die sogenannten Lockdown-Reden von Sebastian Kurz und Angela Merkel im März 2020
-  auf verschiedenen Social-Media-Plattformen veröffentlicht haben. In den Kommentaren
-  lassen sich Formen des fragmentarischen Erzählens nachvollziehen, das zur Stützung
-  von Argumenten und zur Positionierung im kommunikativen Gefüge der beteiligten Akteure
-  im Kontext der verkündeten Lockdown-Maßnahmen dient.\n , \n Abstract\n This article
-  examines narrative practices in the context of political speeches on the corona
-  crisis. The qualitative analysis is based on a corpus of 650 social media comments
-  posted in response to the so-called lockdown speeches by Sebastian Kurz and Angela
-  Merkel in March 2020. The comments feature forms of fragmentary narration that are
-  used by the participants both as resources of credibility and descriptiveness and
-  as a means of positioning themselves in the context of the lockdown measures being
-  announced."
+abstract: >-
+  Dieser Artikel untersucht die Verbindung von Erzählen und Argumentieren im Kontext
+  politischer Reden zur Coronakrise. Die qualitative Untersuchung basiert auf einem
+  Korpus von 650 Kommentaren, die Nutzer*innen im Anschluss an die sogenannten
+  Lockdown-Reden von Sebastian Kurz und Angela Merkel im März 2020 auf verschiedenen
+  Social-Media-Plattformen veröffentlicht haben. In den Kommentaren lassen sich Formen
+  des fragmentarischen Erzählens nachvollziehen, das zur Stützung von Argumenten und
+  zur Positionierung im kommunikativen Gefüge der beteiligten Akteure im Kontext der
+  verkündeten Lockdown-Maßnahmen dient.
+abstract_en: >-
+  This article examines narrative practices in the context of political speeches on the
+  corona crisis. The qualitative analysis is based on a corpus of 650 social media
+  comments posted in response to the so-called lockdown speeches by Sebastian Kurz and
+  Angela Merkel in March 2020. The comments feature forms of fragmentary narration that
+  are used by the participants both as resources of credibility and descriptiveness and
+  as a means of positioning themselves in the context of the lockdown measures being
+  announced.
 ---

@@ -1,8 +1,9 @@
 <footer class="site-footer" id="about">
+  {{ if ne .Layout "about" }}
   <div class="wrap about-footer">
-    <div>
+    <div class="about-copy">
       <h2 class="area-header">Über mich</h2>
-      <p>{{ site.Params.about }} Hier teile ich auch einige meiner Tools.</p>
+      {{ with site.GetPage "/about" }}{{ .Content }}{{ end }}
     </div>
     <img
       class="footer-portrait"
@@ -25,6 +26,7 @@
       <p>{{ partial "icon-link.html" (dict "Icon" "researchgate" "Label" "ResearchGate" "URL" site.Params.researchGate "Class" "contact-link") }}</p>
     </div>
   </div>
+  {{ end }}
   <div class="legal-footer">
     <div class="wrap legal-grid">
       <section>

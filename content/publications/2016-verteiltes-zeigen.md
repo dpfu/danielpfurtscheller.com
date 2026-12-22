@@ -5,6 +5,7 @@ title: Verteiltes Zeigen. Multimodalität in Illustrierten Zeitschriften um 1900
 description: 'Pfurtscheller, Daniel (2016): Verteiltes Zeigen. Multimodalität in Illustrierten
   Zeitschriften um 1900 am Beispiel serieller Bildverwendung in der populären Wochenzeitschrift
   "Das interessante Blatt".'
+catalog_summary: "In der Wiener Wochenzeitschrift „Das interessante Blatt“ stehen um 1900 oft mehrere Bilder in einer Reihe. Was lässt sich mit einer Bildfolge zeigen?"
 date: '2016-01-01'
 year: 2016
 display_type: Buchkapitel
@@ -56,12 +57,19 @@ open_access:
   status: closed
   source: 'OpenAlex'
   checked: '2026-05-21'
-abstract: Der Beitrag untersucht Multimodalität in Illustrierten Zeitschriften aus
-  medienlinguistischer Sicht. Als Ausgangspunkt für eine Charakteristik der Mediengattung
-  wird eine handlungstheoretisch fundierte Konzeption von Zeitschriften als multimodale
-  Kommunikationsformen vorgeschlagen. Auf dieser Theoriegrundlage wird im Rahmen einer
-  exemplarischen Untersuchung danach gefragt, welche Rolle Bildserien für die Verständigung
-  in Zeitschriften spielen. Untersucht werden Ausgaben der populären Wochenzeitschrift
-  Das interessante Blatt aus dem Jahr 1896 mit dem Ziel, spezifische Formen und Funktionen
-  serieller Bildverwendung herauszuarbeiten.
+abstract: >-
+  Der Beitrag untersucht Multimodalität in Illustrierten Zeitschriften aus
+  medienlinguistischer Sicht. Als Ausgangspunkt für eine Charakteristik der
+  Mediengattung wird eine handlungstheoretisch fundierte Konzeption von Zeitschriften
+  als multimodale Kommunikationsformen vorgeschlagen. Auf dieser Theoriegrundlage wird
+  im Rahmen einer exemplarischen Untersuchung danach gefragt, welche Rolle Bildserien
+  für die Verständigung in Zeitschriften spielen. Untersucht werden Ausgaben der
+  populären Wochenzeitschrift Das interessante Blatt aus dem Jahr 1896 mit dem Ziel,
+  spezifische Formen und Funktionen serieller Bildverwendung herauszuarbeiten. Die
+  Beispielanalysen machen deutlich, wie Bilder im Rahmen journalistischer Beiträge als
+  funktional-thematische Bausteine verwendet werden, um Objekte zu beschreiben,
+  zeitliche Vorgänge und Veränderungen zu vermitteln und über Ereignisse zu berichten.
+  Dabei werden auch spezifische Handlungsmuster deutlich, die sich nicht auf die
+  journalistische Berichterstattung beziehen, sondern auf die Ebene der Gestaltung von
+  Zeitschriften als multimodale Angebote.
 ---

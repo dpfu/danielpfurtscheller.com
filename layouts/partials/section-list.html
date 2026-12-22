@@ -1,5 +1,5 @@
 {{ $isTalks := eq .Section "talks" }}
-{{ $archiveTitle := cond $isTalks "Vergangene Vorträge" "Veröffentlichte Publikationen" }}
+{{ $archiveTitle := cond $isTalks "Vergangene Vorträge" "Erschienen" }}
 {{ $archiveID := printf "%s-archive-title" .Section }}
 {{ $groups := .Pages.GroupByDate "2006" "desc" }}
 <section class="catalog-archive" aria-labelledby="{{ $archiveID }}">

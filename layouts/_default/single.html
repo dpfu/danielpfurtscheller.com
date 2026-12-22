@@ -3,12 +3,14 @@
     <header class="article-header">
       {{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
       <h1>{{ .Title }}</h1>
-      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      {{ if ne .Layout "about" }}
+        {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      {{ end }}
     </header>
     <div class="article-body">
       {{ .Content }}
     </div>
-    {{ if or (eq .Params.layout "about") (eq .File.BaseFileName "about") }}
+    {{ if eq .Layout "about" }}
       <section class="profile-links-section" aria-labelledby="profile-links-title">
         <h2 id="profile-links-title">Kontakt und Profile</h2>
         <div class="profile-links-grid">

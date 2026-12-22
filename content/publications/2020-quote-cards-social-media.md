@@ -3,6 +3,7 @@ title: More than recycled snippets of news. Quote cards as recontextualized disc
   on social media
 description: 'Pfurtscheller, Daniel (2020): More than recycled snippets of news. Quote
   cards as recontextualized discourse on social media.'
+catalog_summary: "Wie wird aus einem Satz eine Zitatkarte auf Facebook? Eine Analyse der Gestaltungsmuster öffentlich-rechtlicher Sender in Österreich, Deutschland und der Schweiz."
 date: '2020-01-01'
 year: 2020
 display_type: Artikel
@@ -55,12 +56,14 @@ citation_formats:
   unified_style_linguistics: 'Pfurtscheller, Daniel. 2020. More than recycled snippets
     of news: Quote cards as recontextualized discourse on social media. AILA Review
     33. 204–226. https://doi.org/10.1075/aila.00037.pfu.'
-abstract: |-
-  Abstract
-   Focusing on Facebook pages from public broadcasters in Austria, Germany, and Switzerland, this paper looks at ways
-   in which written quotations and snippets of news are reused and shared in social media posts. Drawing on recent theorization of
-   digital quotations as recontextualized discourse, the study deals with a specific genre of digital news: quote cards. The
-   qualitative analysis identifies common design patterns, examines the functions of quote cards and shows how text and image are
-   remixed and integrated into multimodal offerings, providing affordances for news-sharing practices and responses into political
-   discourses.
+abstract: >-
+  Focusing on Facebook pages from public broadcasters in Austria, Germany, and
+  Switzerland, this paper looks at ways in which written quotations and snippets of
+  news are reused and shared in social media posts. Drawing on recent theorization of
+  digital quotations as recontextualized discourse, the study deals with a specific
+  genre of digital news: quote cards. The qualitative analysis identifies common design
+  patterns, examines the functions of quote cards and shows how text and image are
+  remixed and integrated into multimodal offerings, providing affordances for
+  news-sharing practices and responses into political discourses.
+abstract_lang: en
 ---

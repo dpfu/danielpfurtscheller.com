@@ -1,6 +1,24 @@
 ---
 title: Multimodality
 description: 'Hansen, Solveig L.; Pfurtscheller, Daniel (2023): Multimodality.'
+catalog_summary: "Wie greifen Sprache, Bilder, Gesten und Töne ineinander? Der Lexikonbeitrag führt in die Analyse ihres Zusammenspiels ein."
+abstract: >-
+  Multimodality is the key term denoting that two or more modes are combined for
+  communicative aims. Contributions to multimodal theory have come from gestalt theory,
+  perception research, social semiotics, linguistics, and media research. The current
+  state of research assumes that multimodality constitutes our natural state of
+  face‐to‐face communication and thus is also a universal feature of mediated
+  communication. Given the ubiquity of multimodality nowadays in interpersonal and
+  public communication related to health and illness, these issues become increasingly
+  important also for the study of health communication. Since various modes (images in
+  particular but also sound and gesture) are an influential means of shaping
+  health‐related attitudes and behavior, the analytic perspective offered by multimodal
+  approaches is relevant for health communication on a theoretical, methodological, and
+  practical level. In many cases, this involves a shift from exclusively
+  language‐centered approaches to a holistic view of the creation, use, and
+  distribution of semiotic resources. For this holistic view, health communication
+  needs interdisciplinary exchange.
+abstract_lang: en
 date: '2023-01-01'
 year: 2023
 display_type: Lexikonartikel

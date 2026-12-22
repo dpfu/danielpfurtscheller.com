@@ -1,12 +1,11 @@
 ---
 title: "Über mich"
-description: "Kurzprofil und Kontakt von Daniel Pfurtscheller."
-eyebrow: "Profil"
+description: "Daniel Pfurtscheller forscht an der Universität Innsbruck zu Sprache, Bildern und Videos in den Medien."
 layout: "about"
 ---
 
-Ich bin Assistenzprofessor für Germanistische Medienwissenschaft an der [Universität Innsbruck](https://www.uibk.ac.at/de/germanistik/).
+Ich bin Assistenzprofessor für Germanistische Medienwissenschaft an der [Universität Innsbruck](https://www.uibk.ac.at/de/germanistik/). Ich untersuche, wie Menschen mit Sprache, Bildern und Videos aufeinander Bezug nehmen.
 
-Meine Forschung verbindet Medienwissenschaft, multimodale Analyse und linguistisch informierte Diskursforschung. Mich interessiert, wie Bedeutung in und mit Medien entsteht: durch Sprache, Bilder, Interfaces, Plattformen und die Praktiken, die sie miteinander verbinden.
+Momentan beschäftige ich mich vor allem mit Nachrichten auf Social Media, mit dem Zitieren per Screenshot und mit Reaction-Videos. Mich interessiert auch, wie Menschen mit KI Bilder machen.
 
-Aktuell beschäftige ich mich vor allem mit Rekontextualisierung, digitalen Zitatpraktiken, Screenshots, Social Media und KI-generierten Bildern.
+Für meine Forschung entwickle ich [eigene Software](/tools/).

@@ -1,0 +1,5 @@
+{{- $names := slice -}}
+{{- range . -}}
+  {{- $names = $names | append (replaceRE "^([^,]+), (.+)$" "$2 $1" .) -}}
+{{- end -}}
+{{- delimit $names ", " " und " -}}

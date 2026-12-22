@@ -550,7 +550,7 @@ dd {
 
 .compact-list {
   display: grid;
-  gap: 8px;
+  gap: 1.4rem;
   margin-bottom: 18px;
 }
 
@@ -561,7 +561,13 @@ dd {
 .compact-list p {
   color: var(--ink);
   font-style: italic;
-  line-height: 1.18;
+  line-height: 1.32;
+}
+
+.compact-list .byline {
+  font-size: .94rem;
+  font-style: normal;
+  margin-bottom: .28rem;
 }
 
 .compact-list .open-access-pill {
@@ -995,7 +1001,9 @@ dd {
   color: var(--blue);
 }
 
-.catalog-year-group {
+.catalog-year-heading,
+#latest-publications-title,
+#publications-archive-title {
   scroll-margin-top: 5.5rem;
 }
 
@@ -1719,6 +1727,12 @@ dd {
   font-style: italic;
 }
 
+.people,
+.byline,
+.featured-byline {
+  hyphens: none;
+}
+
 .resource-links {
   display: flex;
   flex-wrap: wrap;
@@ -1754,6 +1768,15 @@ dd {
 .about-footer p {
   color: var(--footer-muted);
   margin: 0;
+}
+
+.about-copy p + p {
+  margin-top: .75em;
+}
+
+.about-copy a {
+  color: var(--footer-ink);
+  text-underline-offset: .15em;
 }
 
 .footer-portrait {

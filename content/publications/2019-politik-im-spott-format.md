@@ -2,6 +2,8 @@
 title: 'Politik im Spot(t)-Format: Humor im österreichischen Wahlkampf 2017'
 description: 'Brantner, Cornelia; Pfurtscheller, Daniel; Lobinger, Katharina (2019):
   Politik im Spot(t)-Format: Humor im österreichischen Wahlkampf 2017.'
+catalog_summary: "Über wen soll das Publikum lachen? Wir untersuchen, wie österreichische Parteien in ihren Wahlwerbespots 2017 mit Humor für sich werben."
+abstract_url: https://link.springer.com/chapter/10.1007/978-3-658-24405-7_26
 date: '2019-01-01'
 year: 2019
 display_type: Buchkapitel

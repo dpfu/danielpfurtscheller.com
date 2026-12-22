@@ -22,6 +22,7 @@
       {{ range first 3 (where site.RegularPages.ByDate.Reverse "Section" "publications") }}
         <article>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p class="byline">{{ partial "author-names.html" .Params.authors }} ({{ .Params.year }})</p>
           <p>{{ with .Params.source }}{{ . }}{{ else }}{{ .Params.entry_type }}{{ end }}</p>
           {{ partial "open-access-pill.html" . }}
         </article>

@@ -2,6 +2,7 @@
 title: 'Medienräume: Regionalität und Materialität'
 description: 'Dander, Valentin; Gründhammer, Veronika; Ortner, Heike; Pfurtscheller,
   Daniel; Rizzolli, Michaela (2013): Medienräume: Regionalität und Materialität.'
+catalog_summary: "Wie verändern Medien unsere Vorstellung von Raum? Die Beispiele im Band reichen von der gedruckten Landkarte bis zum Lokalfernsehen in Tirol."
 date: '2013-01-01'
 year: 2013
 display_type: Herausgabe
