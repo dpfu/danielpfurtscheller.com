@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <title>DP</title>
+  <rect width="16" height="16" rx="3.5" fill="#241b17"/>
+  <path fill="#fffaf4" fill-rule="evenodd" d="M1.5 12V4h2.6C6.45 4 7.5 5.45 7.5 8S6.45 12 4.1 12Zm2-6.3v4.6h.65C5.1 10.3 5.5 9.6 5.5 8S5.1 5.7 4.15 5.7Z"/>
+  <path fill="#f08ab0" fill-rule="evenodd" d="M8.5 12V4h3.25C13.5 4 14.6 5.04 14.6 6.75S13.5 9.5 11.75 9.5H10.5V12Zm2-6.3v2.1h1.1a1.05 1.05 0 0 0 0-2.1Z"/>
+</svg>

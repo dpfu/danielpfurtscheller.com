@@ -29,7 +29,9 @@
     const catalogueRequest = fetch('/xmas2026/videos.json', {cache:'no-store',priority:'high'})
       .then(response => response.ok ? response.json() : null).catch(()=>null);
   </script>
-  <link rel="icon" href="data:,">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <style>
     :root {
       color-scheme: dark;
