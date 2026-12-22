@@ -577,6 +577,9 @@
     .parcel,.mail,.topFold,.bottomFold {position:absolute;inset:0;display:block}
     .parcel {transform:rotateX(41deg);transform-style:preserve-3d;transition:transform .35s ease}
     .parcel::before {content:"";position:absolute;inset:12% -3% -9%;background:#000d2b88;filter:blur(7px);border-radius:38%}
+    #envelope.airborne .parcel {transform:none;transition:none}
+    #envelope.landed .parcel {transition:none}
+    #envelope.airborne .parcel::before {opacity:0}
     .mail {border-radius:2px;box-shadow:0 2px 0 #80756b,1px 5px 5px #05102880,inset 0 0 10px #59452833;
       background:linear-gradient(100deg,#d6c6a9,#ecddc2 48%,#cab599);filter:brightness(.91) saturate(.66);transition:filter .7s}
     .live .mail {filter:brightness(1.09) saturate(.92)}
@@ -867,7 +870,7 @@
       </button>
       </div>
     </div>
-    <button id="envelope" aria-controls="letter" aria-expanded="false" aria-label="Weihnachtsbrief von Daniel lesen" title="Brief lesen">
+    <button id="envelope" hidden aria-controls="letter" aria-expanded="false" aria-label="Weihnachtsbrief von Daniel lesen" title="Brief lesen">
       <span class="parcel" aria-hidden="true">
         <span class="mail"><span class="bottomFold"></span><span class="topFold"></span>
           <span class="wax"><svg viewBox="0 0 40 40"><path d="M20 6v28M8 13l24 14M8 27l24-14M16 9l4 4 4-4M16 31l4-4 4 4M9 18l6-1-1-6m12 18-1-6 6-1m0-4-6-1 1-6M14 29l1-6-6-1"/></svg></span>
@@ -1848,6 +1851,10 @@
       generation++;
       playClock(false);
       powered = on;
+      if(on && !letterSent){
+        letterSent=true;
+        setTimeout(deliverLetter,12000);
+      }
       annotateStation(on?current:null);
       cancelStart();
       clearTimeout(receiverCheck);
@@ -1938,6 +1945,82 @@
       closePaper=element('foldAway'), more=element('moreLetter'), signature=element('signature');
     const stationLinks=[...pane.querySelectorAll('a[href^="#"]')];
     let reading=false, reveal=0, slide=null, axis, letterBox;
+    let letterSent=false, flight=null, caught=null, previewing=false, foldTimer;
+    function keepLetter(){
+      previewing=false;
+      clearTimeout(foldTimer);
+    }
+    function finishPreview(){
+      if(!previewing)return;
+      keepLetter();
+      if(reading)openPaper(false,true);
+    }
+    function scheduleFold(){
+      clearTimeout(foldTimer);
+      if(previewing && reading && !slide && !document.hidden)
+        foldTimer=setTimeout(finishPreview,12000);
+    }
+    // Let a deliberate reader keep the card indefinitely, including on touch
+    // screens and when navigating the letter with the keyboard.
+    for(const type of ['pointerdown','click','focusin','wheel'])
+      letter.addEventListener(type,keepLetter,{capture:true,passive:true});
+    pane.addEventListener('scroll',keepLetter,{passive:true});
+    document.addEventListener('visibilitychange',()=>{
+      if(flight)document.hidden?flight.pause():flight.play();
+      scheduleFold();
+    });
+    function stopFlight(){
+      if(!flight)return;
+      flight.onfinish=null;
+      flight.cancel();
+      flight=null;
+      envelope.classList.remove('airborne');
+    }
+    reduced.addEventListener('change',()=>{
+      if(reduced.matches){stopFlight();finishPreview();}
+    });
+    function flightPath(){
+      const {envX,envY,ew}=letterBox;
+      // Drift past the side of the set. The angle follows the change of
+      // direction, then the paper gently pitches down onto the snow.
+      return Array.from({length:97},(_,i)=>{
+        const t=i/96, wind=t*PI*4;
+        const fall=t+t*t-t*t*t;
+        const y=-(envY+ew*.62)*(1-fall);
+        const beside=ease(clamp((envY+y-T+ew*1.35)/(ew*1.5)));
+        const land=ease(clamp((t-.71)/.29));
+        // On narrow screens pass the switches along the outer bezel.
+        const margin=portrait ? .09 : .135;
+        const size=mix(mix(.86,min(.86,W*margin/ew),beside),1,land);
+        const edge=portrait ? .948+.008*cos(wind) : .875+.04*cos(wind);
+        const sweep=mix(.755+.09*cos(wind),edge,beside);
+        const x=(min(W*sweep,W-ew*size*.56)-envX)*(1-land);
+        const tilt=mix(13*sin(wind)+4*cos(2*wind),-9,land);
+        const pitch=mix(13+18*cos(wind+.45),41,land);
+        return {transform:'translate3d('+x+'px,'+y+'px,0) rotate('+tilt+'deg) perspective(540px) rotateX('+pitch+'deg) scale('+size+')'};
+      });
+    }
+    function deliverLetter(){
+      if(!envelope.hidden)return;
+      if(document.hidden){
+        document.addEventListener('visibilitychange',deliverLetter,{once:true});
+        return;
+      }
+      envelope.hidden=false;
+      if(reduced.matches || !envelope.animate)return;
+      previewing=true;
+      envelope.classList.add('airborne');
+      flight=envelope.animate(flightPath(),{duration:4800,fill:'both'});
+      flight.onfinish=()=>{
+        envelope.classList.add('landed');
+        stopFlight();
+        requestAnimationFrame(()=>requestAnimationFrame(()=>envelope.classList.remove('landed')));
+        if(previewing)openPaper(true,true);
+      };
+    }
+    envelope.addEventListener('pointerdown',e=>{
+      if(flight && e.isPrimary)envelope.setPointerCapture(e.pointerId);
+    });
     const story=element('story'),unfold=element('unfold'),face=letter.querySelector('.paperFace');
     const greetings=[...pane.querySelectorAll('.greeting [lang]')];
     function labelFold(){
@@ -1987,22 +2070,30 @@
         else a.removeAttribute('aria-current');
       }
     }
-    function openPaper(value){
+    function openPaper(value,automatic=false){
+      if(!automatic)keepLetter();
       if(reading===value)return;
+      envelope.hidden=false;
+      letterSent=true;
+      if(flight){
+        const box=envelope.getBoundingClientRect();
+        caught={x:box.left+box.width/2,y:box.top+box.height/2};
+        stopFlight();
+      }
       reading=value;
-      endPress();
+      if(!automatic)endPress();
       manualTurn(false);
       envelope.setAttribute('aria-expanded',String(value));
       envelope.inert=value;
       letter.inert=!value;
       main.classList.toggle('letter-view',value);
       if(value)letter.style.visibility='visible';
-      slide={from:reveal,to:+value,start:performance.now(),duration:reduced.matches?0:Math.max(250,930*Math.abs(reveal-Number(value)))};
+      slide={from:reveal,to:+value,automatic,start:performance.now(),duration:reduced.matches?0:Math.max(250,(automatic?1280:930)*Math.abs(reveal-Number(value)))};
       tickPaper(slide.start);
     }
     function tickPaper(now){
       if(!slide)return;
-      const {from,to,start,duration}=slide;
+      const {from,to,start,duration,automatic}=slide;
       const f=duration&&!reduced.matches?clamp((now-start)/duration):1;
       reveal=mix(from,to,f*f*f*(10+f*(-15+6*f)));
       layout();
@@ -2010,9 +2101,10 @@
       wake();
       if(f<1){const move=slide;requestAnimationFrame(t=>{if(slide===move)tickPaper(t)});return;}
       slide=null;
+      caught=null;
       letter.style.visibility=reading?'visible':'hidden';
-      if(reading){pane.focus({preventScroll:true});letterProgress();}
-      else envelope.focus({preventScroll:true});
+      if(!automatic)(reading?pane:envelope).focus({preventScroll:true});
+      if(reading){letterProgress();scheduleFold();}
     }
     envelope.onclick=()=>openPaper(true);
     closePaper.onclick=()=>openPaper(false);
@@ -2125,15 +2217,17 @@
       const eh=ew*.63;
       const envX=portrait ? W*(deep?.7:.5) : beside ? W-ew*.65 : W*.5+S*.305;
       const envY=min(H-ew*.39-5,max(H*(deep?.88:.91),B+snow*.57));
-      rect(envelope,envX-ew/2,envY-eh/2,ew,eh);
+      const originX=reading && caught ? caught.x : envX;
+      const originY=reading && caught ? caught.y : envY;
+      rect(envelope,originX-ew/2,originY-eh/2,ew,eh);
       rect(letter,x,y,w,h);
       letter.style.setProperty('--point',max(16.5,min(18.5,w*.038))+'px');
       // Travel from the snow toward the reader and unfold out of the envelope.
       const rise=clamp((reveal-.13)/.87);
       const fold=clamp((reveal-.23)/.77);
       const stay=1-fold;
-      letter.style.transform='perspective(1450px) translate('+(envX-x-w*.5)*(1-rise)+'px,'+
-        ((envY-y-h*.6)*(1-rise)-sin(rise*PI)*H*.043)+'px) rotateZ('+(-9*stay)+'deg) rotateX('+
+      letter.style.transform='perspective(1450px) translate('+(originX-x-w*.5)*(1-rise)+'px,'+
+        ((originY-y-h*.6)*(1-rise)-sin(rise*PI)*H*.043)+'px) rotateZ('+(-9*stay)+'deg) rotateX('+
         (37*stay)+'deg) scale('+mix(ew/w,1,rise)+')';
       letter.style.clipPath=stay?'inset('+(stay*42)+'% 0 '+(stay*24)+'% 0)':'none';
       letter.style.opacity=String(clamp((reveal-.14)*3.25));
@@ -2143,7 +2237,7 @@
       const targetS=stack?max(290,min(.83*W,.66*H,S*.85)):max(290,min(stage*.76,S*.747,H*.87));
       const goal=stack?y-min(69,max(15,H*.066)):min(H*.705,H-17);
       const spread=portrait&&!deep ? clamp((S/W-.7)/.235)*(1-reveal) : 0;
-      return {stack,stage,targetS,goal,spread,beside};
+      return {stack,stage,targetS,goal,spread,beside,envX,envY,ew};
     }
     function layout() {
       W=main.clientWidth;H=main.clientHeight;
@@ -3282,7 +3376,9 @@
       if(!render)render=flatScene(canvas.getContext('2d'));
       new ResizeObserver(()=>{
         if(W===main.clientWidth && H===main.clientHeight)return;
-        layout();wake();
+        layout();
+        if(flight)flight.effect.setKeyframes(flightPath());
+        wake();
       }).observe(main);
       main.addEventListener('pointermove',e=>{
         if(e.pointerType==='mouse')mouse=(e.clientX/W-.5)*.012;
