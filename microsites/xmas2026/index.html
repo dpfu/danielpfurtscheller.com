@@ -1853,7 +1853,7 @@
       powered = on;
       if(on && !letterSent){
         letterSent=true;
-        setTimeout(deliverLetter,12000);
+        setTimeout(deliverLetter,6000);
       }
       annotateStation(on?current:null);
       cancelStart();
@@ -2010,7 +2010,7 @@
       if(reduced.matches || !envelope.animate)return;
       previewing=true;
       envelope.classList.add('airborne');
-      flight=envelope.animate(flightPath(),{duration:4800,fill:'both'});
+      flight=envelope.animate(flightPath(),{duration:7000,fill:'both'});
       flight.onfinish=()=>{
         envelope.classList.add('landed');
         stopFlight();
