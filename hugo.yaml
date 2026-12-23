@@ -43,7 +43,7 @@ menus:
 params:
   author: "Daniel Pfurtscheller"
   affiliation: "Germanistische Medienwissenschaft · Universität Innsbruck"
-  description: "Akademisches Portfolio von Daniel Pfurtscheller: Germanistische Medienwissenschaft, Publikationen und Vorträge."
+  description: "Publikationen, Vorträge und Tools von Daniel Pfurtscheller."
   heroTitle: "Hi, ich bin Daniel Pfurtscheller."
   intro: "Mich interessiert, wie wir in und mit Medien kommunizieren: mit Sprache, Bildern und dem ganzen Drumherum."
   email: "daniel.pfurtscheller@uibk.ac.at"
@@ -54,5 +54,5 @@ params:
   researchGate: "https://www.researchgate.net/profile/Daniel-Pfurtscheller"
   university: "https://www.uibk.ac.at/de/germanistik/"
   heroImage: "/img/hero/daniel-photo.webp"
-  defaultImage: "/img/og/daniel-pfurtscheller.png"
+  defaultImage: "/img/og/daniel-pfurtscheller.png?v=2"
   dateFormat: "02.01.2006"
