@@ -13,6 +13,8 @@ speakers:
   - "Lobinger, Katharina"
   - "Thomson, T J"
 links:
+  - label: "Tools und Literatur"
+    url: "/talks/2026-tailored-research-software/"
   - label: "Programm"
     url: "https://www.aau.at/wp-content/uploads/2026/11/Programm_Zeitplan_Viskomm-2026.pdf"
 ---

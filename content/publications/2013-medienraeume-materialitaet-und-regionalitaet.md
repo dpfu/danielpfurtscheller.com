@@ -6,12 +6,12 @@ date: '2013-01-01'
 year: 2013
 display_type: Editorial
 source: 'In: Dander, Valentin; Gründhammer, Veronika; Ortner, Heike; Pfurtscheller,
-  Daniel; Rizzolli, Michaela: Medienräume: Regionalität und Materialität. Innsbruck:
+  Daniel; Rizzolli, Michaela: Medienräume: Materialität und Regionalität. Innsbruck:
   innsbruck university press (IUP) (= Edited Volume Series), S. 7–21.'
 citation: 'Dander, Valentin; Gründhammer, Veronika; Ortner, Heike; Pfurtscheller,
   Daniel; Rizzolli, Michaela (2013): Medienräume: Materialität und Regionalität. In:
   Dander, Valentin; Gründhammer, Veronika; Ortner, Heike; Pfurtscheller, Daniel; Rizzolli,
-  Michaela: Medienräume: Regionalität und Materialität. Innsbruck: innsbruck university
+  Michaela: Medienräume: Materialität und Regionalität. Innsbruck: innsbruck university
   press (IUP) (= Edited Volume Series), S. 7–21.'
 authors:
 - Dander, Valentin
@@ -37,7 +37,7 @@ citation_formats:
   apa7: 'Dander, V., Gründhammer, V., Ortner, H., Pfurtscheller, D., & Rizzolli, M.
     (2013). Medienräume: Materialität und Regionalität. Dander, Valentin; Gründhammer,
     Veronika; Ortner, Heike; Pfurtscheller, Daniel; Rizzolli, Michaela: Medienräume:
-    Regionalität und Materialität. Innsbruck: innsbruck university press (IUP) (=
+    Materialität und Regionalität. Innsbruck: innsbruck university press (IUP) (=
     Edited Volume Series), S. 7–21. https://resolver.obvsg.at/urn:nbn:at:at-ubi:3-1460
 
 '
@@ -46,12 +46,12 @@ citation_formats:
       title = {Medienräume: Materialität und Regionalität},
       author = {Dander, Valentin and Gründhammer, Veronika and Ortner, Heike and Pfurtscheller, Daniel and Rizzolli, Michaela},
       year = {2013},
-      note = {Dander, Valentin; Gründhammer, Veronika; Ortner, Heike; Pfurtscheller, Daniel; Rizzolli, Michaela: Medienräume: Regionalität und Materialität. Innsbruck: innsbruck university press (IUP) (= Edited Volume Series), S. 7–21},
+      note = {Dander, Valentin; Gründhammer, Veronika; Ortner, Heike; Pfurtscheller, Daniel; Rizzolli, Michaela: Medienräume: Materialität und Regionalität. Innsbruck: innsbruck university press (IUP) (= Edited Volume Series), S. 7–21},
       url = {https://resolver.obvsg.at/urn:nbn:at:at-ubi:3-1460}
     }
   unified_style_linguistics: 'Dander, Valentin, Gründhammer, Veronika, Ortner, Heike,
     Pfurtscheller, Daniel, Rizzolli, Michaela. 2013. Medienräume: Materialität und
     Regionalität. Dander, Valentin; Gründhammer, Veronika; Ortner, Heike; Pfurtscheller,
-    Daniel; Rizzolli, Michaela: Medienräume: Regionalität und Materialität. Innsbruck:
+    Daniel; Rizzolli, Michaela: Medienräume: Materialität und Regionalität. Innsbruck:
     innsbruck university press (IUP) (= Edited Volume Series), S. 7–21. https://resolver.obvsg.at/urn:nbn:at:at-ubi:3-1460'
 ---

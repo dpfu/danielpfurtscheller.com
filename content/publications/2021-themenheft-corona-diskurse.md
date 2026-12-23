@@ -19,13 +19,13 @@ authors:
 links:
 - label: Material
   url: https://wlg.univie.ac.at/archiv/
-- label: Quelle
-  url: https://wlg.univie.ac.at/fileadmin/user_upload/p_wlg/902021/wlg-90-2021.pdf
+- label: Volltext
+  url: https://wlg.univie.ac.at/fileadmin/user_upload/wlg/902021/wlg-90-2021.pdf
 open_access:
   status: open
   source: 'Lokaler Volltextlink'
-  checked: '2026-05-21'
-  url: 'https://wlg.univie.ac.at/fileadmin/user_upload/p_wlg/902021/wlg-90-2021.pdf'
+  checked: '2026-12-23'
+  url: 'https://wlg.univie.ac.at/fileadmin/user_upload/wlg/902021/wlg-90-2021.pdf'
 zotero_key: F3UXX72N
 data_sources:
 - Lokales Frontmatter
@@ -34,14 +34,14 @@ data_sources:
 citation_formats:
   apa7: Bülow, L., Diehr, A., Pfurtscheller, D., & Thome, S. (Eds.). (2021). Corona-Diskurse
     in und über Österreich (Themenheft Wiener Linguistische Gazette) (Vol. 90). Universität
-    Wien. https://wlg.univie.ac.at/fileadmin/user_upload/p_wlg/902021/wlg-90-2021.pdf
+    Wien. https://wlg.univie.ac.at/fileadmin/user_upload/wlg/902021/wlg-90-2021.pdf
   bibtex: "@book{BulowEtAl2021,\n\taddress = {Wien},\n\tseries = {Wiener {Linguistische}
     {Gazette}},\n\ttitle = {Corona-{Diskurse} in und über Österreich ({Themenheft}
-    {Wiener} {Linguistische} {Gazette})},\n\tvolume = {90},\n\turl = {https://wlg.univie.ac.at/fileadmin/user_upload/p_wlg/902021/wlg-90-2021.pdf},\n\tpublisher
+    {Wiener} {Linguistische} {Gazette})},\n\tvolume = {90},\n\turl = {https://wlg.univie.ac.at/fileadmin/user_upload/wlg/902021/wlg-90-2021.pdf},\n\tpublisher
     = {Universität Wien},\n\teditor = {Bülow, Lars and Diehr, Anne and Pfurtscheller,
     Daniel and Thome, Sebastian},\n\tyear = {2021},\n}"
   unified_style_linguistics: 'Bülow, Lars, Anne Diehr, Daniel Pfurtscheller & Sebastian
     Thome (eds.). 2021. Corona-Diskurse in und über Österreich (Themenheft Wiener
     Linguistische Gazette) (Wiener Linguistische Gazette). Vol. 90. Wien: Universität
-    Wien. https://wlg.univie.ac.at/fileadmin/user_upload/p_wlg/902021/wlg-90-2021.pdf.'
+    Wien. https://wlg.univie.ac.at/fileadmin/user_upload/wlg/902021/wlg-90-2021.pdf.'
 ---

@@ -22,7 +22,8 @@
         </summary>
         <nav class="mobile-nav-panel" aria-label="Mobile Hauptnavigation">
           {{ range site.Menus.main }}
-            <a href="{{ .URL }}" {{ if or ($.IsMenuCurrent .Menu .) ($.HasMenuCurrent .Menu .) }}aria-current="page"{{ end }}>{{ .Name }}</a>
+            {{ $url := .Params.mobile_url | default .URL }}
+            <a href="{{ $url }}" {{ if or ($.IsMenuCurrent .Menu .) ($.HasMenuCurrent .Menu .) (eq $.RelPermalink $url) }}aria-current="page"{{ end }}>{{ .Name }}</a>
           {{ end }}
         </nav>
       </details>

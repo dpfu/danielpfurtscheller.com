@@ -1750,6 +1750,7 @@ dd {
   color: var(--footer-ink);
   margin-top: 54px;
   padding: 36px 0 0;
+  scroll-margin-top: 5.5rem;
 }
 
 .site-footer .area-header {
@@ -1919,9 +1920,11 @@ input:focus-visible {
   }
 
   .main-nav a + a::before {
-    color: var(--header-muted);
-    content: "|";
+    background: var(--header-muted);
+    content: "";
+    height: 1em;
     margin-right: clamp(0.24rem, 0.7vw, 0.42rem);
+    width: 1px;
   }
 
   .home-grid,

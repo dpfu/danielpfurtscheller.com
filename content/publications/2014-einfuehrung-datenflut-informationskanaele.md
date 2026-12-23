@@ -23,8 +23,8 @@ links:
 open_access:
   status: open
   source: 'Verlagsseite'
-  checked: '2026-05-21'
-  url: 'https://www.uibk.ac.at/iup/buch_pdfs/datenflut_informationskanaele.pdf'
+  checked: '2026-12-23'
+  url: 'https://www.uibk.ac.at/media/filer_public/0a/8a/0a8a6381-2ae0-4eed-ae38-cc1d5be1cd43/datenflut_informationskanaele.pdf'
 zotero_key: ZGGJVEXX
 data_sources:
 - Lokales Frontmatter
